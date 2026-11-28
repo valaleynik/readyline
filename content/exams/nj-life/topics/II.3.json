@@ -68,7 +68,7 @@
             "Half of the death benefit"
           ],
           "answer": 0,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations and NC DOI, Standard Policy Provisions and Optional Riders, a suicide clause lets the insurer refuse the death claim for a suicide within the first two years, but the insurer must return the premiums paid."
+          "explanation": "A suicide clause lets the insurer refuse the death claim for a suicide within the first two years, but the insurer must return the premiums paid."
         }
       ]
     },
@@ -91,7 +91,7 @@
             "Pay the face amount less three years of premiums"
           ],
           "answer": 1,
-          "explanation": "Per NC DOI, Standard Policy Provisions and Optional Riders, the suicide clause limits the benefit to premiums paid only for a suicide within the first two years. After that period, the full death benefit is payable.",
+          "explanation": "The suicide clause limits the benefit to premiums paid only for a suicide within the first two years. After that period, the full death benefit is payable.",
           "enemies": [
             "II3-10a"
           ]

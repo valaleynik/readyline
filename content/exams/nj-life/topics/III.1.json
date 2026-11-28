@@ -192,7 +192,7 @@
             "Once the new policy has been received"
           ],
           "answer": 3,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, if you decide to replace a policy, do not cancel the old one until you have received the new one."
+          "explanation": "If you decide to replace a policy, do not cancel the old one until you have received the new one."
         }
       ]
     },
@@ -215,7 +215,7 @@
             "The new policy cannot name the same beneficiary as the old one"
           ],
           "answer": 0,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, much of what was paid in the early years of a policy covered the company's cost of selling and issuing it, and a new policy may charge that cost again."
+          "explanation": "Much of what was paid in the early years of a policy covered the company's cost of selling and issuing it, and a new policy may charge that cost again."
         }
       ]
     },

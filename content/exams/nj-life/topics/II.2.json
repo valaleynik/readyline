@@ -754,7 +754,7 @@
             "The insurer's current dividend scale"
           ],
           "answer": 2,
-          "explanation": "Per NC DOI, Standard Policy Provisions and Optional Riders, extended term keeps the policy in force as term coverage to a future date, and its length depends on the policy's cash value and the insured's age."
+          "explanation": "Extended term keeps the policy in force as term coverage to a future date, and its length depends on the policy's cash value and the insured's age."
         }
       ]
     },
@@ -777,7 +777,7 @@
             "Reduced paid-up insurance"
           ],
           "answer": 3,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, reduced paid-up insurance uses the cash value to buy a paid-up permanent policy with no further premiums, while extended term buys term coverage.",
+          "explanation": "Reduced paid-up insurance uses the cash value to buy a paid-up permanent policy with no further premiums, while extended term buys term coverage.",
           "optionStyle": "category"
         }
       ],
@@ -804,7 +804,7 @@
             "Reinstatement"
           ],
           "answer": 0,
-          "explanation": "Per NC DOI, Standard Policy Provisions and Optional Riders, an automatic premium loan collects past-due premiums through a policy loan, which keeps the policy from lapsing if the loan value is enough. The owner usually must elect it.",
+          "explanation": "An automatic premium loan collects past-due premiums through a policy loan, which keeps the policy from lapsing if the loan value is enough. The owner usually must elect it.",
           "optionStyle": "category"
         }
       ]
@@ -828,7 +828,7 @@
             "Life income"
           ],
           "answer": 1,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, under the interest only option the insurance company keeps the benefits and pays the interest.",
+          "explanation": "Under the interest only option the insurance company keeps the benefits and pays the interest.",
           "optionStyle": "category"
         }
       ]
@@ -852,7 +852,7 @@
             "Life income"
           ],
           "answer": 2,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, the fixed period option pays benefits over a predetermined number of months or years, while the fixed amount option pays a specified amount each period.",
+          "explanation": "The fixed period option pays benefits over a predetermined number of months or years, while the fixed amount option pays a specified amount each period.",
           "optionStyle": "category"
         }
       ]
@@ -876,7 +876,7 @@
             "Life income"
           ],
           "answer": 3,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, the life income option pays benefits for the life of the beneficiary.",
+          "explanation": "The life income option pays benefits for the life of the beneficiary.",
           "optionStyle": "category"
         }
       ]

@@ -139,8 +139,10 @@ export function validateContent(root: string): ValidationReport {
 
           if (!item.stem.trim().endsWith("?") && !item.stem.includes("_____") && !/:$/.test(item.stem.trim()))
             warn(w, "stem should be a question or completion");
-          if (!item.explanation.includes(manifest.sources.find((s) => s.id === fact.source)?.citation ?? "@@"))
-            err(w, "explanation must cite the source");
+          // The source is shown under every answer (quote + citation from the fact), so the explanation
+          // states the rule in plain words instead of opening with a source name.
+          if (!manifest.sources.some((s) => s.id === fact.source)) err(w, "fact's source is not in the manifest");
+          if (/^(Per|According to) /.test(item.explanation)) err(w, "explanation should state the rule, not open with a source name");
 
           const t = tokens(item.stem);
           for (const s of stems) if (jaccard(t, s.t) > 0.8) err(w, `stem nearly duplicates ${s.id}`);

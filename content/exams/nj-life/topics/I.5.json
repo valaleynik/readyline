@@ -21,7 +21,7 @@
             "Modified whole life policy"
           ],
           "answer": 1,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, a first-to-die policy pays a death benefit when the first insured person dies.",
+          "explanation": "A first-to-die policy pays a death benefit when the first insured person dies.",
           "optionStyle": "category"
         }
       ]
@@ -45,7 +45,7 @@
             "Credit life"
           ],
           "answer": 2,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, a second-to-die policy pays when the last insured dies and is often bought by married couples to protect assets from federal estate taxes.",
+          "explanation": "A second-to-die policy pays when the last insured dies and is often bought by married couples to protect assets from federal estate taxes.",
           "optionStyle": "category",
           "enemies": [
             "I5-01a"

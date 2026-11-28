@@ -21,7 +21,7 @@
             "A registered index-linked annuity"
           ],
           "answer": 1,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, an immediate annuity is bought with a single payment and income typically begins within one year of purchase.",
+          "explanation": "An immediate annuity is bought with a single payment and income typically begins within one year of purchase.",
           "optionStyle": "category"
         }
       ]
@@ -45,7 +45,7 @@
             "Accumulation phase"
           ],
           "answer": 3,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, the period during which the money is allowed to grow is the accumulation phase. Income payments begin in the payout phase.",
+          "explanation": "The period during which the money is allowed to grow is the accumulation phase. Income payments begin in the payout phase.",
           "optionStyle": "category",
           "group": "annuity-phases",
           "retired": "Flagged as test-wise in two rounds: the payout-phase synonyms make the key the odd one out. The accumulation and payout phases are covered by I4-01a and I4-06a context."
@@ -71,7 +71,7 @@
             "A floor on credited interest"
           ],
           "answer": 3,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, fixed annuities guarantee at least a minimum interest rate. They may credit more, but only the minimum is guaranteed."
+          "explanation": "Fixed annuities guarantee at least a minimum interest rate. They may credit more, but only the minimum is guaranteed."
         }
       ]
     },
@@ -94,7 +94,7 @@
             "The fixed annuity's guaranteed rate"
           ],
           "answer": 0,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, a fixed indexed annuity's credited interest is guaranteed never to be less than zero, even if the market goes down. Negative crediting limited by a buffer describes a RILA.",
+          "explanation": "A fixed indexed annuity's credited interest is guaranteed never to be less than zero, even if the market goes down. Negative crediting limited by a buffer describes a RILA.",
           "group": "annuity-types",
           "optionStyle": "category",
           "retired": "Ambiguous against common exam-prep teaching that indexed annuities guarantee a minimum rate; the floor concept is covered by I4-05a's contrast with RILAs."
@@ -120,7 +120,7 @@
             "Immediate annuity"
           ],
           "answer": 1,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, a RILA can credit negative interest when the index performs poorly, so the owner can lose money. A fixed indexed annuity's credited interest never falls below zero.",
+          "explanation": "A RILA can credit negative interest when the index performs poorly, so the owner can lose money. A fixed indexed annuity's credited interest never falls below zero.",
           "optionStyle": "category",
           "group": "rila-losses"
         }
@@ -145,7 +145,7 @@
             "Registered index-linked annuity"
           ],
           "answer": 2,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, variable annuities let the owner direct contributions to a menu of mutual funds, with no limits on losses or gains.",
+          "explanation": "Variable annuities let the owner direct contributions to a menu of mutual funds, with no limits on losses or gains.",
           "optionStyle": "category"
         }
       ]
@@ -169,7 +169,7 @@
             "RILAs and variable annuities"
           ],
           "answer": 3,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, RILAs and variable annuities are securities that must register with the SEC. Fixed and fixed indexed annuities are insurance products regulated by the states.",
+          "explanation": "RILAs and variable annuities are securities that must register with the SEC. Fixed and fixed indexed annuities are insurance products regulated by the states.",
           "optionStyle": "category"
         }
       ]
@@ -193,7 +193,7 @@
             "Waive any charges, since the rate was fixed"
           ],
           "answer": 0,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, a registered MVA annuity pays a fixed rate over a specified period but may adjust the contract value, often down, if money is withdrawn early."
+          "explanation": "A registered MVA annuity pays a fixed rate over a specified period but may adjust the contract value, often down, if money is withdrawn early."
         }
       ]
     },
@@ -216,7 +216,7 @@
             "The performance of a stock index"
           ],
           "answer": 1,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, an insurer's obligations under an annuity are subject to its financial strength and claims-paying ability. Annuities are not FDIC-insured."
+          "explanation": "An insurer's obligations under an annuity are subject to its financial strength and claims-paying ability. Annuities are not FDIC-insured."
         }
       ]
     },
@@ -239,7 +239,7 @@
             "A guaranteed return above market rates"
           ],
           "answer": 0,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, annuities provide tax-deferred growth until income payments begin."
+          "explanation": "Annuities provide tax-deferred growth until income payments begin."
         }
       ]
     },
@@ -262,7 +262,7 @@
             "A market value adjustment in every case, but no tax"
           ],
           "answer": 1,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, withdrawing an annuity's value as a lump sum may bring surrender charges, taxes and tax penalties.",
+          "explanation": "Withdrawing an annuity's value as a lump sum may bring surrender charges, taxes and tax penalties.",
           "retired": "Flagged as test-wise in two rounds: the complete, hedged key stands out against absolute distractors."
         }
       ]
@@ -286,7 +286,7 @@
             "Limit both gains and losses"
           ],
           "answer": 3,
-          "explanation": "Per the SEC, Investor.gov: Annuities guide, the insurer generally sets RILA parameters that limit both gains and losses.",
+          "explanation": "The insurer generally sets RILA parameters that limit both gains and losses.",
           "group": "rila-losses"
         }
       ]
@@ -310,7 +310,7 @@
             "12.5%"
           ],
           "answer": 1,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, the participation rate sets how much of the index gain is credited. Eighty percent of 10% is 8%.",
+          "explanation": "The participation rate sets how much of the index gain is credited. Eighty percent of 10% is 8%.",
           "optionStyle": "ordered"
         }
       ]
@@ -334,7 +334,7 @@
             "11%"
           ],
           "answer": 1,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, a rate cap is the maximum positive return the contract can earn, so an 11% index gain is credited at the 6% cap.",
+          "explanation": "A rate cap is the maximum positive return the contract can earn, so an 11% index gain is credited at the 6% cap.",
           "optionStyle": "ordered"
         }
       ]
@@ -358,7 +358,7 @@
             "20%"
           ],
           "answer": 0,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, a spread subtracts a set percentage from any gain in the index: 8% minus 2.5% is 5.5%.",
+          "explanation": "A spread subtracts a set percentage from any gain in the index: 8% minus 2.5% is 5.5%.",
           "optionStyle": "ordered"
         }
       ]
@@ -382,7 +382,7 @@
             "11%"
           ],
           "answer": 0,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, combined features are applied in sequence: 12% times 50% is 6%, minus the 1% spread is 5%.",
+          "explanation": "Combined features are applied in sequence: 12% times 50% is 6%, minus the 1% spread is 5%.",
           "optionStyle": "ordered"
         }
       ]
@@ -406,7 +406,7 @@
             "11%"
           ],
           "answer": 1,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, index gains are generally calculated without dividends, so 9% minus 2% of dividends leaves 7% before any participation rate, cap or spread.",
+          "explanation": "Index gains are generally calculated without dividends, so 9% minus 2% of dividends leaves 7% before any participation rate, cap or spread.",
           "optionStyle": "ordered"
         }
       ]
@@ -430,7 +430,7 @@
             "15%"
           ],
           "answer": 1,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, a buffer absorbs a set percentage of loss first. A 15% drop minus the 10% buffer leaves a 5% loss. A 10% floor would instead cap the loss at 10%.",
+          "explanation": "A buffer absorbs a set percentage of loss first. A 15% drop minus the 10% buffer leaves a 5% loss. A 10% floor would instead cap the loss at 10%.",
           "optionStyle": "ordered",
           "enemies": [
             "I4-26a"
@@ -457,7 +457,7 @@
             "A floor"
           ],
           "answer": 3,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, a floor limits exposure to a set percentage of potential loss. A buffer instead absorbs the first set percentage of loss, and the owner bears the rest.",
+          "explanation": "A floor limits exposure to a set percentage of potential loss. A buffer instead absorbs the first set percentage of loss, and the owner bears the rest.",
           "optionStyle": "category"
         }
       ],
@@ -484,7 +484,7 @@
             "Point-to-point"
           ],
           "answer": 3,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, the point-to-point method compares the index level at two points in time, such as the beginning and ending dates of the period.",
+          "explanation": "The point-to-point method compares the index level at two points in time, such as the beginning and ending dates of the period.",
           "optionStyle": "category",
           "retired": "Method name describes the answer (point-to-point = two points)."
         }
@@ -509,7 +509,7 @@
             "Yes, insurers commonly reset caps from period to period"
           ],
           "answer": 3,
-          "explanation": "Per the SEC Investor Bulletin: Indexed Annuities, indexed annuity contracts commonly allow the insurer to change some features periodically, such as the rate cap."
+          "explanation": "Indexed annuity contracts commonly allow the insurer to change some features periodically, such as the rate cap."
         }
       ]
     },
@@ -532,7 +532,7 @@
             "She can withdraw after the surrender period ends"
           ],
           "answer": 2,
-          "explanation": "Per the SEC Investor.gov: Variable Annuities, annuities generally do not allow withdrawals from the account once income payments have started."
+          "explanation": "Annuities generally do not allow withdrawals from the account once income payments have started."
         }
       ]
     },
@@ -555,7 +555,7 @@
             "$118,000"
           ],
           "answer": 2,
-          "explanation": "Per the SEC Investor.gov: Variable Annuities, a common death benefit pays the greater of the account value or a guaranteed minimum such as purchase payments minus prior withdrawals. The greater of $82,000 and $100,000 is $100,000.",
+          "explanation": "A common death benefit pays the greater of the account value or a guaranteed minimum such as purchase payments minus prior withdrawals. The greater of $82,000 and $100,000 is $100,000.",
           "optionStyle": "ordered"
         }
       ]

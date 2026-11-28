@@ -160,7 +160,7 @@ export function FeedbackCard({
 
       {fact && (
         <div className="ss__section">
-          <h3 className="ss__h ss__h--sm">The law</h3>
+          <h3 className="ss__h ss__h--sm">{/^N\.J\.|^NJ |New Jersey/.test(fact.citation) ? "The law" : "Source"}</h3>
           <figure className="ss-law">
             <blockquote className="ss-law__quote">“{fact.quote}”</blockquote>
             <figcaption className="ss-law__cite">{fact.citation}</figcaption>

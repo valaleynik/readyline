@@ -584,7 +584,7 @@
           "version": 2,
           "kind": "recall",
           "difficulty": 1.5,
-          "stem": "A New Jersey producer comes to believe that a client submitted a fraudulent claim. Under the Insurance Fraud Prevention Act, whom must be notified?",
+          "stem": "A New Jersey producer comes to believe that a client submitted a fraudulent claim. Under the Insurance Fraud Prevention Act, who must be notified?",
           "options": [
             "The bureau and the Office of the Insurance Fraud Prosecutor",
             "The insurer's special investigations unit, and no one else",

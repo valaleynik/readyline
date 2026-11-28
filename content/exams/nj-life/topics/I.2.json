@@ -21,7 +21,7 @@
             "Indexed universal life"
           ],
           "answer": 0,
-          "explanation": "Per the SEC, Investor.gov: Variable Life Insurance guide, variable life has a cash value that varies with the performance of investment options the owner chooses, typically mutual funds. Universal life credits interest, indexed universal life ties crediting to an index, and whole life has guaranteed values.",
+          "explanation": "Variable life has a cash value that varies with the performance of investment options the owner chooses, typically mutual funds. Universal life credits interest, indexed universal life ties crediting to an index, and whole life has guaranteed values.",
           "optionStyle": "category"
         }
       ]
@@ -45,7 +45,7 @@
             "Could lose money, including the initial investment"
           ],
           "answer": 3,
-          "explanation": "Per the SEC, Investor.gov: Variable Life Insurance guide, a variable life policyowner can lose money, including the initial investment, if the chosen investment options perform poorly."
+          "explanation": "A variable life policyowner can lose money, including the initial investment, if the chosen investment options perform poorly."
         }
       ]
     },
@@ -68,7 +68,7 @@
             "Its requirement that premiums be paid monthly"
           ],
           "answer": 0,
-          "explanation": "Per the SEC, Investor.gov: Variable Life Insurance guide, substantial fees, expenses and tax implications generally make variable life unsuitable as a short-term savings vehicle.",
+          "explanation": "Substantial fees, expenses and tax implications generally make variable life unsuitable as a short-term savings vehicle.",
           "retired": "Flagged as test-wise in three rounds: unsuitability reasons are hard to write without the key standing out."
         }
       ]
@@ -92,7 +92,7 @@
             "It covers the insured for a set term of years"
           ],
           "answer": 2,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, universal life is a flexible policy that lets the owner vary premium payments and adjust the face amount. Increases may require proof of insurability."
+          "explanation": "Universal life is a flexible policy that lets the owner vary premium payments and adjust the face amount. Increases may require proof of insurability."
         }
       ]
     },
@@ -115,7 +115,7 @@
             "The account value will keep falling until coverage ends"
           ],
           "answer": 3,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, when universal life premiums plus interest are less than the charges, the account value falls, and if it keeps dropping, coverage eventually ends."
+          "explanation": "When universal life premiums plus interest are less than the charges, the account value falls, and if it keeps dropping, coverage eventually ends."
         }
       ]
     },
@@ -138,7 +138,7 @@
             "The policy becomes a modified endowment contract"
           ],
           "answer": 0,
-          "explanation": "Per the SEC Investor.gov: Variable Life Insurance, a policy may lapse without value if the cash value cannot pay its fees and expenses, which can result from fees, poor investment performance or loans."
+          "explanation": "A policy may lapse without value if the cash value cannot pay its fees and expenses, which can result from fees, poor investment performance or loans."
         }
       ]
     },
@@ -161,7 +161,7 @@
             "$290,000"
           ],
           "answer": 3,
-          "explanation": "Per the SEC Investor.gov: Variable Life Insurance, one death benefit option equals the face amount plus the cash value: $250,000 plus $40,000 is $290,000.",
+          "explanation": "One death benefit option equals the face amount plus the cash value: $250,000 plus $40,000 is $290,000.",
           "optionStyle": "ordered"
         }
       ]
@@ -185,7 +185,7 @@
             "$620,000"
           ],
           "answer": 1,
-          "explanation": "Per the SEC Investor.gov: Variable Life Insurance, net amount at risk is the difference between the face amount and the cash value: $500,000 minus $120,000 is $380,000.",
+          "explanation": "Net amount at risk is the difference between the face amount and the cash value: $500,000 minus $120,000 is $380,000.",
           "optionStyle": "ordered"
         }
       ]
@@ -209,7 +209,7 @@
             "It increases the death benefit by the loan amount"
           ],
           "answer": 2,
-          "explanation": "Per the SEC Investor.gov: Variable Life Insurance, policy loans typically reduce the cash value, increasing the likelihood of lapse, may reduce the death benefit, are typically not subject to surrender charges, and are taken without paying federal taxes."
+          "explanation": "Policy loans typically reduce the cash value, increasing the likelihood of lapse, may reduce the death benefit, are typically not subject to surrender charges, and are taken without paying federal taxes."
         }
       ]
     },
@@ -232,7 +232,7 @@
             "An income benefit"
           ],
           "answer": 0,
-          "explanation": "Per the SEC Investor.gov: Variable Life Insurance, a no-lapse benefit keeps the policy in effect even if the account value cannot pay its fees and expenses, though it may significantly reduce the death benefit.",
+          "explanation": "A no-lapse benefit keeps the policy in effect even if the account value cannot pay its fees and expenses, though it may significantly reduce the death benefit.",
           "optionStyle": "category",
           "retired": "Feature name restates the scenario (no-lapse); guessable by term matching."
         }

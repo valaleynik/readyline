@@ -21,7 +21,7 @@
             "Nothing, because no death occurred during the term"
           ],
           "answer": 3,
-          "explanation": "Per NJ DOBI, Consumer Information: Life Insurance, term insurance pays a death benefit only if the insured dies during the term, and it does not build cash value."
+          "explanation": "Term insurance pays a death benefit only if the insured dies during the term, and it does not build cash value."
         }
       ]
     },
@@ -44,7 +44,7 @@
             "Higher early premiums and no cash value"
           ],
           "answer": 0,
-          "explanation": "Per NJ DOBI, Consumer Information: Life Insurance, term insurance generally has lower premiums in the early years and does not build up cash values."
+          "explanation": "Term insurance generally has lower premiums in the early years and does not build up cash values."
         }
       ],
       "contrasts": [
@@ -70,7 +70,7 @@
             "To have the face amount reduced to her cash value"
           ],
           "answer": 0,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, most term policies can be renewed for one or more terms even if health has changed, and premiums may be higher at each renewal."
+          "explanation": "Most term policies can be renewed for one or more terms even if health has changed, and premiums may be higher at each renewal."
         }
       ]
     },
@@ -93,7 +93,7 @@
             "Exchange it for a policy with a higher face amount at term rates"
           ],
           "answer": 1,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, many term policies can be traded for a cash value policy during a conversion period even if the insured is not in good health, though the new premium will be higher than the term premium."
+          "explanation": "Many term policies can be traded for a cash value policy during a conversion period even if the insured is not in good health, though the new premium will be higher than the term premium."
         }
       ],
       "contrasts": [
@@ -119,7 +119,7 @@
             "Variable life"
           ],
           "answer": 2,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, term insurance generally offers the largest insurance protection for your premium dollar.",
+          "explanation": "Term insurance generally offers the largest insurance protection for your premium dollar.",
           "optionStyle": "category"
         }
       ]

@@ -70,7 +70,7 @@
             "The insured's named beneficiary"
           ],
           "answer": 2,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, the viatical settlement provider becomes the new owner, pays future premiums and collects the death benefit when the insured dies.",
+          "explanation": "The viatical settlement provider becomes the new owner, pays future premiums and collects the death benefit when the insured dies.",
           "optionStyle": "category"
         }
       ]

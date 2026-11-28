@@ -21,7 +21,7 @@
             "They require a medical exam each year"
           ],
           "answer": 0,
-          "explanation": "Per NJ DOBI, Consumer Information: Life Insurance, permanent insurance includes a savings element, so its premiums tend to be higher than term insurance premiums."
+          "explanation": "Permanent insurance includes a savings element, so its premiums tend to be higher than term insurance premiums."
         }
       ]
     },
@@ -44,7 +44,7 @@
             "Variable universal life"
           ],
           "answer": 2,
-          "explanation": "Per NJ DOBI, Consumer Information: Life Insurance, universal life, variable universal life and whole life are permanent insurance. Term insurance covers only a set term.",
+          "explanation": "Universal life, variable universal life and whole life are permanent insurance. Term insurance covers only a set term.",
           "optionStyle": "category"
         }
       ]
@@ -68,7 +68,7 @@
             "They stay level for as long as the insured lives"
           ],
           "answer": 3,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, whole life covers the insured for life if premiums are paid, and the premium is generally the same for as long as the insured lives."
+          "explanation": "Whole life covers the insured for life if premiums are paid, and the premium is generally the same for as long as the insured lives."
         }
       ]
     },
@@ -91,7 +91,7 @@
             "Lower at first, then higher after year 10"
           ],
           "answer": 0,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, whole life policies that let you pay premiums for a shorter period, such as 20 years or until age 65, carry higher premiums because payments are made over a shorter period."
+          "explanation": "Whole life policies that let you pay premiums for a shorter period, such as 20 years or until age 65, carry higher premiums because payments are made over a shorter period."
         }
       ],
       "contrasts": [
@@ -117,7 +117,7 @@
             "Lower premiums throughout, with the same cash value"
           ],
           "answer": 1,
-          "explanation": "Per the NAIC Life Insurance Buyer's Guide, whole life premiums start higher than term premiums but are smaller than the premiums you would eventually pay if you kept renewing term into your later years."
+          "explanation": "Whole life premiums start higher than term premiums but are smaller than the premiums you would eventually pay if you kept renewing term into your later years."
         }
       ]
     }

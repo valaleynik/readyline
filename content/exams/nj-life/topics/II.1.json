@@ -44,7 +44,7 @@
             "Waiver of premium rider"
           ],
           "answer": 3,
-          "explanation": "Per the NAIC Consumer Guide: Life Insurance Riders, a waiver of premium rider lets you stop paying premiums if you develop a covered illness or disability named in the rider.",
+          "explanation": "A waiver of premium rider lets you stop paying premiums if you develop a covered illness or disability named in the rider.",
           "optionStyle": "category"
         }
       ]
@@ -68,7 +68,7 @@
             "$300,000"
           ],
           "answer": 2,
-          "explanation": "Per the NAIC Consumer Guide: Life Insurance Riders, an accidental death benefit rider, sometimes called double or triple indemnity, pays a multiple of the death benefit for covered accidents. Double indemnity on $100,000 pays $200,000.",
+          "explanation": "An accidental death benefit rider, sometimes called double or triple indemnity, pays a multiple of the death benefit for covered accidents. Double indemnity on $100,000 pays $200,000.",
           "optionStyle": "ordered"
         }
       ]
@@ -92,7 +92,7 @@
             "A medical exam taken on the option date"
           ],
           "answer": 0,
-          "explanation": "Per the NAIC Consumer Guide: Life Insurance Riders, a guaranteed insurability rider allows increases at set times without a medical exam, and the cost depends on age and the amount of the increase, not health or lifestyle."
+          "explanation": "A guaranteed insurability rider allows increases at set times without a medical exam, and the cost depends on age and the amount of the increase, not health or lifestyle."
         }
       ]
     },
@@ -115,7 +115,7 @@
             "Reaches the policy's maturity age"
           ],
           "answer": 1,
-          "explanation": "Per the NAIC Consumer Guide: Life Insurance Riders, a long-term care rider lets the insured use part of the death benefit for long-term care, and usually requires being unable to do certain activities of daily living."
+          "explanation": "A long-term care rider lets the insured use part of the death benefit for long-term care, and usually requires being unable to do certain activities of daily living."
         }
       ]
     },
@@ -138,7 +138,7 @@
             "Not allowed until the beneficiary consents"
           ],
           "answer": 2,
-          "explanation": "Per the NAIC Consumer Guide: Life Insurance Riders, an accelerated death benefit lets a terminally ill insured take money from the death benefit, and the money does not have to be used for care related to the illness."
+          "explanation": "An accelerated death benefit lets a terminally ill insured take money from the death benefit, and the money does not have to be used for care related to the illness."
         }
       ]
     },
@@ -161,7 +161,7 @@
             "The rider"
           ],
           "answer": 3,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, a rider is a written agreement that adds, subtracts or modifies coverage, and it takes precedence over the original provisions of the policy.",
+          "explanation": "A rider is a written agreement that adds, subtracts or modifies coverage, and it takes precedence over the original provisions of the policy.",
           "optionStyle": "category"
         }
       ]
@@ -185,7 +185,7 @@
             "Universal life insurance"
           ],
           "answer": 0,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, a family rider allows term insurance on all or certain family members under the policy.",
+          "explanation": "A family rider allows term insurance on all or certain family members under the policy.",
           "optionStyle": "category"
         }
       ]
@@ -209,7 +209,7 @@
             "Family term"
           ],
           "answer": 1,
-          "explanation": "Per Alaska Division of Insurance, Life Insurance Considerations, the guaranteed insurability option allows buying more death benefit at stated times without evidence of insurability, which may help someone with a family history of significant medical problems and limited current income.",
+          "explanation": "The guaranteed insurability option allows buying more death benefit at stated times without evidence of insurability, which may help someone with a family history of significant medical problems and limited current income.",
           "optionStyle": "category"
         }
       ]
