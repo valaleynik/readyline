@@ -3,7 +3,7 @@
  * engine: no storage, no UI. The session never keeps its own copy of what the
  * learner knows; it reads the one learner state every other view reads.
  */
-import { nextItem, type Pick } from "../engine/scheduler";
+import { nextItem, TAUGHT_GAP_MS, type Pick } from "../engine/scheduler";
 import { intervalDays, retrievabilityAt } from "../engine/fsrs";
 import type { Bank } from "../engine/bank";
 import { DEFAULT_CONFIG, type AnswerEvent, type LearnerState } from "../engine/types";
@@ -22,6 +22,12 @@ export interface SessionStart {
    * same day doesn't get a fresh quota. Absent: counted from startedAt (one sitting).
    */
   dayStartedAt?: number;
+  /**
+   * Facts taught in finished lessons and never answered yet: factId -> when the lesson ended.
+   * They are not new material any more, and the ones taught today count toward today's
+   * new-fact quota, so lessons and sessions together never exceed it.
+   */
+  taught?: Record<string, number>;
 }
 
 /** Local midnight of the day containing t. */
@@ -40,13 +46,16 @@ export interface SessionProgress {
   doneReason?: "cleared" | "cap";
 }
 
-/** Studied facts that need attention now: missed last time, or memory below target. */
-export function dueFacts(state: LearnerState, bank: Bank, now: number): string[] {
+/** Studied facts that need attention now: missed last time, or memory below target. A fact
+ *  taught in a lesson and never answered is due once its first-review gap has passed. */
+export function dueFacts(state: LearnerState, bank: Bank, now: number, taught: Record<string, number> = {}): string[] {
   const out: string[] = [];
   for (const [factId, mem] of Object.entries(state.facts)) {
     if (!bank.factTopic.has(factId)) continue;
     if (mem.lastCorrect === false || retrievabilityAt(mem, now) < DEFAULT_CONFIG.targetRetention) out.push(factId);
   }
+  for (const [factId, at] of Object.entries(taught))
+    if (!state.facts[factId] && bank.factTopic.has(factId) && now - at >= TAUGHT_GAP_MS) out.push(factId);
   return out.sort();
 }
 
@@ -54,17 +63,25 @@ function sessionEvents(events: AnswerEvent[], start: SessionStart): AnswerEvent[
   return events.filter((e) => e.at >= start.startedAt);
 }
 
-/** Facts first answered today (or this session, without a day start). */
-function newFactsThisSession(events: AnswerEvent[], bank: Bank, start: SessionStart): number {
-  const before = new Set<string>();
-  const fresh = new Set<string>();
+/**
+ * New facts met since `from`: first answered since then (and not taught in a lesson before then),
+ * plus facts taught in a lesson since then. One set, so a fact taught and then answered counts once.
+ */
+export function newFactsSince(events: AnswerEvent[], bank: Bank, from: number, taught: Record<string, number> = {}): Set<string> {
+  const before = new Set<string>(Object.keys(taught).filter((f) => taught[f]! < from));
+  const fresh = new Set<string>(Object.keys(taught).filter((f) => taught[f]! >= from && bank.factTopic.has(f)));
   for (const e of events) {
     const f = bank.items.get(e.itemKey)?.factId;
     if (!f) continue;
-    if (e.at < (start.dayStartedAt ?? start.startedAt)) before.add(f);
+    if (e.at < from) before.add(f);
     else if (!before.has(f)) fresh.add(f);
   }
-  return fresh.size;
+  for (const f of before) fresh.delete(f);
+  return fresh;
+}
+
+function newFactsThisSession(events: AnswerEvent[], bank: Bank, start: SessionStart): number {
+  return newFactsSince(events, bank, start.dayStartedAt ?? start.startedAt, start.taught).size;
 }
 
 export function progress(
@@ -80,7 +97,7 @@ export function progress(
   const answered = mine.length;
   const correct = mine.filter((e) => e.correct).length;
   const newIntroduced = newFactsThisSession(events, bank, start);
-  const dueRemaining = dueFacts(state, bank, now).length;
+  const dueRemaining = dueFacts(state, bank, now, start.taught).length;
   if (answered >= MAX_PER_SESSION) return { answered, correct, newIntroduced, dueRemaining, done: true, doneReason: "cap" };
   const pick = sessionPick(state, bank, events, start, now, seedKey, newPerDay);
   return { answered, correct, newIntroduced, dueRemaining, done: pick === null, doneReason: pick === null ? "cleared" : undefined };
@@ -103,12 +120,12 @@ export function sessionPick(
   if (sessionEvents(events, start).length >= MAX_PER_SESSION) return null;
   const quotaLeft = newFactsThisSession(events, bank, start) < newPerDay;
   if (quotaLeft) {
-    const p = nextItem(state, bank, "practice", now, DEFAULT_CONFIG, seedKey);
+    const p = nextItem(state, bank, "practice", now, DEFAULT_CONFIG, seedKey, start.taught);
     // Extra practice means nothing is due and nothing new is worth more: the day is cleared.
     if (p && p.reason !== "extra_practice") return p;
     return null;
   }
-  const review = nextItem(state, bank, "review", now, DEFAULT_CONFIG, seedKey);
+  const review = nextItem(state, bank, "review", now, DEFAULT_CONFIG, seedKey, start.taught);
   if (review) return review;
   return missedFallback(state, bank);
 }

@@ -12,7 +12,7 @@ interface Row {
   correct: boolean;
   at: number;
   confidence: "sure" | "guess" | null;
-  context: "baseline" | "session" | "mock" | null;
+  context: "baseline" | "session" | "mock" | "learn" | null;
 }
 
 const toEvent = (r: Row): AnswerEvent => ({
@@ -57,7 +57,7 @@ export function supabaseRemote(db: SupabaseClient, userId: string): Remote {
       return "offline";
     },
     async fetchSettings() {
-      const { data, error } = await db.from("study_settings").select("exam_at,baseline_skipped,result_prompt_skips,result_prompt_skipped_at,mocks,onboarded_at").maybeSingle();
+      const { data, error } = await db.from("study_settings").select("exam_at,baseline_skipped,result_prompt_skips,result_prompt_skipped_at,mocks,onboarded_at,lessons,weekly_goal").maybeSingle();
       if (error) throw error;
       if (!data) return null;
       return {
@@ -67,6 +67,8 @@ export function supabaseRemote(db: SupabaseClient, userId: string): Remote {
         ...(data.result_prompt_skipped_at ? { resultPromptSkippedAt: Number(data.result_prompt_skipped_at) } : {}),
         ...(Array.isArray(data.mocks) && data.mocks.length ? { mocks: data.mocks } : {}),
         ...(data.onboarded_at ? { onboardedAt: Number(data.onboarded_at) } : {}),
+        ...(data.lessons && typeof data.lessons === "object" && Object.keys(data.lessons).length ? { lessons: data.lessons } : {}),
+        ...(data.weekly_goal ? { weeklyGoal: Number(data.weekly_goal) } : {}),
       };
     },
     async saveSettings(s): Promise<InsertResult> {
@@ -78,6 +80,8 @@ export function supabaseRemote(db: SupabaseClient, userId: string): Remote {
         result_prompt_skipped_at: s.resultPromptSkippedAt ?? null,
         mocks: s.mocks ?? [],
         onboarded_at: s.onboardedAt ?? null,
+        lessons: s.lessons ?? {},
+        weekly_goal: s.weeklyGoal ?? null,
         updated_at: new Date().toISOString(),
       });
       return error ? "offline" : "ok";

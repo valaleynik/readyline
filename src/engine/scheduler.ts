@@ -75,6 +75,9 @@ function diagnosticPick(state: LearnerState, bank: Bank, exclude: Set<string>, r
  *   - due review:   base * (1 - R) / (1 - target), capped at 1.5, once R < target
  * Every studied fact leaves the "new" pool, so no topic can absorb the session.
  */
+/** a fact met in a lesson gets its first question about a day later, not in the same sitting */
+export const TAUGHT_GAP_MS = 20 * 3_600_000;
+
 export function nextItem(
   state: LearnerState,
   bank: Bank,
@@ -83,6 +86,11 @@ export function nextItem(
   config: EngineConfig = DEFAULT_CONFIG,
   /** stable per-learner key (user id) so picks are reproducible but differ across learners */
   seedKey = "",
+  /**
+   * Facts taught in a finished lesson but never answered: factId -> when the lesson was finished.
+   * They are no longer new material; their first question is a review, due TAUGHT_GAP_MS later.
+   */
+  taught: Record<string, number> = {},
 ): Pick | null {
   const exclude = new Set(state.recent.filter((k) => now - (state.lastSeen[k] ?? 0) < RECENT_MS));
   const rng = createRng(hashSeed(`${seedKey}:${state.lastEventId}:${state.answers}`));
@@ -103,7 +111,11 @@ export function nextItem(
       const mem = state.facts[factId];
       let value: number;
       let reason: PickReason;
-      if (!mem) {
+      if (!mem && taught[factId] !== undefined) {
+        if (now - taught[factId]! < TAUGHT_GAP_MS) continue;
+        value = base * 1.2;
+        reason = "due_review";
+      } else if (!mem) {
         if (mode === "review") continue;
         value = base * (1 - acc + 0.3 * sd);
         reason = "new_material";

@@ -18,6 +18,8 @@ import type { Account } from "../lib/agency";
 import { paceLine, planLine, toInput } from "../lib/words";
 import { whenLabel } from "./Session";
 import { AgencyBox, CalibrationGrid, PassChanceCard, ResultBanner, ResultForm } from "./Panels";
+import { RingSvg } from "./Learn";
+import { DEFAULT_WEEKLY_GOAL, chapterRings, studyDaysThisWeek, taughtFacts } from "../../src/learn/progress";
 
 const fmtDay = (t: number, o: Intl.DateTimeFormatOptions) => new Date(t).toLocaleDateString(undefined, o);
 const plural = (n: number, w: string) => `${n} ${w}${n === 1 ? "" : "s"}`;
@@ -36,6 +38,7 @@ export default function Home({
   onReport,
   onMock,
   onOpenMock,
+  onLearn,
 }: {
   data: ExportedBank;
   state: LearnerState;
@@ -50,7 +53,9 @@ export default function Home({
   onReport: (r: ExamResult) => void;
   onMock: () => void;
   onOpenMock: (id: string) => void;
+  onLearn?: () => void;
 }) {
+  const rings = chapterRings(state, bank, taughtFacts(settings), Date.now());
   const now = Date.now();
   const t = useMemo(() => todayOf(state, bank, events, settings, now, "local-learner"), [state, bank, events, settings]); // eslint-disable-line react-hooks/exhaustive-deps
   const ask = shouldAskResult(settings, results, now);
@@ -79,7 +84,34 @@ export default function Home({
         onSkipBaseline={() => onSettings({ ...settings, baselineSkipped: true })}
       />
 
-      <StudyGrid events={events} examAt={settings.examAt} />
+      <StudyGrid
+        events={events}
+        examAt={settings.examAt}
+        goal={settings.weeklyGoal ?? DEFAULT_WEEKLY_GOAL}
+        onGoal={(g) => onSettings({ ...settings, weeklyGoal: g })}
+      />
+
+      <section className="rl-card hm-rings" aria-labelledby="hm-rings">
+        <div className="hm-rings__head">
+          <p className="rl-overline" id="hm-rings">
+            Chapters
+          </p>
+          {onLearn && (
+            <button className="link hm-rings__link" onClick={onLearn}>
+              Open Learn
+            </button>
+          )}
+        </div>
+        <div className="hm-rings__row">
+          {rings.map((r) => (
+            <div key={r.code} className="hm-ring" title={`${r.code}. ${r.name}: ${Math.round(r.fill * 100)}%`}>
+              <RingSvg fill={r.fill} size={52} />
+              <span className="hm-ring__code">{r.code}</span>
+              <span className="hm-ring__pct">{Math.round(r.fill * 100)}%</span>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <div className="hm__row">
         <ExamCard state={state} bank={bank} settings={settings} onSettings={onSettings} />
@@ -185,7 +217,18 @@ function TodayCard({
 
 const DAY_LABELS = ["", "Mon", "", "Wed", "", "Fri", ""];
 
-export function StudyGrid({ events, examAt }: { events: AnswerEvent[]; examAt?: number }) {
+export function StudyGrid({
+  events,
+  examAt,
+  goal = DEFAULT_WEEKLY_GOAL,
+  onGoal,
+}: {
+  events: AnswerEvent[];
+  examAt?: number;
+  goal?: number;
+  onGoal?: (g: number) => void;
+}) {
+  const week = studyDaysThisWeek(events, Date.now());
   const a = useMemo(() => activity(events, Date.now(), examAt), [events, examAt]);
   const scroller = useRef<HTMLDivElement>(null);
   useEffect(() => {
@@ -228,7 +271,32 @@ export function StudyGrid({ events, examAt }: { events: AnswerEvent[]; examAt?: 
             )}
           </p>
         </div>
-        {a.longestRun > 1 && <p className="sg__best">Best run: {plural(a.longestRun, "day")}</p>}
+        <div className="sg__goal">
+          <p className="sg__goalLine">
+            <strong>
+              {Math.min(week, goal)} of {goal}
+            </strong>{" "}
+            study days this week{week >= goal ? " ✓" : ""}
+          </p>
+          <div className="sg__pips" aria-hidden="true">
+            {Array.from({ length: goal }, (_, k) => (
+              <span key={k} className={k < week ? "on" : ""} />
+            ))}
+          </div>
+          {onGoal && (
+            <label className="sg__goalSet">
+              Weekly goal{" "}
+              <select value={goal} onChange={(e) => onGoal(Number(e.target.value))}>
+                {[1, 2, 3, 4, 5, 6, 7].map((n) => (
+                  <option key={n} value={n}>
+                    {plural(n, "day")}
+                  </option>
+                ))}
+              </select>
+            </label>
+          )}
+          {a.longestRun > 1 && <p className="sg__best">Best run: {plural(a.longestRun, "day")}</p>}
+        </div>
       </div>
       <div className="sg__scroll" ref={scroller}>
         <div className="sg__grid" style={{ gridTemplateColumns: `32px repeat(${a.weeks.length}, var(--sg-col))` }}>

@@ -40,6 +40,8 @@ import { planLine, toInput } from "../lib/words";
 import Onboarding from "./Onboarding";
 import Home from "./Home";
 import { MockDone, MockView } from "./Mock";
+import { LearnTab, LessonPlayer } from "./Learn";
+import { taughtFacts } from "../../src/learn/progress";
 import { AgencyBox, CalibrationGrid, PassChanceCard, ResultBanner, ResultForm } from "./Panels";
 import { FeedbackCard, QuestionCard, REASON_LABEL as REASONS, SessionBar, SessionDone } from "./Session";
 import { needsOnboarding } from "../../src/session/onboarding";
@@ -119,7 +121,9 @@ type View =
   | { kind: "baseline"; item: DisplayItem; choice: number | null; n: number }
   | { kind: "baselineDone" }
   | { kind: "mock"; id: string; index: number; review: boolean }
-  | { kind: "mockDone"; id: string };
+  | { kind: "mockDone"; id: string }
+  | { kind: "learn" }
+  | { kind: "lesson"; id: string };
 
 
 export default function StudyApp({
@@ -220,7 +224,8 @@ export default function StudyApp({
   function start(st: StudySettings = settings) {
     const t = Date.now();
     // the new-fact quota counts from the start of the day, so a second sitting doesn't reset it
-    const s = { startAnswers: state.answers, startedAt: t, dayStartedAt: startOfDay(t) };
+    // facts taught in lessons are not new material, and today's count toward the quota
+    const s = { startAnswers: state.answers, startedAt: t, dayStartedAt: startOfDay(t), taught: taughtFacts(st) };
     const q = studyPlan(state, bank, st, t).newPerDay;
     setSession(s);
     setQuota(q);
@@ -248,6 +253,14 @@ export default function StudyApp({
     const evs = [...events, ev];
     setEvents(evs);
     nextBaseline(evs, replay(evs, bank));
+  }
+
+  /** a bank question answered inside a lesson: same event log, context "learn" */
+  function learnAnswer(item: DisplayItem, correct: boolean) {
+    setEvents((evs) => [
+      ...evs,
+      { id: (evs.at(-1)?.id ?? 0) + 1, itemKey: item.key, correct, at: Math.max(Date.now(), (evs.at(-1)?.at ?? 0) + 1), context: "learn" },
+    ]);
   }
 
   function submit(confidence: "sure" | "guess") {
@@ -327,6 +340,31 @@ export default function StudyApp({
             }}
           />
         )}
+        {(view.kind === "home" || view.kind === "learn") && loaded && ready && !needsOnboarding(settings, events) && (
+          <nav className="tabs" aria-label="Sections">
+            <button className={`tabs__t ${view.kind === "home" ? "on" : ""}`} aria-current={view.kind === "home" ? "page" : undefined} onClick={() => setView({ kind: "home" })}>
+              Today
+            </button>
+            <button className={`tabs__t ${view.kind === "learn" ? "on" : ""}`} aria-current={view.kind === "learn" ? "page" : undefined} onClick={() => setView({ kind: "learn" })}>
+              Learn
+            </button>
+          </nav>
+        )}
+        {view.kind === "learn" && loaded && ready && (
+          <LearnTab data={data} bank={bank} state={state} events={events} settings={settings} onOpen={(id) => setView({ kind: "lesson", id })} />
+        )}
+        {view.kind === "lesson" && (data.lessons ?? []).some((l) => l.id === view.id) && (
+          <LessonPlayer
+            data={data}
+            bank={bank}
+            lesson={(data.lessons ?? []).find((l) => l.id === view.id)!}
+            events={events}
+            settings={settings}
+            onSettings={setSettings}
+            onAnswer={learnAnswer}
+            onExit={() => setView({ kind: "learn" })}
+          />
+        )}
         {view.kind === "home" && loaded && ready && !needsOnboarding(settings, events) && (
           <Home
             data={data}
@@ -342,6 +380,7 @@ export default function StudyApp({
             onReport={report}
             onMock={beginMock}
             onOpenMock={(id) => setView({ kind: "mockDone", id })}
+            onLearn={() => setView({ kind: "learn" })}
           />
         )}
         {(view.kind === "question" || view.kind === "feedback") && prog && (

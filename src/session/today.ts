@@ -3,7 +3,8 @@
  */
 import type { Bank } from "../engine/bank";
 import type { AnswerEvent, LearnerState } from "../engine/types";
-import { dueFacts, sessionPick, startOfDay, type SessionStart } from "./daily";
+import { dueFacts, newFactsSince, sessionPick, startOfDay, type SessionStart } from "./daily";
+import { taughtFacts } from "../learn/progress";
 import { studyPlan, type StudySettings } from "./plan";
 
 /** Rough seconds per question including feedback, for "about N minutes". */
@@ -27,19 +28,11 @@ export interface Today {
 export function today(state: LearnerState, bank: Bank, events: AnswerEvent[], settings: StudySettings, now: number, seedKey = ""): Today {
   const day = startOfDay(now);
   const quota = studyPlan(state, bank, settings, now).newPerDay;
-  const start: SessionStart = { startAnswers: state.answers, startedAt: now, dayStartedAt: day };
-  const before = new Set<string>();
-  const fresh = new Set<string>();
-  let answeredToday = 0;
-  for (const e of events) {
-    const f = bank.items.get(e.itemKey)?.factId;
-    if (e.at >= day) answeredToday++;
-    if (!f) continue;
-    if (e.at < day) before.add(f);
-    else if (!before.has(f)) fresh.add(f);
-  }
-  const newLeft = Math.max(0, quota - fresh.size);
-  const due = dueFacts(state, bank, now).length;
+  const taught = taughtFacts(settings);
+  const start: SessionStart = { startAnswers: state.answers, startedAt: now, dayStartedAt: day, taught };
+  const answeredToday = events.filter((e) => e.at >= day).length;
+  const newLeft = Math.max(0, quota - newFactsSince(events, bank, day, taught).size);
+  const due = dueFacts(state, bank, now, taught).length;
   const done = sessionPick(state, bank, events, start, now, seedKey, quota) === null;
   const minutes = done ? 0 : Math.max(1, Math.round(((newLeft + due) * SECONDS_PER_QUESTION) / 60));
   return { newLeft, due, answeredToday, done, minutes, start, quota };

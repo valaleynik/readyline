@@ -265,3 +265,11 @@ Same app, same sign-in. Individuals study on their own; agencies buy seats and h
 - Question: stem at 20/32, 65ch; "I'm sure" / "I'm guessing" stay disabled until an answer is picked. On phones the buttons pin to the bottom in thumb reach; desktop shows key hints (1 to 4, S, G, Enter).
 - Feedback, in order: verdict (Correct / Not quite, with a note that reads the confidence), the correct answer and your pick, Why, The law (quoted, with citation), Don't confuse (on a miss with a contrast fact).
 - End: answered, % correct, new facts; what changed (facts studied, today's share in blue); when to come back (`nextDueAt`, or "later today" when missed questions open the next session); then pass chance and the confidence grid.
+
+## Learn tab (lessons)
+
+- Lessons are data: `content/exams/nj-life/lessons/*.json`, typed blocks in `src/learn/schema.ts`, checked by `src/learn/validate.ts` (run by `npm run content`; failing lessons are not exported). Author's guide: `content/exams/nj-life/lessons/README.md`.
+- One player draws every lesson (`web/components/Learn.tsx`). Bank checks inside a lesson are answer events with context `learn`; the engine treats them exactly like session answers.
+- Finishing a lesson stores `{doneAt, facts}` in `study_settings.lessons` (migration 0006). Those facts become *taught*: `SessionStart.taught` tells the scheduler they are not new material; their first question is a review `TAUGHT_GAP_MS` (20 h) later, and facts taught today count toward today's new-fact quota (`newFactsSince`).
+- Mastery (`src/learn/progress.ts`): New, Seen (taught, unanswered), Learning (missed or stability < 3 d), Solid, Exam-ready (stability >= 21 d, last answer right, recall >= 0.9 now). Chapter rings weight the levels 0 / 0.15 / 0.4 / 0.75 / 1.
+- Weekly goal: distinct study days since Monday versus `study_settings.weekly_goal` (default 4). No streaks.

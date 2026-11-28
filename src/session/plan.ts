@@ -3,6 +3,7 @@
  * one setting (the exam date). It stores nothing; the session reads it to set the
  * day's new-fact quota, and readiness reads the same date to measure exam day.
  */
+import { taughtFacts, type LearnSettings } from "../learn/progress";
 import type { Bank } from "../engine/bank";
 import type { LearnerState } from "../engine/types";
 import { NEW_PER_DAY } from "./daily";
@@ -17,7 +18,7 @@ export const MIN_NEW = 5;
 /** Ceiling so a cram schedule never buries the learner. */
 export const MAX_NEW = 40;
 
-export interface StudySettings {
+export interface StudySettings extends LearnSettings {
   /** epoch ms of the exam; absent means no date set */
   examAt?: number;
   /** when the learner finished onboarding (epoch ms) */
@@ -46,7 +47,9 @@ function startOfDay(t: number): number {
 
 export function studyPlan(state: LearnerState, bank: Bank, settings: StudySettings, now: number): StudyPlan {
   const factsTotal = bank.factTopic.size;
-  const factsSeen = Object.keys(state.facts).filter((f) => bank.factTopic.has(f)).length;
+  // a fact taught in a finished lesson has been introduced, even before its first answer
+  const seen = new Set([...Object.keys(state.facts), ...Object.keys(taughtFacts(settings))]);
+  const factsSeen = [...seen].filter((f) => bank.factTopic.has(f)).length;
   const factsRemaining = Math.max(0, factsTotal - factsSeen);
   const base = { factsTotal, factsSeen, factsRemaining };
 

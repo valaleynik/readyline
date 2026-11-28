@@ -44,7 +44,7 @@ export interface AnswerEvent {
   /** learner's self-rating before answering. Recorded for calibration; the engine does not use it yet. */
   confidence?: "sure" | "guess";
   /** where the answer was given. The engine treats every answer the same way. */
-  context?: "baseline" | "session" | "mock";
+  context?: "baseline" | "session" | "mock" | "learn";
 }
 
 export interface Gaussian {

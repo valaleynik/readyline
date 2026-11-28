@@ -11,6 +11,8 @@ import { fileURLToPath } from "node:url";
 import type { Blueprint, ItemMeta } from "../engine/types";
 import type { SourceRecord, TopicFile } from "./schema";
 import { validateContent } from "./validate";
+import { loadLessons, validateLessons } from "../learn/validate";
+import type { Lesson } from "../learn/schema";
 
 const root = fileURLToPath(new URL("../../content", import.meta.url));
 
@@ -36,6 +38,8 @@ export interface ExportedBank {
   topicNames: Record<string, string>;
   items: DisplayItem[];
   facts: Record<string, DisplayFact>;
+  /** Learn tab lessons that pass every lesson check, in topic and order sequence */
+  lessons?: Lesson[];
 }
 
 export function exportBank(exam = "nj-life"): ExportedBank {
@@ -85,7 +89,14 @@ export function exportBank(exam = "nj-life"): ExportedBank {
     if (liveFacts.has(id)) continue;
     if (![...liveFacts].some((l) => facts[l]!.contrasts.includes(id))) delete facts[id];
   }
-  return { exam, blueprint, topicNames, items, facts };
+  // Lessons ship only if they pass every check and every bank item they use is live.
+  const failing = new Set(validateLessons(root, exam).findings.filter((f) => f.level === "error").map((f) => f.where.split(" ")[0]));
+  const liveIds = new Set(items.map((i) => i.id));
+  const lessons = loadLessons(root, exam)
+    .filter((l) => !failing.has(l.id))
+    .filter((l) => l.blocks.every((b) => (b.type === "check" || b.type === "traps" ? liveIds.has(b.item) : true)))
+    .sort((a, b) => a.topic.localeCompare(b.topic, undefined, { numeric: true }) || a.order - b.order);
+  return { exam, blueprint, topicNames, items, facts, lessons };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
@@ -93,5 +104,5 @@ if (process.argv[1] && fileURLToPath(import.meta.url) === process.argv[1]) {
   const b = exportBank();
   mkdirSync(dirname(out), { recursive: true });
   writeFileSync(out, JSON.stringify(b));
-  console.log(`exported ${b.items.length} live items, ${Object.keys(b.facts).length} facts -> ${out}`);
+  console.log(`exported ${b.items.length} live items, ${Object.keys(b.facts).length} facts, ${b.lessons?.length ?? 0} lessons -> ${out}`);
 }
