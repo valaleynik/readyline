@@ -219,7 +219,7 @@ function DateStep({
             </div>
           )}
           {plan.hasDate && plan.status === "on_track" && plan.factsRemaining > 0 ? (
-            <p className="ob__planLine">On track. You can change the date anytime.</p>
+            <p className="ob__planLine">On track for your date.</p>
           ) : (
             <p className="ob__planLine">{planLine(plan)}</p>
           )}
