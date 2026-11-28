@@ -1,0 +1,109 @@
+{
+  "id": "III.2-02-fair-discrimination",
+  "exam": "nj-life",
+  "topic": "III.2",
+  "order": 2,
+  "title": "What can and can't change your rate",
+  "length": "short",
+  "facts": [
+    "III2-20",
+    "III2-21",
+    "III2-30",
+    "III2-31",
+    "III2-40"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "What can and can't change your rate",
+      "paragraphs": [
+        "Underwriting sorts people into risk classes. New Jersey says which differences are fair game and which aren't."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Same class, same rate",
+      "paragraphs": [
+        "No one may discriminate in issuing or rating life insurance because of race, creed, color, national origin or ancestry.",
+        "Unfair discrimination is barred between people of the same class and equal life expectancy. Rating different risk classes differently is allowed.",
+        "Refusing, limiting or rating coverage solely because of blindness or another impairment is unfair, unless based on sound actuarial principles or actual or reasonably anticipated experience."
+      ],
+      "facts": [
+        "III2-20",
+        "III2-21",
+        "III2-30"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Which can't be a reason for a higher premium?",
+          "options": [
+            "Ancestry",
+            "Tobacco use",
+            "A hazardous hobby"
+          ],
+          "answer": 0,
+          "right": "Right. Ancestry is off limits.",
+          "wrong": "Not quite. Race, creed, color, national origin and ancestry can't be used.",
+          "facts": [
+            "III2-20"
+          ]
+        },
+        {
+          "question": "Two applicants in the same class and health. One pays more because of which agent sent the application. That's:",
+          "options": [
+            "Unfair discrimination within a class",
+            "Fine, agents can negotiate"
+          ],
+          "answer": 0,
+          "right": "Right. Same class and life expectancy means no unfair difference.",
+          "wrong": "Not quite. It's unfair discrimination between people of the same class.",
+          "facts": [
+            "III2-21"
+          ]
+        },
+        {
+          "question": "An insurer accepts nonsmokers whose mortality risk is at least as high as smokers'. Can it refuse all smokers?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. It can't refuse smokers if it accepts equally risky nonsmokers.",
+          "wrong": "Not quite. It may not refuse smokers in that case.",
+          "facts": [
+            "III2-31"
+          ]
+        },
+        {
+          "question": "A smoker quits and asks to be reclassified as a nonsmoker. The policy must disclose possible downsides, such as:",
+          "options": [
+            "A new contestability period",
+            "Losing the cash value"
+          ],
+          "answer": 0,
+          "right": "Right. And the reclassification follows the insurer's underwriting rules at the time.",
+          "wrong": "Not quite. It must disclose downsides like a new contestability period.",
+          "facts": [
+            "III2-40"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III2-20a"
+    },
+    {
+      "type": "check",
+      "item": "III2-21a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your rate can reflect real risk differences, like smoking or health. It can never reflect your race, religion, national origin or ancestry."
+    }
+  ]
+}

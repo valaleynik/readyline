@@ -1,0 +1,211 @@
+{
+  "id": "III.3-01-free-look",
+  "exam": "nj-life",
+  "topic": "III.3",
+  "order": 1,
+  "title": "Changing your mind: the free look",
+  "length": "long",
+  "facts": [
+    "III3-01",
+    "III3-02",
+    "III3-03",
+    "III3-04",
+    "III3-05",
+    "III3-06",
+    "III1-35",
+    "III3-10",
+    "III3-11",
+    "III3-12"
+  ],
+  "storyNumbers": [
+    "day 7",
+    "June 3",
+    "June 10",
+    "June 13",
+    "June 20",
+    "$900",
+    "$40",
+    "$940"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Changing your mind: the free look",
+      "paragraphs": [
+        "Jamal's new life policy was issued June 3. His producer hand-delivered it June 10.",
+        "After reading it at home, he isn't sure it's right for him. He paid $900 plus a $40 policy fee."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Jamal's question",
+      "lines": [
+        {
+          "who": "Jamal",
+          "text": "Is it too late to back out? I've had it a few days."
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "No. You have a free look period."
+        }
+      ],
+      "ask": {
+        "question": "A new individual life policy's free look must last at least:",
+        "options": [
+          "10 days after he receives it",
+          "10 days after issue",
+          "30 days after issue"
+        ],
+        "answer": 0,
+        "right": "Right. At least 10 days, counted from receipt.",
+        "wrong": "Not quite. At least 10 days after he receives the policy.",
+        "facts": [
+          "III3-01",
+          "III3-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "10 days from receipt",
+      "paragraphs": [
+        "An individual life policy gives the policyholder at least 10 days after receiving it to cancel for a prompt refund.",
+        "The clock starts when the policyholder receives it, not on the issue date.",
+        "The refund is all premium paid, including policy fees and other charges. To cancel, he mails or surrenders the policy to the insurer with a written request.",
+        "Group life is excluded. A directly solicited annuity gets at least 10 days too, refunding the account value with fees and charges."
+      ],
+      "facts": [
+        "III3-01",
+        "III3-02",
+        "III3-03",
+        "III3-04",
+        "III3-05",
+        "III3-06"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the date math",
+      "question": "Issued June 3, delivered June 10. The free look ends no earlier than:",
+      "options": [
+        "June 20",
+        "June 13",
+        "June 10"
+      ],
+      "answer": 0,
+      "right": "Right. 10 days from delivery, June 10.",
+      "wrong": "Not quite. Count 10 days from receipt on June 10: June 20.",
+      "facts": [
+        "III3-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III3-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "That counts from the issue date. The clock starts at delivery."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "No rule produces this date. Count 10 days from the day she received it."
+        },
+        {
+          "option": 3,
+          "tag": "Too generous",
+          "why": "The end of the month isn't the rule. It's 10 days from receipt."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Getting the money back",
+      "cases": [
+        {
+          "question": "Jamal cancels on day 7. His refund:",
+          "options": [
+            "$940, premium plus the policy fee",
+            "$900, fees aren't refunded",
+            "$900 minus 7 days of coverage"
+          ],
+          "answer": 0,
+          "right": "Right. All premium paid, fees and charges included.",
+          "wrong": "Not quite. The refund is all premium paid, including policy fees.",
+          "facts": [
+            "III3-03"
+          ]
+        },
+        {
+          "question": "If Jamal's policy had replaced an old one, how long would he have to return it for a full refund?",
+          "options": [
+            "30 days from delivery",
+            "10 days from delivery",
+            "10 days from issue"
+          ],
+          "answer": 0,
+          "right": "Right. Replacements get 30 days.",
+          "wrong": "Not quite. A replacement policy gets 30 days from delivery.",
+          "facts": [
+            "III1-35"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "The Buyer's Guide",
+      "paragraphs": [
+        "If the policy has an unconditional refund provision of at least 10 days, the Buyer's Guide may come with the policy.",
+        "Without one, it must be given before the insurer accepts the initial premium.",
+        "Policy data on an existing policy, covering 20 years from the prior anniversary, is available on request for a fee of up to $10."
+      ],
+      "facts": [
+        "III3-10",
+        "III3-11",
+        "III3-12"
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Don't mix these up",
+      "rows": [
+        {
+          "value": "10 days",
+          "label": "Free look on a new policy, from receipt",
+          "fact": "III3-01"
+        },
+        {
+          "value": "30 days",
+          "label": "Return a replacement policy, from delivery",
+          "fact": "III1-35"
+        },
+        {
+          "value": "$10",
+          "label": "Most an insurer may charge for policy data",
+          "fact": "III3-12"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III3-03a"
+    },
+    {
+      "type": "check",
+      "item": "III3-11a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Jamal, you have until June 20. Mail the policy back with a written request to cancel, and you'll get the full $940."
+      },
+      "client": "You get at least 10 days after you receive your policy to cancel for a full refund, fees included."
+    }
+  ]
+}

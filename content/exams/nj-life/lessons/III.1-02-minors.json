@@ -1,0 +1,99 @@
+{
+  "id": "III.1-02-minors",
+  "exam": "nj-life",
+  "topic": "III.1",
+  "order": 2,
+  "title": "When a teenager can sign",
+  "length": "short",
+  "facts": [
+    "III1-06",
+    "III1-07"
+  ],
+  "storyNumbers": [
+    "16",
+    "17",
+    "$1,500",
+    "$3,000",
+    "14",
+    "18"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When a teenager can sign",
+      "paragraphs": [
+        "Minors usually can't sign binding contracts. New Jersey makes an exception for insurance, starting at a specific age."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "15",
+      "paragraphs": [
+        "A minor at least 15 years old may contract for life insurance or annuities on his own life, or on someone he has an insurable interest in.",
+        "A minor 15 or older with no appointed guardian may give a valid receipt for insurance payments totaling up to $2,000 a year."
+      ],
+      "facts": [
+        "III1-06",
+        "III1-07"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Leo is 16 and wants a policy on his own life. Can he contract for it?",
+          "options": [
+            "Yes, he's at least 15",
+            "No, he must be 18",
+            "Only with a guardian's signature"
+          ],
+          "answer": 0,
+          "right": "Right. 15 is the age.",
+          "wrong": "Not quite. A minor at least 15 years old may contract for insurance on his own life.",
+          "facts": [
+            "III1-06"
+          ]
+        },
+        {
+          "question": "Ava, 17, is a beneficiary with no guardian. This year she's owed $3,000. Can she give a valid receipt for all of it?",
+          "options": [
+            "No, only up to $2,000 a year",
+            "Yes, any amount",
+            "No, nothing until she's 18"
+          ],
+          "answer": 0,
+          "right": "Right. Her receipt is good for up to $2,000 a year.",
+          "wrong": "Not quite. Up to $2,000 a year, if no guardian has been appointed.",
+          "facts": [
+            "III1-07"
+          ]
+        },
+        {
+          "question": "A 14-year-old wants to buy a policy on his own life. Can he contract for it himself?",
+          "options": [
+            "No, he must be at least 15",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Not until 15.",
+          "wrong": "Not quite. The minimum age is 15.",
+          "facts": [
+            "III1-06"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III1-06a"
+    },
+    {
+      "type": "check",
+      "item": "III1-07a"
+    },
+    {
+      "type": "wrapup",
+      "client": "At 15 you can buy life insurance on yourself, and collect up to $2,000 a year in payments without a guardian."
+    }
+  ]
+}

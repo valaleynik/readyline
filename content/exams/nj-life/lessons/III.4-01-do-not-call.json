@@ -1,0 +1,201 @@
+{
+  "id": "III.4-01-do-not-call",
+  "exam": "nj-life",
+  "topic": "III.4",
+  "order": 1,
+  "title": "Calling prospects: the do-not-call rules",
+  "length": "long",
+  "facts": [
+    "III4-01",
+    "III4-11",
+    "III4-02",
+    "III4-03",
+    "III4-04",
+    "III4-05",
+    "III4-06",
+    "III4-12",
+    "III4-13",
+    "III4-14",
+    "III4-15",
+    "III4-16",
+    "III4-17",
+    "III4-18"
+  ],
+  "storyNumbers": [
+    "8:30 a.m.",
+    "5:30 a.m.",
+    "10 months",
+    "2 months",
+    "20 months",
+    "six years",
+    "4 months",
+    "11 a.m."
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Calling prospects: the do-not-call rules",
+      "paragraphs": [
+        "Jess runs a small agency in Newark. She's starting her day with a list of people to call, some of them on the national do-not-call registry.",
+        "Her first call is at 8:30 a.m., to a prospect in California, where it's 5:30 a.m."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The first call",
+      "lines": [
+        {
+          "who": "Jess",
+          "text": "It's 8:30 here. That's a normal business hour, right?"
+        },
+        {
+          "who": "You, her compliance lead",
+          "me": true,
+          "text": "Whose clock counts?"
+        }
+      ],
+      "ask": {
+        "question": "Sales calls to a home are allowed only between 8 a.m. and 9 p.m.:",
+        "options": [
+          "At the called person's location",
+          "At the caller's location",
+          "Eastern time"
+        ],
+        "answer": 0,
+        "right": "Right. It's 5:30 a.m. in California, so she can't call yet.",
+        "wrong": "Not quite. The window is at the called person's location: it's 5:30 a.m. there.",
+        "facts": [
+          "III4-01",
+          "III4-11"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "8 a.m. to 9 p.m., their time",
+      "paragraphs": [
+        "Without prior consent, telephone solicitations to a residence are allowed only between 8 a.m. and 9 p.m. at the called person's location."
+      ],
+      "facts": [
+        "III4-01",
+        "III4-11"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Who you can call on the registry",
+      "paragraphs": [
+        "A seller may call a registered number if it has an established business relationship with the person, and the person hasn't asked it not to call. Such a call isn't a telephone solicitation under the rules.",
+        "A relationship based on a purchase lasts 18 months, also stated as 540 days. One based on an inquiry or application lasts three months, or 90 days.",
+        "A seller may also call with the person's express written agreement, or prior express invitation or permission.",
+        "National registrations are honored indefinitely, until the consumer cancels or the administrator removes the number."
+      ],
+      "facts": [
+        "III4-02",
+        "III4-12",
+        "III4-14",
+        "III4-05",
+        "III4-15",
+        "III4-06",
+        "III4-03",
+        "III4-13",
+        "III4-17"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Jess's list",
+      "question": "Which registered number can Jess call?",
+      "options": [
+        "A client who bought a policy 10 months ago",
+        "Someone who asked about a policy 4 months ago",
+        "A neighbor's referral from 2 months ago"
+      ],
+      "answer": 0,
+      "right": "Right. A purchase relationship lasts 18 months.",
+      "wrong": "Not quite. Only the purchase 10 months ago is inside its window: 18 months. An inquiry lasts three months, and a referral creates no relationship.",
+      "facts": [
+        "III4-14",
+        "III4-15"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III4-14b",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Being a former customer isn't enough. The relationship ended 18 months after the transaction."
+        },
+        {
+          "option": 2,
+          "tag": "Myth",
+          "why": "National registrations don't expire. They're honored indefinitely."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong rule",
+          "why": "Calling hours matter, but they don't make a registered number callable."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "When someone says stop",
+      "paragraphs": [
+        "When a consumer asks not to be called, the caller records the request and adds the number to its do-not-call list at the time of the request.",
+        "The request must be honored within a reasonable time, not more than 10 business days. After that, the seller may not call that person at all."
+      ],
+      "facts": [
+        "III4-18",
+        "III4-16",
+        "III4-04"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · The numbers",
+      "title": "Do-not-call numbers",
+      "rows": [
+        {
+          "value": "8 a.m. to 9 p.m.",
+          "label": "Calling hours, the called person's time",
+          "fact": "III4-11"
+        },
+        {
+          "value": "18 months",
+          "label": "Relationship after a purchase (540 days)",
+          "fact": "III4-14"
+        },
+        {
+          "value": "90 days",
+          "label": "Relationship after an inquiry (three months)",
+          "fact": "III4-15"
+        },
+        {
+          "value": "10 business days",
+          "label": "Longest time to honor a do-not-call request",
+          "fact": "III4-16"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III4-12a"
+    },
+    {
+      "type": "check",
+      "item": "III4-17a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Jess, wait until 11 a.m. our time for California. And log every 'don't call me' the moment you hear it."
+      },
+      "client": "If you ask us not to call, we'll note it right away and stop."
+    }
+  ]
+}

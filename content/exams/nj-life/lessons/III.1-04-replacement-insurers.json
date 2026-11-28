@@ -1,0 +1,94 @@
+{
+  "id": "III.1-04-replacement-insurers",
+  "exam": "nj-life",
+  "topic": "III.1",
+  "order": 4,
+  "title": "Replacing a policy: what the insurers owe you",
+  "length": "short",
+  "facts": [
+    "III1-34",
+    "III1-35",
+    "III1-36",
+    "III1-37"
+  ],
+  "storyNumbers": [
+    "14 months"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Replacing a policy: what the insurers owe you",
+      "paragraphs": [
+        "Once a replacement application is in, both insurers have jobs, and the new owner gets extra protection."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Five days, 30 days",
+      "paragraphs": [
+        "The replacing insurer must notify each existing insurer within five business days of receiving a completed application that indicates replacement.",
+        "The existing insurer then has five business days to tell the owner in writing about the right to get information on the existing policy's values.",
+        "The owner has 30 days from delivery to return the new policy for an unconditional full refund.",
+        "If the new insurer is the same as, or affiliated with, the old one, it must credit the time already served under the old policy's incontestability and suicide periods."
+      ],
+      "facts": [
+        "III1-34",
+        "III1-37",
+        "III1-35",
+        "III1-36"
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Three replacement numbers",
+      "rows": [
+        {
+          "value": "Five business days",
+          "label": "New insurer notifies the existing insurer",
+          "fact": "III1-34"
+        },
+        {
+          "value": "Five business days",
+          "label": "Existing insurer tells the owner about policy values",
+          "fact": "III1-37"
+        },
+        {
+          "value": "30 days",
+          "label": "Owner can return the new policy for a full refund",
+          "fact": "III1-35"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A 14 months old policy is replaced by a new one from the same insurer. The new policy's suicide period:",
+          "options": [
+            "Credits the 14 months already served",
+            "Starts over",
+            "Is waived"
+          ],
+          "answer": 0,
+          "right": "Right. Same or affiliated insurer: time already served counts.",
+          "wrong": "Not quite. The same or an affiliated insurer must credit the time already elapsed.",
+          "facts": [
+            "III1-36"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III1-34a"
+    },
+    {
+      "type": "check",
+      "item": "III1-35a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If you replace a policy, you have 30 days after delivery to change your mind and get every dollar back."
+    }
+  ]
+}

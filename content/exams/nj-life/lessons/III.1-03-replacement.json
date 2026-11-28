@@ -1,0 +1,176 @@
+{
+  "id": "III.1-03-replacement",
+  "exam": "nj-life",
+  "topic": "III.1",
+  "order": 3,
+  "title": "Replacing a policy: the producer's job",
+  "length": "long",
+  "facts": [
+    "III1-20",
+    "III1-21",
+    "III1-30",
+    "III1-31",
+    "III1-32",
+    "III1-33"
+  ],
+  "storyNumbers": [
+    "61",
+    "22 years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Replacing a policy: the producer's job",
+      "paragraphs": [
+        "Frank is 61 and has owned a whole life policy for 22 years. A new producer, Dana, has shown him a policy with a lower premium.",
+        "Frank is ready to sign today and cancel the old one tonight."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Frank's plan",
+      "lines": [
+        {
+          "who": "Frank",
+          "text": "I'll call my old company tonight and cancel. No point paying for two."
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Please don't, not yet."
+        }
+      ],
+      "ask": {
+        "question": "When should Frank cancel the old policy?",
+        "options": [
+          "After the new policy has been received",
+          "Tonight, once the application is signed",
+          "When the first new premium is paid"
+        ],
+        "answer": 0,
+        "right": "Right. Never cancel the old one until the new policy is in hand.",
+        "wrong": "Not quite. He shouldn't cancel the old policy until the new one has been received.",
+        "facts": [
+          "III1-20"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Don't cancel first",
+      "paragraphs": [
+        "Never cancel the old policy until the new one has been received.",
+        "Replacing can be costly: early premiums on the old policy went to the insurer's selling and issuing costs, and a new policy may charge them all over again."
+      ],
+      "facts": [
+        "III1-20",
+        "III1-21"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "What the producer must do",
+      "paragraphs": [
+        "With every application, the producer submits a statement signed by the applicant and producer on whether the applicant has existing policies. If the answer is no, the producer's replacement duties are done.",
+        "If there is existing coverage, the producer presents the replacement notice and offers to read it, no later than when the application is taken.",
+        "Both the applicant and the producer sign the notice, and it stays with the applicant.",
+        "The producer also gives the applicant the original or a copy of all sales material when the application is completed."
+      ],
+      "facts": [
+        "III1-30",
+        "III1-31",
+        "III1-32",
+        "III1-33"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A different client",
+      "title": "Rosa signs the existing-coverage statement saying she has no other life policies or annuities.",
+      "question": "What else must the producer do about replacement?",
+      "options": [
+        "Nothing, her replacement duties are complete",
+        "Read the replacement notice aloud anyway",
+        "Notify every insurer Rosa has used"
+      ],
+      "answer": 0,
+      "right": "Right. A 'no' on the signed statement completes the producer's replacement duties.",
+      "wrong": "Not quite. If the answer is no, the producer's replacement duties are complete.",
+      "facts": [
+        "III1-30"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III1-32a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "The producer signs too. Both names go on the notice."
+        },
+        {
+          "option": 2,
+          "tag": "Half right",
+          "why": "The applicant signs as well, and keeps it."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong party",
+          "why": "The existing insurer doesn't sign the notice. It's the applicant and the producer."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Frank's paperwork",
+      "cases": [
+        {
+          "question": "Dana used a brochure and a printed illustration with Frank. When must he get them, or copies?",
+          "options": [
+            "When the application is completed",
+            "When the policy is delivered",
+            "Only if he asks"
+          ],
+          "answer": 0,
+          "right": "Right. At the time the application is completed.",
+          "wrong": "Not quite. The original or a copy of all sales material goes to him when the application is completed.",
+          "facts": [
+            "III1-33"
+          ]
+        },
+        {
+          "question": "Who keeps the signed replacement notice?",
+          "options": [
+            "Frank",
+            "Dana",
+            "The new insurer"
+          ],
+          "answer": 0,
+          "right": "Right. It's left with the applicant.",
+          "wrong": "Not quite. The notice stays with the applicant.",
+          "facts": [
+            "III1-32"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III1-30a"
+    },
+    {
+      "type": "check",
+      "item": "III1-31a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Frank, let's read this replacement notice together and sign it. Keep paying the old policy until the new one is in your hands."
+      },
+      "client": "Replacing a policy can cost you, because you may pay the up-front costs twice. Never cancel the old one until the new one arrives."
+    }
+  ]
+}

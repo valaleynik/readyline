@@ -1,0 +1,161 @@
+{
+  "id": "III.1-01-the-application",
+  "exam": "nj-life",
+  "topic": "III.1",
+  "order": 1,
+  "title": "The application: who can touch it",
+  "length": "long",
+  "facts": [
+    "III1-01",
+    "III1-02",
+    "III1-03",
+    "III1-04",
+    "III1-05"
+  ],
+  "storyNumbers": [
+    "44",
+    "two pounds"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The application: who can touch it",
+      "paragraphs": [
+        "Nadia is a new producer. She's reviewing Marcus's life application before sending it in, and she spots a blank: he skipped the tobacco question.",
+        "She's pretty sure he doesn't smoke. It would take two seconds to check the box herself."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The blank box",
+      "lines": [
+        {
+          "who": "Nadia",
+          "text": "He told me at lunch he's never smoked. Can I just fill it in?"
+        },
+        {
+          "who": "You, her manager",
+          "me": true,
+          "text": "Stop. Whose application is it?"
+        }
+      ],
+      "ask": {
+        "question": "Before anyone but Marcus changes his written application, New Jersey requires:",
+        "options": [
+          "Marcus's written consent",
+          "The insurer's approval",
+          "Nadia's initials next to the change"
+        ],
+        "answer": 0,
+        "right": "Right. No one but the applicant may alter it without the applicant's written consent.",
+        "wrong": "Not quite. No one other than the applicant may alter it without the applicant's written consent.",
+        "facts": [
+          "III1-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Only the applicant",
+      "paragraphs": [
+        "No one other than the applicant may alter a written application without the applicant's written consent.",
+        "The one exception: the insurer may add notes for administrative purposes, clearly marked as not coming from the applicant.",
+        "And on written request after a reinstatement or renewal, the insurer must provide a copy of that application within 30 days."
+      ],
+      "facts": [
+        "III1-01",
+        "III1-02",
+        "III1-05"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III1-01a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "The insurer can't approve changes to the applicant's answers. Only the applicant can."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong person",
+          "why": "The beneficiary has no say over the application. It's the applicant's."
+        },
+        {
+          "option": 3,
+          "tag": "Sounds official",
+          "why": "Initialing and telling him afterward is still altering it without his written consent."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A small mistake",
+      "title": "Marcus, 44, wrote his weight two pounds lighter than the truth. At his real weight the insurer would have issued the same policy at the same premium. He dies within the contestable period.",
+      "question": "Can the insurer deny the claim over that answer?",
+      "options": [
+        "No, it didn't affect the risk",
+        "Yes, any false statement voids it",
+        "Yes, but it refunds premiums"
+      ],
+      "answer": 0,
+      "right": "Right. A false statement only bars recovery if it materially affected acceptance of the risk or the hazard assumed.",
+      "wrong": "Not quite. A false statement bars recovery only if it was material to accepting the risk or the hazard assumed.",
+      "facts": [
+        "III1-03"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · In court",
+      "cases": [
+        {
+          "question": "The insurer wants to use Marcus's application as evidence in a lawsuit. It can, only if:",
+          "options": [
+            "A copy was attached to or endorsed on the policy when issued",
+            "He signed it in front of the producer",
+            "The insurer kept the original"
+          ],
+          "answer": 0,
+          "right": "Right. Otherwise the application isn't admissible.",
+          "wrong": "Not quite. It's admissible only if a copy was attached to or endorsed on the policy when issued.",
+          "facts": [
+            "III1-04"
+          ]
+        },
+        {
+          "question": "Which of these may the insurer add to the application on its own?",
+          "options": [
+            "An office code marked as not from the applicant",
+            "A missing medical answer from the producer's notes",
+            "A corrected date of birth"
+          ],
+          "answer": 0,
+          "right": "Right. Administrative insertions only, marked clearly as not the applicant's.",
+          "wrong": "Not quite. Only administrative insertions clearly marked as not attributable to the applicant.",
+          "facts": [
+            "III1-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III1-03a"
+    },
+    {
+      "type": "check",
+      "item": "III1-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Nadia, send it back to Marcus to answer himself, or get his written consent first. It's his application, not ours."
+      },
+      "client": "Your application is yours. No one can change your answers without your written consent."
+    }
+  ]
+}

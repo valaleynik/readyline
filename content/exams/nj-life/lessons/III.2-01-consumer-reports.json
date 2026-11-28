@@ -1,0 +1,166 @@
+{
+  "id": "III.2-01-consumer-reports",
+  "exam": "nj-life",
+  "topic": "III.2",
+  "order": 1,
+  "title": "When the insurer checks up on you",
+  "length": "long",
+  "facts": [
+    "III2-01",
+    "III2-02",
+    "III2-03",
+    "III2-04",
+    "III2-05",
+    "III2-06",
+    "III2-07"
+  ],
+  "storyNumbers": [
+    "$2 million",
+    "10",
+    "30",
+    "45",
+    "90"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When the insurer checks up on you",
+      "paragraphs": [
+        "Elena applied for a $2 million policy. A week later her neighbor mentions that someone called asking about her habits and reputation.",
+        "Then a letter arrives: her application has been declined."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Elena calls",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Someone was asking my neighbors about me? Is that even legal?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "It is. It has a name, and rules."
+        }
+      ],
+      "ask": {
+        "question": "A report built from interviews about someone's character, reputation and way of living is:",
+        "options": [
+          "An investigative consumer report",
+          "An attending physician statement",
+          "A motor vehicle record"
+        ],
+        "answer": 0,
+        "right": "Right. It covers character, general reputation, personal characteristics and mode of living.",
+        "wrong": "Not quite. That's an investigative consumer report.",
+        "facts": [
+          "III2-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "3 and 5",
+      "paragraphs": [
+        "Written disclosure of an investigative consumer report must be mailed or delivered to the consumer no later than 3 days after the report is first requested.",
+        "If the consumer asks in writing, the nature and scope of the investigation must be explained in writing within 5 days."
+      ],
+      "facts": [
+        "III2-01",
+        "III2-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III2-03a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "The Medical Information Bureau holds medical history, not neighbor interviews."
+        },
+        {
+          "option": 1,
+          "tag": "Too narrow",
+          "why": "A driving record doesn't involve talking to neighbors and coworkers."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong source",
+          "why": "That comes from the applicant's doctor, not people who know him."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "If it leads to a decline",
+      "paragraphs": [
+        "An insurer that takes adverse action based in whole or part on a consumer report must notify the consumer.",
+        "The notice must say the reporting agency didn't make the decision and can't give the specific reasons.",
+        "It must tell the consumer of the right to a free copy of the report, requested within 60 days, and the right to dispute it with the reporting agency."
+      ],
+      "facts": [
+        "III2-04",
+        "III2-05",
+        "III2-06",
+        "III2-07"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The decline letter",
+      "question": "Elena thinks the report is wrong. Who does she dispute it with?",
+      "options": [
+        "The consumer reporting agency",
+        "The insurer's underwriters",
+        "The insurance commissioner"
+      ],
+      "answer": 0,
+      "right": "Right. Disputes go to the consumer reporting agency.",
+      "wrong": "Not quite. She disputes the report's accuracy with the consumer reporting agency.",
+      "facts": [
+        "III2-07"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Three numbers",
+      "title": "Consumer report deadlines",
+      "rows": [
+        {
+          "value": "3 days",
+          "label": "Disclose the report after it's first requested",
+          "fact": "III2-01"
+        },
+        {
+          "value": "5 days",
+          "label": "Explain its nature and scope, on written request",
+          "fact": "III2-02"
+        },
+        {
+          "value": "60 days",
+          "label": "To request a free copy after adverse action",
+          "fact": "III2-06"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III2-01a"
+    },
+    {
+      "type": "check",
+      "item": "III2-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Elena, you can get a free copy of the report if you ask within 60 days, and dispute anything wrong with the agency that made it."
+      },
+      "client": "If an insurer turns you down based on a consumer report, you'll be told, and you can see the report for free and dispute it."
+    }
+  ]
+}
