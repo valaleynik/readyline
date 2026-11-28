@@ -265,7 +265,7 @@ save({"id": "I.4-03-index-crediting", "exam": "nj-life", "topic": "I.4", "order"
     {"option": 2, "tag": "Forgot one", "why": "That's half of 12% with the spread forgotten."},
     {"option": 3, "tag": "Skipped a step", "why": "That subtracts the spread from the full gain and skips the participation rate."}]},
   {"type": "cases", "part": "Part 2 · Fine print", "cases": [
-    P("The index reports a 8% total return, and 2% of it came from dividends. The gain used for crediting is usually:", ["6%", "8%", "10%"], 0,
+    P("The index reports an 8% total return, and 2% of it came from dividends. The gain used for crediting is usually:", ["6%", "8%", "10%"], 0,
       "Right. Index gains are usually figured without dividends.", "Not quite. Dividends are usually left out, so it's 6%.", ["I4-24"]),
     P("Dev's contract measures point-to-point. That means the index is compared:", ["At two dates, like the start and end of the period", "Every day, averaged", "At its highest point"], 0,
       "Right. Two points in time, such as the beginning and end.", "Not quite. Point-to-point compares the index level at two points in time.", ["I4-27"]),

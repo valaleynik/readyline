@@ -362,7 +362,7 @@ function StepView({
   events: AnswerEvent[];
   settings: StudySettings;
 }) {
-  const src = (f: string) => <Source data={data} fact={f} />;
+  const src = (fs: string[]) => <Sources data={data} facts={fs} />;
   if (step.kind === "numbersQuiz") {
     const b = step.block;
     const opts = b.rows.map((r) => r.value);
@@ -441,9 +441,7 @@ function StepView({
           {b.part && <p className="rl-overline">{b.part}</p>}
           {b.title && <h2 className="ls__h2">{b.title}</h2>}
           <PromptView id={key} p={b} answers={answers} answer={answer} />
-          {b.facts.slice(0, 1).map((f) => (
-            <div key={f}>{src(f)}</div>
-          ))}
+          {src(b.facts)}
         </>
       );
     case "rule":
@@ -470,9 +468,7 @@ function StepView({
               <p className="ls-time__cap">{b.timeline.caption}</p>
             </div>
           )}
-          {b.facts.map((f) => (
-            <div key={f}>{src(f)}</div>
-          ))}
+          {src(b.facts)}
         </>
       );
     case "tryit":
@@ -483,9 +479,7 @@ function StepView({
           {b.widget === "grace-calendar" && <GraceCalendar params={b.params} />}
           {b.widget === "index-credit" && <IndexCredit params={b.params} />}
           {b.widget === "loss-protection" && <LossProtection params={b.params} />}
-          {b.facts.slice(0, 1).map((f) => (
-            <div key={f}>{src(f)}</div>
-          ))}
+          {src(b.facts)}
         </>
       );
     case "traps":
@@ -497,9 +491,7 @@ function StepView({
           {b.cases.map((c, j) => (
             <div key={j} className="ls-case">
               <PromptView id={`${key}c${j}`} p={c} answers={answers} answer={answer} chips />
-              {c.facts.slice(0, 1).map((f) => (
-                <div key={f}>{src(f)}</div>
-              ))}
+              {src(c.facts)}
             </div>
           ))}
         </>
@@ -625,14 +617,19 @@ function Wrapup({
 
 /* ------------------------------------------------------------------ pieces */
 
-function Source({ data, fact }: { data: ExportedBank; fact: string }) {
-  const f = data.facts[fact];
-  if (!f) return null;
+/** one "Where this comes from" box per step, listing every source the step relies on */
+function Sources({ data, facts }: { data: ExportedBank; facts: string[] }) {
+  const fs = [...new Set(facts)].map((id) => data.facts[id]).filter((f): f is NonNullable<typeof f> => !!f);
+  if (!fs.length) return null;
   return (
     <details className="ls-src">
-      <summary>Where this comes from</summary>
-      <p className="ls-src__q">&ldquo;{f.quote}&rdquo;</p>
-      <p className="ls-src__c">{f.citation}</p>
+      <summary>Where this comes from{fs.length > 1 ? ` (${fs.length} sources)` : ""}</summary>
+      {fs.map((f, k) => (
+        <div key={k} className="ls-src__item">
+          <p className="ls-src__q">&ldquo;{f.quote}&rdquo;</p>
+          <p className="ls-src__c">{f.citation}</p>
+        </div>
+      ))}
     </details>
   );
 }
