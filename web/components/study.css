@@ -75,10 +75,10 @@ button:focus-visible { outline: none; box-shadow: var(--focus-ring); }
 .calib { margin: 24px 0; }
 .calibTitle { font-weight: 600; margin-bottom: 10px; }
 .grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-.cell { border-radius: 10px; padding: 12px 14px; border: 1px solid var(--line); }
-.cell.solid { background: var(--good-bg); }
-.cell.danger { background: var(--bad-bg); border-color: var(--bad); }
-.cell.lucky { background: var(--warn-bg); }
+.cell { border-radius: var(--radius-md); padding: 12px 14px; border: 0; background: var(--surface); }
+.cell.solid { background: var(--ontrack-tint); }
+.cell.danger { background: var(--behind-tint); }
+.cell.lucky { background: var(--action-tint); }
 .cellValue { font-size: 24px; font-weight: 600; font-variant-numeric: tabular-nums; }
 .cellLabel { font-weight: 600; font-size: 14px; }
 .cellNote { font-size: 13px; color: var(--muted); }
@@ -106,9 +106,9 @@ button:focus-visible { outline: none; box-shadow: var(--focus-ring); }
 .sections th:nth-child(n+2) { text-align: right; }
 .sections tr.weak td { background: var(--bad-bg); }
 
-.chance { border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin: 0 0 24px; }
-.chanceTitle { font-size: 13px; color: var(--muted); font-weight: 600; }
-.chanceValue { font-family: var(--font-sans); font-size: 32px; margin: 4px 0 6px; }
+.chance { border: 0; background: var(--surface); border-radius: var(--radius-lg); padding: 24px; margin: 0 0 24px; }
+.chanceTitle { font: 600 12px/20px var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.chanceValue { font: 700 31px/36px var(--font-display); letter-spacing: -0.03em; margin: 8px 0; }
 .chance.locked .chanceValue { color: var(--muted); }
 .chanceNote { font-size: 14px; color: var(--muted); margin: 4px 0; }
 .checks { list-style: none; padding: 0; margin: 10px 0 0; font-size: 14px; color: var(--muted); }

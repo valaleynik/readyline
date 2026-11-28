@@ -120,16 +120,17 @@ a { color: inherit; text-underline-offset: 4px; }
 .ss-bar { position: sticky; top: 64px; z-index: 5; background: var(--canvas); display: flex; align-items: center; gap: 16px;
   max-width: 720px; margin: 0 auto 32px; padding: 16px 0; }
 .ss-bar__track { position: relative; flex: 1; height: 8px; border-radius: 4px; background: var(--hairline); }
-.ss-bar__fill { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--ontrack-dot); transition: width 0.4s ease-in-out; }
+.ss-bar__fill { position: absolute; inset: 0 auto 0 0; border-radius: 4px; background: var(--action); transition: width 0.4s ease-in-out; }
 .ss-bar__label { font: 500 13px/20px var(--font-sans); color: var(--ink-muted); white-space: nowrap; font-variant-numeric: tabular-nums; }
-.ss-bar__plus { position: absolute; top: -24px; transform: translateX(-50%); font: 700 13px/20px var(--font-sans); color: var(--ontrack-ink);
+.ss-bar__plus { position: absolute; top: -24px; transform: translateX(-50%); font: 700 13px/20px var(--font-sans); color: var(--action-ink);
   pointer-events: none; animation: ss-plus 0.9s ease-out forwards; }
 @keyframes ss-plus { 0% { opacity: 0; transform: translate(-50%, 8px); } 20% { opacity: 1; } 100% { opacity: 0; transform: translate(-50%, -12px); } }
 @media (prefers-reduced-motion: reduce) { .ss-bar__plus { display: none; } .ss-bar__fill { transition: none; } }
 
 .ss__meta { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin-bottom: 16px; }
 .ss__topic { font: 500 13px/20px var(--font-sans); color: var(--ink-muted); }
-.ss__stem { margin: 0 0 24px; max-width: 65ch; color: var(--ink); }
+.ss__stem { margin: 0 0 24px; max-width: 34ch; color: var(--ink); font: 600 25px/34px var(--font-display) !important; letter-spacing: -0.02em; }
+@media (max-width: 600px) { .ss__stem { font-size: 21px !important; line-height: 30px !important; } }
 .ss__options { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
 .ss__actions { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--hairline); }
 .ss__ask { margin: 0 0 16px; font: 500 13px/20px var(--font-sans); color: var(--ink-muted); }
@@ -171,14 +172,14 @@ a { color: inherit; text-underline-offset: 4px; }
 .sd__title { margin: 8px 0 16px; }
 .sd__lede { margin: 0 0 32px; color: var(--ink-muted); max-width: 60ch; }
 .sd__stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 32px; }
-.sd__stat { display: grid; gap: 4px; padding: 16px 0; border-top: 2px solid var(--ink); }
+.sd__stat { display: grid; gap: 4px; padding: 16px; border-radius: var(--radius-lg); background: var(--surface); }
 .sd__num { font: 700 39px/44px var(--font-display); letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 .sd__lab { font: 500 13px/20px var(--font-sans); color: var(--ink-muted); }
 .sd__card { margin-bottom: 16px; }
 .sd__big { margin: 8px 0; font: 700 20px/28px var(--font-display); }
 .sd__material { display: flex; height: 8px; border-radius: 4px; background: var(--hairline); overflow: hidden; margin: 16px 0 8px; }
 .sd__material--before { background: var(--ink); }
-.sd__material--today { background: var(--ontrack-dot); }
+.sd__material--today { background: var(--action); }
 
 /* Phones: the answer buttons live in thumb reach, pinned to the bottom of the screen. */
 @media (max-width: 600px) {
