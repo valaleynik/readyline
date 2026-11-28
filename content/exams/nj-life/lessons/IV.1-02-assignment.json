@@ -1,0 +1,80 @@
+{
+  "id": "IV.1-02-assignment",
+  "exam": "nj-life",
+  "topic": "IV.1",
+  "order": 2,
+  "title": "Using a policy as collateral",
+  "length": "short",
+  "facts": [
+    "IV1-01",
+    "IV1-02"
+  ],
+  "storyNumbers": [
+    "$80,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Using a policy as collateral",
+      "paragraphs": [
+        "Owen needs an $80,000 business loan. His bank will lend it if he assigns his life policy to the bank as collateral."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Pledge or transfer",
+      "paragraphs": [
+        "If the owner alone can change the beneficiary, he may assign the policy by pledge, or by transfer of title, with an assignment he signs alone.",
+        "After an assignment, the insurer may deal with the assignee as owner or pledgee until it receives written notice at its home office that the assignment has ended."
+      ],
+      "facts": [
+        "IV1-02",
+        "IV1-01"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Owen pays off the loan but never tells the insurer. Who can the insurer still deal with under the assignment?",
+          "options": [
+            "The bank",
+            "Owen only",
+            "Neither, until a court decides"
+          ],
+          "answer": 0,
+          "right": "Right. Until written notice reaches its home office, it may deal with the bank.",
+          "wrong": "Not quite. Until it gets written notice at its home office, the insurer may keep dealing with the bank.",
+          "facts": [
+            "IV1-01"
+          ]
+        },
+        {
+          "question": "Does Owen need his beneficiary's consent to assign the policy, if he alone can change the beneficiary?",
+          "options": [
+            "No, he can sign the assignment alone",
+            "Yes, always"
+          ],
+          "answer": 0,
+          "right": "Right. An assignment executed by the owner alone works.",
+          "wrong": "Not quite. If he alone can change the beneficiary, he can assign the policy alone.",
+          "facts": [
+            "IV1-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV1-01a"
+    },
+    {
+      "type": "check",
+      "item": "IV1-02a"
+    },
+    {
+      "type": "wrapup",
+      "client": "You can pledge your policy as collateral for a loan. When it's paid off, notify the insurer in writing so it stops dealing with the lender."
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "id": "IV.5-01-social-security",
+  "exam": "nj-life",
+  "topic": "IV.5",
+  "order": 1,
+  "title": "Social Security: insured status and ages",
+  "length": "short",
+  "facts": [
+    "IV5-01",
+    "IV5-02",
+    "IV5-03",
+    "IV5-04"
+  ],
+  "storyNumbers": [
+    "2027",
+    "65",
+    "66"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Social Security: insured status and ages",
+      "paragraphs": [
+        "Social Security fills part of a family's need when a worker dies or retires. Producers plan around it, so the exam tests a few numbers."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "40 quarters",
+      "paragraphs": [
+        "A worker with 40 quarters of coverage is fully insured.",
+        "A worker is currently insured with at least 6 quarters of coverage in the 13-quarter period ending with the quarter of death or entitlement.",
+        "Early retirement age is 62 for a worker's own benefit, and 60 for a widow's or widower's benefit. For anyone who reaches 62 after 2021, full retirement age is 67."
+      ],
+      "facts": [
+        "IV5-01",
+        "IV5-02",
+        "IV5-04",
+        "IV5-03"
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Four numbers",
+      "rows": [
+        {
+          "value": "40 quarters",
+          "label": "Fully insured",
+          "fact": "IV5-01"
+        },
+        {
+          "value": "6 of 13 quarters",
+          "label": "Currently insured",
+          "fact": "IV5-02"
+        },
+        {
+          "value": "62",
+          "label": "Earliest retirement benefit on your own record",
+          "fact": "IV5-04"
+        },
+        {
+          "value": "67",
+          "label": "Full retirement age, reaching 62 after 2021",
+          "fact": "IV5-03"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A worker reaches 62 in 2027. Her full retirement age:",
+          "options": [
+            "67",
+            "66",
+            "65"
+          ],
+          "answer": 0,
+          "right": "Right. Reaching 62 after 2021 means 67.",
+          "wrong": "Not quite. For anyone who reaches 62 after 2021, it's 67.",
+          "facts": [
+            "IV5-03"
+          ]
+        },
+        {
+          "question": "A widow wants survivor benefits as early as possible. Earliest age:",
+          "options": [
+            "60",
+            "62",
+            "65"
+          ],
+          "answer": 0,
+          "right": "Right. 60 for a widow's or widower's benefit.",
+          "wrong": "Not quite. It's 60 for a widow's or widower's benefit.",
+          "facts": [
+            "IV5-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV5-01a"
+    },
+    {
+      "type": "check",
+      "item": "IV5-02a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Social Security can cover part of your family's needs. Full retirement age is 67 for anyone reaching 62 after 2021."
+    }
+  ]
+}

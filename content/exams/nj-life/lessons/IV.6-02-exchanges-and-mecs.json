@@ -1,0 +1,166 @@
+{
+  "id": "IV.6-02-exchanges-and-mecs",
+  "exam": "nj-life",
+  "topic": "IV.6",
+  "order": 2,
+  "title": "Swapping policies, and overfunding them",
+  "length": "long",
+  "facts": [
+    "IV6-03",
+    "IV6-04",
+    "IV6-07",
+    "IV6-08"
+  ],
+  "storyNumbers": [
+    "20-year",
+    "2026",
+    "1035"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Swapping policies, and overfunding them",
+      "paragraphs": [
+        "Walt has an old life policy with a lot of gain in it. He wants to swap it for a newer product without paying tax on the gain.",
+        "Section 1035 says which swaps are allowed."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Walt's options",
+      "lines": [
+        {
+          "who": "Walt",
+          "text": "Can I trade my life policy for an annuity without a tax bill?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Yes. Going the other way is where people get caught."
+        }
+      ],
+      "ask": {
+        "question": "A life insurance policy can be exchanged tax-free for:",
+        "options": [
+          "Life, an endowment, an annuity or qualified long-term care",
+          "An annuity only",
+          "Anything the insurer offers"
+        ],
+        "answer": 0,
+        "right": "Right. All four.",
+        "wrong": "Not quite. Life can go to life, an endowment, an annuity or a qualified long-term care contract.",
+        "facts": [
+          "IV6-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Life can go anywhere. Annuities can't.",
+      "paragraphs": [
+        "Exchanging life insurance for another life contract, an endowment, an annuity or a qualified long-term care contract recognizes no gain or loss.",
+        "An annuity can be exchanged tax-free only for another annuity or a qualified long-term care contract."
+      ],
+      "facts": [
+        "IV6-03",
+        "IV6-04"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV6-04b",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Qualifies",
+          "why": "Life for life is allowed."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "Life for an annuity is allowed. It's the reverse that isn't."
+        },
+        {
+          "option": 3,
+          "tag": "Qualifies",
+          "why": "Annuity for annuity is allowed."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Modified endowment contracts",
+      "paragraphs": [
+        "A contract entered into on or after June 21, 1988 that fails the 7-pay test is a modified endowment contract.",
+        "A contract received in exchange for a modified endowment contract is also one."
+      ],
+      "facts": [
+        "IV6-07",
+        "IV6-08"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · More swaps",
+      "cases": [
+        {
+          "question": "Walt's wife wants to exchange her annuity for a 20-year term policy, tax-free. Allowed?",
+          "options": [
+            "No, an annuity can only go to an annuity or qualified long-term care",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Annuities can't move into life insurance tax-free.",
+          "wrong": "Not quite. An annuity can only be exchanged for another annuity or a qualified long-term care contract.",
+          "facts": [
+            "IV6-04"
+          ]
+        },
+        {
+          "question": "A policy issued in 2026 fails the 7-pay test. It's:",
+          "options": [
+            "A modified endowment contract",
+            "Still regular life insurance",
+            "An annuity"
+          ],
+          "answer": 0,
+          "right": "Right. Failing the 7-pay test makes it a MEC.",
+          "wrong": "Not quite. A contract failing the 7-pay test is a modified endowment contract.",
+          "facts": [
+            "IV6-07"
+          ]
+        },
+        {
+          "question": "Walt exchanges a MEC for a new policy that would pass the 7-pay test. The new policy is:",
+          "options": [
+            "Still a MEC",
+            "Regular life insurance"
+          ],
+          "answer": 0,
+          "right": "Right. Once a MEC, exchanges stay MECs.",
+          "wrong": "Not quite. A contract received for a MEC is also a MEC.",
+          "facts": [
+            "IV6-08"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV6-04a"
+    },
+    {
+      "type": "check",
+      "item": "IV6-08a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Walt, you can move the life policy into an annuity tax-free. Just know you can't move an annuity back into life insurance."
+      },
+      "client": "You can trade a life policy for an annuity without tax, but not the other way around."
+    }
+  ]
+}

@@ -1,0 +1,166 @@
+{
+  "id": "IV.2-01-group-term-tax",
+  "exam": "nj-life",
+  "topic": "IV.2",
+  "order": 1,
+  "title": "Group term life and the $50,000 line",
+  "length": "long",
+  "facts": [
+    "IV2-01",
+    "IV2-02",
+    "IV2-03",
+    "IV2-04",
+    "IV2-05"
+  ],
+  "storyNumbers": [
+    "$120,000",
+    "$70,000",
+    "$200",
+    "$40",
+    "$160",
+    "$0"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Group term life and the $50,000 line",
+      "paragraphs": [
+        "Priya's employer gives her $120,000 of group term life insurance. She's surprised to see a line for it on her pay stub, listed as income.",
+        "She never received any money for it."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Priya asks",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "Why am I taxed on insurance I didn't even buy?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Only on part of it. There's a line at $50,000."
+        }
+      ],
+      "ask": {
+        "question": "Which part of Priya's coverage creates taxable income?",
+        "options": [
+          "The cost of coverage above $50,000",
+          "All $120,000 of it",
+          "None, employer coverage is tax-free"
+        ],
+        "answer": 0,
+        "right": "Right. The cost of the $70,000 above $50,000.",
+        "wrong": "Not quite. The cost of employer group term coverage above $50,000 is taxable.",
+        "facts": [
+          "IV2-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "$50,000",
+      "paragraphs": [
+        "The cost of employer-provided group term coverage above $50,000 is taxable income to the employee.",
+        "That cost comes from IRS uniform premium tables in 5-year age brackets, not the employer's actual premium.",
+        "Whatever the employee paid toward the coverage reduces the taxable amount."
+      ],
+      "facts": [
+        "IV2-01",
+        "IV2-03",
+        "IV2-02"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the math",
+      "title": "The IRS table cost of Priya's $70,000 of excess coverage is $200 for the year. She paid $40 toward it through payroll.",
+      "question": "Her taxable amount:",
+      "options": [
+        "$160",
+        "$200",
+        "$40",
+        "$0"
+      ],
+      "answer": 0,
+      "right": "Right. $200 table cost minus the $40 she paid.",
+      "wrong": "Not quite. Subtract what she paid: $200 minus $40 is $160.",
+      "facts": [
+        "IV2-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV2-05a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Normally right. But with a charity as sole beneficiary all year, the rule doesn't apply."
+        },
+        {
+          "option": 2,
+          "tag": "Too much",
+          "why": "Even without the charity, the first $50,000 is never taxed."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "There's no half-cost rule. With a charity as sole beneficiary all year, none of it is taxable."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Exceptions",
+      "cases": [
+        {
+          "question": "Priya names a qualified charity as her sole beneficiary for the entire year. Her taxable amount:",
+          "options": [
+            "$0",
+            "$160",
+            "$200"
+          ],
+          "answer": 0,
+          "right": "Right. The imputed-income rule doesn't apply for that period.",
+          "wrong": "Not quite. With a charity as sole beneficiary all year, none of it is taxable.",
+          "facts": [
+            "IV2-05"
+          ]
+        },
+        {
+          "question": "An employer's plan favors key employees. What do key employees lose?",
+          "options": [
+            "The $50,000 exclusion",
+            "Their coverage",
+            "Nothing"
+          ],
+          "answer": 0,
+          "right": "Right. Discrimination costs key employees the exclusion.",
+          "wrong": "Not quite. Key employees lose the $50,000 exclusion.",
+          "facts": [
+            "IV2-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV2-02a"
+    },
+    {
+      "type": "check",
+      "item": "IV2-03a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Priya, you're only taxed on the cost of the coverage above $50,000, from an IRS table, minus anything you paid."
+      },
+      "client": "Employer group term life is tax-free up to $50,000. Above that, a small amount shows up as income on your pay stub."
+    }
+  ]
+}

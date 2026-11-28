@@ -1,0 +1,158 @@
+{
+  "id": "IV.1-01-insurable-interest",
+  "exam": "nj-life",
+  "topic": "IV.1",
+  "order": 1,
+  "title": "Who can insure whom",
+  "length": "long",
+  "facts": [
+    "IV1-10",
+    "IV1-11",
+    "IV1-12",
+    "IV1-13",
+    "IV1-14"
+  ],
+  "storyNumbers": [
+    "52",
+    "18"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who can insure whom",
+      "paragraphs": [
+        "Renee's divorce decree requires her ex-husband, Tom, to pay child support for their son until he's 18.",
+        "If Tom died, those payments would stop. Renee wants a policy on Tom's life, and Tom isn't thrilled."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Renee asks",
+      "lines": [
+        {
+          "who": "Renee",
+          "text": "We're divorced. Am I even allowed to insure him?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "The question is whether you'd lose money if he died."
+        }
+      ],
+      "ask": {
+        "question": "Does Renee have an insurable interest in Tom's life?",
+        "options": [
+          "Yes, she'd suffer a financial loss from his death",
+          "No, the marriage ended",
+          "Only with a court order"
+        ],
+        "answer": 0,
+        "right": "Right. She expects a financial advantage from his continued life and would lose it at his death.",
+        "wrong": "Not quite. She expects financial advantage from his life and would suffer loss at his death. That's an insurable interest.",
+        "facts": [
+          "IV1-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Would you lose money?",
+      "paragraphs": [
+        "A person has an insurable interest in another's life if he expects financial advantage from that person's continued life and would suffer loss from the death.",
+        "Someone liable for supporting a child or former spouse may buy a policy on that child or former spouse."
+      ],
+      "facts": [
+        "IV1-10",
+        "IV1-11"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Flip it around",
+      "title": "Tom pays support. He wants a policy on Renee, the former spouse he supports.",
+      "question": "Can he buy one?",
+      "options": [
+        "Yes, he's liable for her support",
+        "No, only the person receiving support can insure",
+        "No, the marriage ended"
+      ],
+      "answer": 0,
+      "right": "Right. The person liable for support may insure the child or former spouse.",
+      "wrong": "Not quite. New Jersey lets the person liable for supporting a former spouse buy a policy on her.",
+      "facts": [
+        "IV1-11"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV1-14a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Individual annuities aren't on the exempt list. Group coverage is."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds old",
+          "why": "Industrial life isn't exempt. Group life, group health, blanket and group annuities are."
+        },
+        {
+          "option": 3,
+          "tag": "Sounds special",
+          "why": "Juvenile policies aren't exempt. It's group coverage that is."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · When it goes wrong",
+      "cases": [
+        {
+          "question": "A stranger with no insurable interest insures a 52-year-old man and collects when he dies. Who may sue to get the money back?",
+          "options": [
+            "The insured's estate",
+            "The insurer",
+            "The Department of Banking and Insurance"
+          ],
+          "answer": 0,
+          "right": "Right. The insured or his estate may sue to recover those benefits.",
+          "wrong": "Not quite. The insured, or his estate, may sue to recover them.",
+          "facts": [
+            "IV1-12"
+          ]
+        },
+        {
+          "question": "An applicant falsely claimed to be the insured's business partner, and the insurer had no reason to doubt it. Is the insurer liable for relying on that?",
+          "options": [
+            "No, it may rely on the applicant in good faith",
+            "Yes, it must verify insurable interest itself"
+          ],
+          "answer": 0,
+          "right": "Right. Good-faith reliance protects it, except as the policy provides.",
+          "wrong": "Not quite. An insurer may rely in good faith on the applicant's statements about insurable interest.",
+          "facts": [
+            "IV1-13"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV1-11a"
+    },
+    {
+      "type": "check",
+      "item": "IV1-12a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Renee, you're allowed. You'd lose the support payments if Tom died, so you have an insurable interest in his life."
+      },
+      "client": "You can insure someone whose death would cost you money: a spouse, a business partner, or someone you depend on for support."
+    }
+  ]
+}

@@ -1,0 +1,164 @@
+{
+  "id": "IV.4-01-business-insurance",
+  "exam": "nj-life",
+  "topic": "IV.4",
+  "order": 1,
+  "title": "When a company insures its people",
+  "length": "long",
+  "facts": [
+    "IV4-01",
+    "IV4-02",
+    "IV4-10",
+    "IV4-11",
+    "IV4-12",
+    "IV4-13"
+  ],
+  "storyNumbers": [
+    "$1 million",
+    "two years",
+    "8 months",
+    "30 days"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When a company insures its people",
+      "paragraphs": [
+        "Hartwell Tools wants a $1 million policy on its head engineer, Sam. If he died, projects would stall and the company would lose money.",
+        "The owner also wants policies to buy back a shareholder's stock if one dies."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The owner asks",
+      "lines": [
+        {
+          "who": "Owner",
+          "text": "Can a company even own insurance on an employee?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Yes, if his death would cost the company money."
+        }
+      ],
+      "ask": {
+        "question": "A corporation has an insurable interest in:",
+        "options": [
+          "Directors, officers, employees and others whose death could cause it loss",
+          "Only its owners",
+          "No one, only people can"
+        ],
+        "answer": 0,
+        "right": "Right. Anyone whose death or disability might cause it financial loss.",
+        "wrong": "Not quite. It has an insurable interest in directors, officers, employees and others whose death or disability could cause it financial loss.",
+        "facts": [
+          "IV4-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Notice before issue",
+      "paragraphs": [
+        "A corporation has an insurable interest in its directors, officers and employees, and in a shareholder's life to carry out an agreement to buy back the shares at death or disability.",
+        "For employer-owned life insurance, the employee's written notice and consent must come before the contract is issued.",
+        "The notice must tell the employee the maximum face amount he could be insured for."
+      ],
+      "facts": [
+        "IV4-01",
+        "IV4-02",
+        "IV4-12",
+        "IV4-13"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The tax on the payout",
+      "title": "Without an exception, how much of the death proceeds can Hartwell receive tax-free?",
+      "question": "Tax-free amount:",
+      "options": [
+        "Only the premiums and other amounts it paid",
+        "All of it",
+        "None of it"
+      ],
+      "answer": 0,
+      "right": "Right. Absent an exception, the exclusion is capped at what the employer paid in.",
+      "wrong": "Not quite. Absent an exception, it's limited to the premiums and other amounts the employer paid.",
+      "facts": [
+        "IV4-10"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV4-11a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "That's the rule without an exception. Death while employed, with notice and consent, is the exception."
+        },
+        {
+          "option": 1,
+          "tag": "Myth",
+          "why": "A company being the beneficiary doesn't make proceeds taxable when the exception applies."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no cash value reduction. The proceeds are fully excluded."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Sam's story",
+      "cases": [
+        {
+          "question": "Notice and consent were done properly. Sam leaves Hartwell and dies 8 months later. The proceeds:",
+          "options": [
+            "Stay fully excludable: he was an employee within 12 months of death",
+            "Are taxable above premiums paid",
+            "Are fully taxable"
+          ],
+          "answer": 0,
+          "right": "Right. Employment at any time in the 12 months before death keeps the exclusion.",
+          "wrong": "Not quite. He was an employee within the 12 months before death, so they stay fully excludable.",
+          "facts": [
+            "IV4-11"
+          ]
+        },
+        {
+          "question": "Hartwell gets Sam's consent 30 days after the policy is issued. Is that in time?",
+          "options": [
+            "No, it must come before issue",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Notice and consent must be obtained before the contract is issued.",
+          "wrong": "Not quite. Notice and consent must come before the contract is issued.",
+          "facts": [
+            "IV4-12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV4-10a"
+    },
+    {
+      "type": "check",
+      "item": "IV4-13a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Before we issue Sam's policy, he needs written notice, including the maximum face amount, and he has to consent in writing."
+      },
+      "client": "Your company can insure key people. Get the employee's written consent before the policy is issued, or the payout can become taxable."
+    }
+  ]
+}

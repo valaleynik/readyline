@@ -1,0 +1,88 @@
+{
+  "id": "IV.6-03-annuity-penalty",
+  "exam": "nj-life",
+  "topic": "IV.6",
+  "order": 3,
+  "title": "The 10% penalty on annuity withdrawals",
+  "length": "short",
+  "facts": [
+    "IV6-05",
+    "IV6-06",
+    "IV6-10"
+  ],
+  "storyNumbers": [
+    "50",
+    "$15,000",
+    "$6,000",
+    "$600",
+    "$1,500",
+    "$0"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The 10% penalty on annuity withdrawals",
+      "paragraphs": [
+        "Deferred annuities are built for retirement. Pull taxable money out too early and there's an extra 10% on top of income tax."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "10% of the taxable part",
+      "paragraphs": [
+        "A taxable annuity distribution is generally subject to an additional 10% tax on the portion included in gross income.",
+        "It doesn't apply on or after age 59½, on or after the holder's death, or when it's attributable to the taxpayer becoming disabled."
+      ],
+      "facts": [
+        "IV6-05",
+        "IV6-06",
+        "IV6-10"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Nora, 50, withdraws $15,000. $6,000 is taxable earnings and no exception applies. Penalty:",
+          "options": [
+            "$600",
+            "$1,500",
+            "$0"
+          ],
+          "answer": 0,
+          "right": "Right. 10% of the $6,000 taxable portion.",
+          "wrong": "Not quite. 10% of the taxable portion only: $600.",
+          "facts": [
+            "IV6-05"
+          ]
+        },
+        {
+          "question": "Which payment before 59½ skips the penalty?",
+          "options": [
+            "A payment to the beneficiary after the holder's death",
+            "A withdrawal to pay tuition",
+            "A withdrawal during the surrender period"
+          ],
+          "answer": 0,
+          "right": "Right. Death is an exception.",
+          "wrong": "Not quite. Distributions on or after the holder's death are exempt.",
+          "facts": [
+            "IV6-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV6-05a"
+    },
+    {
+      "type": "check",
+      "item": "IV6-06b"
+    },
+    {
+      "type": "wrapup",
+      "client": "Withdraw annuity earnings before 59½ and you'll usually owe an extra 10% on the taxable part, unless it's for death or disability."
+    }
+  ]
+}

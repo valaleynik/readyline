@@ -1,0 +1,162 @@
+{
+  "id": "IV.7-01-living-benefits-and-viaticals",
+  "exam": "nj-life",
+  "topic": "IV.7",
+  "order": 1,
+  "title": "Cashing in while alive",
+  "length": "long",
+  "facts": [
+    "IV7-01",
+    "IV7-02",
+    "IV7-10",
+    "IV7-20",
+    "IV7-21",
+    "IV7-22"
+  ],
+  "storyNumbers": [
+    "$300,000",
+    "$100,000",
+    "$200,000",
+    "12 months",
+    "3"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Cashing in while alive",
+      "paragraphs": [
+        "Grace has a $300,000 policy. Her doctors say she likely has about 12 months to live, and she has bills now.",
+        "She's heard of two options: taking an accelerated death benefit, or selling the policy."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Grace asks",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "If I take money now, will I owe income tax on it?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "For someone terminally ill, the law treats it like a death benefit."
+        }
+      ],
+      "ask": {
+        "question": "An accelerated payment to a terminally ill insured is treated as:",
+        "options": [
+          "Paid by reason of death",
+          "Ordinary income",
+          "A loan"
+        ],
+        "answer": 0,
+        "right": "Right. The same favorable treatment as a death benefit.",
+        "wrong": "Not quite. It's treated as an amount paid by reason of death.",
+        "facts": [
+          "IV7-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Treated like a death benefit",
+      "paragraphs": [
+        "Amounts received on the life of a terminally ill or chronically ill insured are treated as paid by reason of death.",
+        "Accelerated death benefits are paid to the owner during the insured's lifetime and reduce the death benefit otherwise payable.",
+        "In New Jersey, the terminal-illness trigger must define a limited life span of no less than 6 months and no more than 24 months, as the policy specifies. Other triggers can include a condition needing extraordinary medical intervention, like a major organ transplant, or permanent institutional confinement."
+      ],
+      "facts": [
+        "IV7-01",
+        "IV7-02",
+        "IV7-21",
+        "IV7-20",
+        "IV7-22"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Grace takes $100,000",
+      "question": "What happens to her $300,000 death benefit?",
+      "options": [
+        "Drops to $200,000",
+        "Stays $300,000",
+        "Drops to the cash value"
+      ],
+      "answer": 0,
+      "right": "Right. The accelerated amount reduces the death benefit.",
+      "wrong": "Not quite. It's reduced by the amount paid early: $200,000.",
+      "facts": [
+        "IV7-21"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV7-20a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "The shortest a policy can set is 6 months, not 3."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "Close, but the range is 6 to 24 months."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "The longest is 24 months."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Selling the policy instead",
+      "paragraphs": [
+        "In a viatical settlement, the owner (the viator) sells the policy to a third party, the provider. The provider becomes the owner, pays the premiums and collects the death benefit."
+      ],
+      "facts": [
+        "IV7-10"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · If Grace sells",
+      "cases": [
+        {
+          "question": "After a viatical settlement, who pays the premiums?",
+          "options": [
+            "The provider that bought it",
+            "Grace",
+            "Her beneficiary"
+          ],
+          "answer": 0,
+          "right": "Right. The provider becomes the owner and pays.",
+          "wrong": "Not quite. The provider becomes owner, pays premiums and collects the benefit.",
+          "facts": [
+            "IV7-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV7-02a"
+    },
+    {
+      "type": "check",
+      "item": "IV7-10a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Grace, an accelerated benefit gets you money now and is treated like a death benefit for taxes. What's left still goes to your family."
+      },
+      "client": "If you're terminally or chronically ill, you may be able to use part of your death benefit now, generally with no income tax."
+    }
+  ]
+}

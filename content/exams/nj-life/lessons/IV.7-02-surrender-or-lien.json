@@ -1,0 +1,168 @@
+{
+  "id": "IV.7-02-surrender-or-lien",
+  "exam": "nj-life",
+  "topic": "IV.7",
+  "order": 2,
+  "title": "How the acceleration math works",
+  "length": "long",
+  "facts": [
+    "IV7-23",
+    "IV7-24",
+    "IV7-25",
+    "IV7-26"
+  ],
+  "storyNumbers": [
+    "$300,000",
+    "$60,000",
+    "$150,000",
+    "50%",
+    "$30,000",
+    "$20,000",
+    "$10,000",
+    "$1,200",
+    "$600",
+    "$0"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "How the acceleration math works",
+      "paragraphs": [
+        "Victor's policy has a $300,000 death benefit, $60,000 of cash value, and a $20,000 loan. He pays $1,200 a year.",
+        "He accelerates $150,000, half the death benefit."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Victor's question",
+      "lines": [
+        {
+          "who": "Victor",
+          "text": "What happens to the rest of my policy?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "It depends on which way the insurer does it. New Jersey allows two."
+        }
+      ],
+      "ask": {
+        "question": "New Jersey permits accelerated death benefits in which forms?",
+        "options": [
+          "A surrender of the policy or a lien on the death benefits",
+          "A policy loan or dividend advance",
+          "A viatical sale"
+        ],
+        "answer": 0,
+        "right": "Right. Surrender or lien, only those two.",
+        "wrong": "Not quite. Only a surrender of the policy or a lien on the death benefits.",
+        "facts": [
+          "IV7-23"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Same percentage",
+      "paragraphs": [
+        "Under the surrender approach, the cash value is reduced by the same percentage as the death benefit.",
+        "The premium is reduced proportionately to reflect the insurance still in force.",
+        "And the accelerated amount may repay a policy loan only up to the loan times the percentage accelerated."
+      ],
+      "facts": [
+        "IV7-24",
+        "IV7-26",
+        "IV7-25"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the math",
+      "title": "Victor accelerated 50% under the surrender approach.",
+      "question": "His remaining cash value:",
+      "options": [
+        "$30,000",
+        "$60,000",
+        "$10,000"
+      ],
+      "answer": 0,
+      "right": "Right. $60,000 reduced by 50%.",
+      "wrong": "Not quite. Cash value falls by the same 50%: $30,000.",
+      "facts": [
+        "IV7-24"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV7-23a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Sounds close",
+          "why": "Loans and dividend advances aren't the permitted forms."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "A viatical sale is a different transaction entirely."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Neither of these is a permitted form. It's surrender or lien."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · The rest of the math",
+      "cases": [
+        {
+          "question": "Victor has a $20,000 loan. The most of his accelerated amount that may go to repay it:",
+          "options": [
+            "$10,000",
+            "$20,000",
+            "$150,000"
+          ],
+          "answer": 0,
+          "right": "Right. $20,000 times 50%.",
+          "wrong": "Not quite. The loan times the percentage accelerated: $10,000.",
+          "facts": [
+            "IV7-25"
+          ]
+        },
+        {
+          "question": "His $1,200 yearly premium becomes:",
+          "options": [
+            "$600",
+            "$1,200",
+            "$0"
+          ],
+          "answer": 0,
+          "right": "Right. Reduced in proportion to the coverage left.",
+          "wrong": "Not quite. It's reduced proportionately: $600.",
+          "facts": [
+            "IV7-26"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV7-24a"
+    },
+    {
+      "type": "check",
+      "item": "IV7-25a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Victor, half the policy was surrendered, so half your cash value and half your premium go with it."
+      },
+      "client": "If you accelerate part of your death benefit, your cash value and premium shrink by the same percentage."
+    }
+  ]
+}

@@ -1,0 +1,90 @@
+{
+  "id": "IV.8-01-endowments",
+  "exam": "nj-life",
+  "topic": "IV.8",
+  "order": 1,
+  "title": "Endowments and the tax definition of life insurance",
+  "length": "short",
+  "facts": [
+    "IV8-01",
+    "IV8-02",
+    "IV8-03",
+    "IV8-04",
+    "IV8-05"
+  ],
+  "storyNumbers": [
+    "65",
+    "121"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Endowments and the tax definition of life insurance",
+      "paragraphs": [
+        "An endowment pays out if the insured survives to a stated age. Federal tax law limits how much a contract can look like an investment and still count as life insurance."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Pass the test or pay tax",
+      "paragraphs": [
+        "Under New Jersey law, life insurance includes endowment benefits.",
+        "For tax purposes, a contract is life insurance only if it meets the cash value accumulation test, or the guideline premium requirements plus the cash value corridor.",
+        "For those tests, maturity is deemed no earlier than age 95 and no later than age 100, and an endowment benefit is deemed not to exceed the smallest death benefit payable.",
+        "If a contract fails, its income each year is taxed to the policyholder as ordinary income."
+      ],
+      "facts": [
+        "IV8-05",
+        "IV8-03",
+        "IV8-01",
+        "IV8-02",
+        "IV8-04"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A contract designed to mature at 65 is tested. The maturity date is deemed to be:",
+          "options": [
+            "No earlier than age 95",
+            "Age 65",
+            "Age 121"
+          ],
+          "answer": 0,
+          "right": "Right. No earlier than 95, no later than 100.",
+          "wrong": "Not quite. For the tests, it's deemed no earlier than 95.",
+          "facts": [
+            "IV8-01"
+          ]
+        },
+        {
+          "question": "A contract fails the federal definition. Its yearly growth is taxed:",
+          "options": [
+            "As ordinary income, year by year",
+            "At surrender only",
+            "Not at all"
+          ],
+          "answer": 0,
+          "right": "Right. Each year, as ordinary income.",
+          "wrong": "Not quite. Income is taxed to the policyholder each year as ordinary income.",
+          "facts": [
+            "IV8-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV8-03a"
+    },
+    {
+      "type": "check",
+      "item": "IV8-05a"
+    },
+    {
+      "type": "wrapup",
+      "client": "To keep life insurance tax advantages, a policy has to pass federal tests. One that fails is taxed on its growth every year."
+    }
+  ]
+}

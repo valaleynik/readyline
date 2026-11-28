@@ -1,0 +1,173 @@
+{
+  "id": "IV.3-01-retirement-withdrawals",
+  "exam": "nj-life",
+  "topic": "IV.3",
+  "order": 1,
+  "title": "Taking retirement money early",
+  "length": "long",
+  "facts": [
+    "IV3-01",
+    "IV3-02",
+    "IV3-03",
+    "IV3-04",
+    "IV3-05"
+  ],
+  "storyNumbers": [
+    "56",
+    "57",
+    "61",
+    "four years",
+    "$30,000",
+    "$3,000",
+    "60",
+    "401(k)",
+    "62",
+    "65"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Taking retirement money early",
+      "paragraphs": [
+        "Luis is 56. He just left his job and wants $30,000 from that employer's 401(k) to start a business.",
+        "His brother told him anything taken before 59½ gets hit with a penalty."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Luis asks",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "Is my brother right? Do I lose an extra $3,000?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Usually. But you left the job after 55, so there's an exception."
+        }
+      ],
+      "ask": {
+        "question": "Does the 10% early distribution tax apply to Luis?",
+        "options": [
+          "No, he separated from service after reaching 55",
+          "Yes, he's under 59½",
+          "Yes, unless he rolls it over"
+        ],
+        "answer": 0,
+        "right": "Right. Separating from service after 55 is an exception.",
+        "wrong": "Not quite. It doesn't apply to an employee who separates from service after reaching 55.",
+        "facts": [
+          "IV3-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "10%",
+      "paragraphs": [
+        "A distribution from a qualified plan before an exception applies is subject to a 10% additional tax on the taxable portion.",
+        "Exceptions include distributions on or after age 59½, and an employee who separates from service after reaching 55."
+      ],
+      "facts": [
+        "IV3-01",
+        "IV3-02",
+        "IV3-03"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV3-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "55 only works if she leaves the job. She's still working there, so it's 59½."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong age",
+          "why": "62 isn't part of this rule. Still working there, the age is 59½."
+        },
+        {
+          "option": 3,
+          "tag": "Too late",
+          "why": "65 isn't the cutoff. 59½ is."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Roth IRAs and required withdrawals",
+      "paragraphs": [
+        "A Roth IRA distribution is qualified, and tax-free, only if it meets a qualifying event such as age 59½ and comes after the 5-taxable-year period starting with the first Roth contribution year.",
+        "For people who reach 72 after 2022 and 73 before 2033, required minimum distributions are based on an applicable age of 73."
+      ],
+      "facts": [
+        "IV3-04",
+        "IV3-05"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Luis's wife",
+      "title": "Carmen opened her first Roth IRA at 57 and withdraws earnings at 61, four years later.",
+      "question": "Is the withdrawal qualified?",
+      "options": [
+        "No, the 5-year period hasn't run",
+        "Yes, she's over 59½",
+        "Yes, Roth earnings are always tax-free"
+      ],
+      "answer": 0,
+      "right": "Right. She needs both: age 59½ and the 5-year period.",
+      "wrong": "Not quite. It needs a qualifying event and the 5-taxable-year period. Four years isn't enough.",
+      "facts": [
+        "IV3-04"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Ages to keep straight",
+      "title": "Retirement ages",
+      "rows": [
+        {
+          "value": "55",
+          "label": "Leave the job after this age: no 10% tax on that plan",
+          "fact": "IV3-03"
+        },
+        {
+          "value": "59½",
+          "label": "No 10% tax from here on",
+          "fact": "IV3-02"
+        },
+        {
+          "value": "5 years",
+          "label": "Roth IRA period before earnings come out qualified",
+          "fact": "IV3-04"
+        },
+        {
+          "value": "73",
+          "label": "Applicable age for required minimum distributions",
+          "fact": "IV3-05"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV3-03a"
+    },
+    {
+      "type": "check",
+      "item": "IV3-04a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Luis, because you left after 55, that withdrawal skips the 10% penalty."
+      },
+      "client": "Taking retirement money before 59½ usually costs an extra 10%, but leaving your job after 55 is one way around it."
+    }
+  ]
+}

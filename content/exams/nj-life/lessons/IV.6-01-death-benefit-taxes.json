@@ -1,0 +1,152 @@
+{
+  "id": "IV.6-01-death-benefit-taxes",
+  "exam": "nj-life",
+  "topic": "IV.6",
+  "order": 1,
+  "title": "Is the death benefit taxed?",
+  "length": "long",
+  "facts": [
+    "IV6-01",
+    "IV6-02",
+    "IV6-09"
+  ],
+  "storyNumbers": [
+    "$250,000",
+    "$400,000",
+    "$50,000",
+    "$30,000",
+    "$80,000",
+    "$320,000",
+    "$2,400",
+    "$0",
+    "7.5%"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Is the death benefit taxed?",
+      "paragraphs": [
+        "Angela just received $250,000 from her late father's life policy. She's bracing for a huge tax bill."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Angela asks",
+      "lines": [
+        {
+          "who": "Angela",
+          "text": "How much of this goes to the IRS?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Probably none of it."
+        }
+      ],
+      "ask": {
+        "question": "Life insurance paid because of the insured's death is generally:",
+        "options": [
+          "Excluded from gross income",
+          "Taxable as ordinary income",
+          "Taxable above the premiums paid"
+        ],
+        "answer": 0,
+        "right": "Right. It's generally income tax-free.",
+        "wrong": "Not quite. Proceeds paid by reason of death are generally excluded from gross income.",
+        "facts": [
+          "IV6-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Generally tax-free",
+      "paragraphs": [
+        "Proceeds paid by reason of the insured's death are generally excluded from gross income.",
+        "The big exception: if a policy was transferred for valuable consideration, the exclusion is limited to what the buyer paid plus the premiums he paid afterward.",
+        "And premiums aren't deductible if the taxpayer is directly or indirectly a beneficiary."
+      ],
+      "facts": [
+        "IV6-01",
+        "IV6-02",
+        "IV6-09"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A sold policy",
+      "title": "An investor buys a $400,000 policy for $50,000, then pays $30,000 in premiums before the insured dies.",
+      "question": "How much is excluded from the investor's income?",
+      "options": [
+        "$80,000",
+        "$400,000",
+        "$50,000",
+        "$0"
+      ],
+      "answer": 0,
+      "right": "Right. $50,000 paid plus $30,000 in later premiums. The other $320,000 is taxable.",
+      "wrong": "Not quite. Transfer for value: the price paid plus later premiums, $80,000.",
+      "facts": [
+        "IV6-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV6-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too harsh",
+          "why": "The investor does get to exclude what he put in."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Half right. Add the premiums he paid after buying it."
+        },
+        {
+          "option": 3,
+          "tag": "Normal rule",
+          "why": "That's the usual exclusion. A transfer for value limits it."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Premiums",
+      "cases": [
+        {
+          "question": "Angela pays $2,400 a year on a policy on her own life for her kids. Deductible?",
+          "options": [
+            "No",
+            "Yes",
+            "Only above 7.5% of income"
+          ],
+          "answer": 0,
+          "right": "Right. Not when she's directly or indirectly a beneficiary.",
+          "wrong": "Not quite. No deduction when the taxpayer is directly or indirectly a beneficiary.",
+          "facts": [
+            "IV6-09"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV6-01a"
+    },
+    {
+      "type": "check",
+      "item": "IV6-09a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Angela, the $250,000 is generally not income to you. No income tax on it."
+      },
+      "client": "Death benefits are generally income tax-free. The main exception is a policy that was sold to someone else."
+    }
+  ]
+}
