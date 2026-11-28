@@ -1,0 +1,231 @@
+{
+  "id": "II.2-01-grace-period",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 1,
+  "title": "The premium that never got paid",
+  "length": "long",
+  "facts": [
+    "II2-01",
+    "II2-02",
+    "II2-03",
+    "II2-50",
+    "VI2-01",
+    "II2-20",
+    "II2-14"
+  ],
+  "storyNumbers": [
+    "52",
+    "$250,000",
+    "$1,800",
+    "$248,200",
+    "March 1",
+    "March 18",
+    "March 20",
+    "17 days",
+    "13 days",
+    "April 1",
+    "May 1",
+    "May 4",
+    "1 month",
+    "March 2",
+    "4%",
+    "8%"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The premium that never got paid",
+      "paragraphs": [
+        "James is 52, a contractor in Trenton. He owns a $250,000 individual life policy, and his wife Dana is the beneficiary. The annual premium, $1,800, is due every March 1.",
+        "This year March 1 falls in the middle of a job out of state. The bill sits unopened on the kitchen counter."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 \u00b7 March 18",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "James never paid the life insurance. It was due March 1, that's 17 days ago. Did the policy just... end?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Let me check exactly where he stands."
+        }
+      ],
+      "ask": {
+        "question": "What's true today, March 18?",
+        "options": [
+          "He's still fully covered",
+          "The policy lapsed on March 2",
+          "Only if the insurer agrees to extend it"
+        ],
+        "answer": 0,
+        "right": "Right. He's inside the grace period, so the policy is in full force.",
+        "wrong": "Not quite. He's still fully covered: New Jersey gives at least 30 days of grace, and the policy stays in force.",
+        "facts": [
+          "II2-01",
+          "II2-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "30 days",
+      "paragraphs": [
+        "Every individual life policy in New Jersey must give at least 30 days after a premium is due to pay it, or, if the insurer prefers, 1 month that's at least 30 days long.",
+        "During those days the policy stays in full force. Nothing has been paid, and nothing has been lost."
+      ],
+      "timeline": {
+        "start": "March 1 \u00b7 due",
+        "mark": "March 18 \u00b7 Dana calls",
+        "end": "Day 30",
+        "fill": 0.57,
+        "caption": "13 days of grace left"
+      },
+      "facts": [
+        "II2-01"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 \u00b7 March 20",
+      "title": "Two days after the call, James is killed in a car accident.",
+      "setup": [
+        "The premium is still unpaid. Dana files the death claim."
+      ],
+      "question": "What does Dana receive?",
+      "options": [
+        "$250,000",
+        "$248,200",
+        "Nothing",
+        "Only the cash value"
+      ],
+      "answer": 1,
+      "right": "Right. $250,000 minus the unpaid $1,800 premium.",
+      "wrong": "Not quite. The claim is paid in full, minus the premium that was never paid: $250,000 minus $1,800 is $248,200.",
+      "facts": [
+        "II2-02"
+      ]
+    },
+    {
+      "type": "tryit",
+      "widget": "grace-calendar",
+      "title": "Play with the timing and the premium",
+      "params": {
+        "benefit": 250000,
+        "premium": 1800,
+        "deathDay": 20
+      },
+      "facts": [
+        "II2-01",
+        "II2-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-02a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Unpaid isn't the same as lapsed. During the grace period the policy is in full force, so the claim is paid."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds generous",
+          "why": "Backwards. Nothing is refunded. The premium that was never paid is subtracted from the benefit."
+        },
+        {
+          "option": 3,
+          "tag": "Sounds technical",
+          "why": "Cash value comes into play when a policy is surrendered or lapses. Neither happened: he died inside the grace period."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 \u00b7 Two more cases on your desk",
+      "cases": [
+        {
+          "setup": [
+            "Maria's premium was due April 1. She mails it on May 1, the last day of her 30-day grace period. It arrives May 4."
+          ],
+          "question": "Was she on time?",
+          "options": [
+            "Yes, it was mailed in time",
+            "No, it arrived late"
+          ],
+          "answer": 0,
+          "right": "Right. Payment counts on the day it's mailed, and the insurer can go by the postmark.",
+          "wrong": "Not quite. It counts on the day it's mailed. The insurer can't require it to arrive within the grace period.",
+          "facts": [
+            "II2-50"
+          ]
+        },
+        {
+          "question": "Her insurer charges interest for the days of grace she used. What's the most it can charge?",
+          "options": [
+            "4% a year",
+            "6% a year",
+            "8% a year",
+            "No limit"
+          ],
+          "answer": 1,
+          "right": "Right. 6% a year at most.",
+          "wrong": "Not quite. The cap is 6% a year, for the days of grace used.",
+          "facts": [
+            "II2-03"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 4 \u00b7 Don't mix up the numbers",
+      "title": "Four deadlines that sound alike",
+      "rows": [
+        {
+          "value": "30 days",
+          "label": "Grace period on an individual life policy",
+          "fact": "II2-01"
+        },
+        {
+          "value": "31 days",
+          "label": "Grace period on a group life policy",
+          "fact": "VI2-01"
+        },
+        {
+          "value": "60 days",
+          "label": "To choose a paid-up nonforfeiture option after a missed premium",
+          "fact": "II2-20"
+        },
+        {
+          "value": "3 years",
+          "label": "To reinstate a lapsed policy",
+          "fact": "II2-14"
+        }
+      ],
+      "aid": "Memory aid: group gets one extra day, 31. Picking a nonforfeiture option gets double the grace time, 60."
+    },
+    {
+      "type": "check",
+      "item": "VI2-01a"
+    },
+    {
+      "type": "check",
+      "item": "II2-50a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "The policy was still in force when James died. You'll receive $248,200: the full $250,000 minus the one premium that wasn't paid. I'll help you with the claim."
+      },
+      "client": "Miss a payment and you're still covered for 30 days. If something happens in that window, the unpaid premium just comes out of the benefit."
+    }
+  ]
+}
