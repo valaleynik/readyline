@@ -32,7 +32,7 @@ a { color: inherit; text-underline-offset: 4px; }
 .ob__count { font: 500 13px/20px var(--font-sans); color: var(--ink-muted); }
 .ob__bars { display: flex; gap: 8px; }
 .ob__bar { flex: 1; height: 4px; border-radius: 2px; background: var(--hairline); transition: all 0.2s ease-in-out; }
-.ob__bar.on { background: var(--ink); }
+.ob__bar.on { background: var(--action); }
 .ob__title { margin: 0 0 16px; color: var(--ink); text-wrap: balance; }
 .ob__lede { margin: 0 0 32px; color: var(--ink-muted); max-width: 60ch; }
 .ob__choices { display: grid; gap: 16px; margin-bottom: 24px; }
@@ -48,10 +48,17 @@ a { color: inherit; text-underline-offset: 4px; }
 .ob__note.ok { background: var(--ontrack-tint); color: var(--ontrack-ink); }
 .ob__date { width: 100%; max-width: 280px; }
 .ob__check { display: flex; gap: 8px; align-items: center; margin: 16px 0 32px; font-size: 16px; line-height: 24px; color: var(--ink); cursor: pointer; }
-.ob__check input { width: 16px; height: 16px; accent-color: var(--action); }
+.ob__check input { width: 20px; height: 20px; accent-color: var(--action); }
 .ob__plan { margin-bottom: 8px; }
-.ob__planLine { margin: 8px 0; font: 600 16px/24px var(--font-sans); }
-.ob__points { margin: -8px 0 32px; padding-left: 20px; color: var(--ink-muted); display: grid; gap: 8px; }
+.ob__planLine { margin: 8px 0 0; font: 400 14px/20px var(--font-sans); color: var(--ink-muted); }
+.ob__stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin: 12px 0 8px; }
+.ob__stats p { margin: 0; display: grid; gap: 2px; }
+.ob__num { font: 700 39px/44px var(--font-display); letter-spacing: -0.03em; color: var(--ink); }
+.ob__unit { font: 500 13px/20px var(--font-sans); color: var(--ink-muted); }
+.ob__points { list-style: none; padding: 0; display: grid; gap: 12px; }
+.ob__points li { display: flex; gap: 12px; align-items: flex-start; color: var(--ink); }
+.ob__points li::before { content: ""; flex: none; width: 8px; height: 8px; margin-top: 8px; border-radius: 50%; background: var(--brand-mint); }
+.ob__points { margin: 0 0 32px; }
 .ob__nav { display: flex; flex-wrap: wrap; gap: 16px; align-items: center; margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--hairline); }
 @media (max-width: 480px) {
   .ob { padding-top: 24px; }

@@ -206,7 +206,23 @@ function DateStep({
       {ready && (
         <div className="rl-card ob__plan">
           <p className="rl-overline">Your plan</p>
-          <p className="ob__planLine">{planLine(plan)}</p>
+          {plan.hasDate && plan.daysLeft !== null && plan.status !== "past" && (
+            <div className="ob__stats">
+              <p>
+                <span className="ob__num">{plan.daysLeft}</span>
+                <span className="ob__unit">days to go</span>
+              </p>
+              <p>
+                <span className="ob__num">{plan.newPerDay}</span>
+                <span className="ob__unit">new facts a day</span>
+              </p>
+            </div>
+          )}
+          {plan.hasDate && plan.status === "on_track" && plan.factsRemaining > 0 ? (
+            <p className="ob__planLine">On track. You can change the date anytime.</p>
+          ) : (
+            <p className="ob__planLine">{planLine(plan)}</p>
+          )}
           {!noDate && plan.status === "behind" && (
             <p className="rl-muted">That's a heavy pace. A later date, if you can move it, makes each day lighter.</p>
           )}
