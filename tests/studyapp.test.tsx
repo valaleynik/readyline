@@ -170,7 +170,7 @@ describe("mock exam UI", () => {
     fireEvent.click(await screen.findByText("Take a mock exam"));
     expect(screen.getByText(/0 of 83 answered/)).not.toBeNull();
     for (let i = 0; i < 5; i++) {
-      fireEvent.click(screen.getAllByRole("button").filter((b) => b.classList.contains("option"))[0]!);
+      fireEvent.click(screen.getAllByRole("button").filter((b) => b.classList.contains("rl-option"))[0]!);
       fireEvent.click(screen.getByText("Next"));
     }
     expect(screen.getByText(/5 of 83 answered/)).not.toBeNull();
@@ -182,8 +182,8 @@ describe("mock exam UI", () => {
     fireEvent.click(screen.getByText("All questions"));
     expect(screen.getByText(/78 unanswered/)).not.toBeNull();
     await act(async () => { fireEvent.click(screen.getByText("Submit mock exam")); });
-    expect(screen.getByText(/Mock exam: \d+ of 83/)).not.toBeNull();
-    expect(document.querySelectorAll(".sections tbody tr").length).toBe(data.blueprint.sections.length);
+    expect(document.querySelector("#mk-score")?.textContent).toMatch(/Mock exam: \d+ of 83/);
+    expect(document.querySelectorAll(".mk-sec").length).toBe(data.blueprint.sections.length);
     expect(store.events.length).toBe(5);
     expect(store.events.every((e: AnswerEvent) => e.context === "mock")).toBe(true);
     fireEvent.click(screen.getByText("Back to home"));
