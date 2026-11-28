@@ -1,0 +1,147 @@
+{
+  "id": "I.3-02-renew-convert-reenter",
+  "exam": "nj-life",
+  "topic": "I.3",
+  "order": 2,
+  "title": "When term ends and your health has changed",
+  "length": "long",
+  "facts": [
+    "I3-03",
+    "I3-04",
+    "I3-10"
+  ],
+  "storyNumbers": [
+    "44",
+    "10-year",
+    "eight",
+    "two years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When term ends and your health has changed",
+      "paragraphs": [
+        "Luis bought a 10-year renewable, convertible term policy at 44. In year eight, he's diagnosed with diabetes.",
+        "His term ends in two years. He's sure no insurer will touch him now."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The worried call",
+      "lines": [
+        {
+          "who": "Luis",
+          "text": "My term runs out soon and my health isn't what it was. Am I out of luck?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Not necessarily. Your policy has two features that matter here."
+        }
+      ],
+      "ask": {
+        "question": "Can Luis renew for another term?",
+        "options": [
+          "Yes, even with his health change",
+          "No, he'll be declined",
+          "Only if he passes a new exam"
+        ],
+        "answer": 0,
+        "right": "Right. Most term can be renewed even if health has changed, though the premium may rise.",
+        "wrong": "Not quite. Most term can be renewed even if health has changed. The premium may be higher.",
+        "facts": [
+          "I3-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Renew or convert",
+      "paragraphs": [
+        "Renew: keep term going for another term, even if your health changed. Premiums may rise at each renewal.",
+        "Convert: trade the term for a cash value policy during the conversion period, even if you're not in good health. The new premium will be higher."
+      ],
+      "facts": [
+        "I3-03",
+        "I3-04"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Luis wants permanent coverage",
+      "question": "Within his conversion period, does Luis need to prove good health to convert?",
+      "options": [
+        "No",
+        "Yes, a full medical exam",
+        "Only a health questionnaire"
+      ],
+      "answer": 0,
+      "right": "Right. Conversion doesn't require good health. The new premium will be higher.",
+      "wrong": "Not quite. During the conversion period he can convert even if he's not in good health.",
+      "facts": [
+        "I3-04"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I3-03a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Renewal doesn't depend on current health. That's the point of the feature."
+        },
+        {
+          "option": 2,
+          "tag": "Too good",
+          "why": "Premiums may be higher at each renewal."
+        },
+        {
+          "option": 3,
+          "tag": "Mixed up",
+          "why": "Term has no cash value to reduce to."
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Three options that sound alike",
+      "title": "Renew, convert, re-enter",
+      "rows": [
+        {
+          "value": "Renew",
+          "label": "Same kind of term again, even if health changed; premium may rise",
+          "fact": "I3-03"
+        },
+        {
+          "value": "Convert",
+          "label": "Trade for a cash value policy, no proof of good health; higher premium",
+          "fact": "I3-04"
+        },
+        {
+          "value": "Re-entry",
+          "label": "Requalify for lower rates with a new policy; in New Jersey it's a replacement",
+          "fact": "I3-10"
+        }
+      ],
+      "aid": "Memory aid: re-entry means re-qualifying, so it's a new policy, with the rules for a replacement."
+    },
+    {
+      "type": "check",
+      "item": "I3-04a"
+    },
+    {
+      "type": "check",
+      "item": "I3-10a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "You can renew, at a higher premium, or convert to permanent coverage without proving good health. Let's look at which fits."
+      },
+      "client": "Renewable and convertible term protect you if your health changes. Re-entry is different: it's a new policy, so it's treated as a replacement."
+    }
+  ]
+}

@@ -1,0 +1,213 @@
+{
+  "id": "I.4-03-index-crediting",
+  "exam": "nj-life",
+  "topic": "I.4",
+  "order": 3,
+  "title": "Why 10% became 7.5%",
+  "length": "long",
+  "facts": [
+    "I4-20",
+    "I4-21",
+    "I4-22",
+    "I4-23",
+    "I4-24",
+    "I4-27",
+    "I4-28"
+  ],
+  "storyNumbers": [
+    "50",
+    "9%",
+    "5%",
+    "8%",
+    "2%",
+    "6%",
+    "1%",
+    "12%",
+    "5.5%",
+    "11%"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Why 10% became 7.5%",
+      "paragraphs": [
+        "Dev is 50 and owns an indexed annuity. The index it follows rose 10% this year, and he expected a nice credit.",
+        "His statement says 7.5%."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The angry email",
+      "lines": [
+        {
+          "who": "Dev",
+          "text": "The index went up 10% and you credited me 7.5%. Did someone make a mistake?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Let me pull up your contract's crediting terms."
+        }
+      ],
+      "ask": {
+        "question": "What most likely explains 7.5%?",
+        "options": [
+          "A 75% participation rate",
+          "A math error",
+          "The SEC took a fee"
+        ],
+        "answer": 0,
+        "right": "Right. 75% of a 10% gain is 7.5%.",
+        "wrong": "Not quite. A 75% participation rate credits 75% of the gain: 10% times 75% is 7.5%.",
+        "facts": [
+          "I4-20"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Three dials",
+      "paragraphs": [
+        "Participation rate: you get a percentage of the index gain.",
+        "Rate cap: the most you can earn in a period.",
+        "Spread: a set percentage subtracted from the gain. When participation and a spread combine, the participation rate goes first, then the spread comes off: 10% times 75% is 7.5%, minus a 3% spread is 4.5%."
+      ],
+      "facts": [
+        "I4-20",
+        "I4-21",
+        "I4-22",
+        "I4-23"
+      ]
+    },
+    {
+      "type": "tryit",
+      "widget": "index-credit",
+      "title": "Turn the dials",
+      "params": {
+        "gain": 10,
+        "participation": 75,
+        "cap": 6,
+        "spread": 3
+      },
+      "facts": [
+        "I4-20",
+        "I4-21",
+        "I4-22",
+        "I4-23"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I4-23a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "That takes the spread off first: 12% minus 1%, then half. The order is participation first, then the spread."
+        },
+        {
+          "option": 2,
+          "tag": "Forgot one",
+          "why": "That's half of 12% with the spread forgotten."
+        },
+        {
+          "option": 3,
+          "tag": "Skipped a step",
+          "why": "That subtracts the spread from the full gain and skips the participation rate."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · Fine print",
+      "cases": [
+        {
+          "question": "The index reports a 8% total return, and 2% of it came from dividends. The gain used for crediting is usually:",
+          "options": [
+            "6%",
+            "8%",
+            "10%"
+          ],
+          "answer": 0,
+          "right": "Right. Index gains are usually figured without dividends.",
+          "wrong": "Not quite. Dividends are usually left out, so it's 6%.",
+          "facts": [
+            "I4-24"
+          ]
+        },
+        {
+          "question": "Dev's contract measures point-to-point. That means the index is compared:",
+          "options": [
+            "At two dates, like the start and end of the period",
+            "Every day, averaged",
+            "At its highest point"
+          ],
+          "answer": 0,
+          "right": "Right. Two points in time, such as the beginning and end.",
+          "wrong": "Not quite. Point-to-point compares the index level at two points in time.",
+          "facts": [
+            "I4-27"
+          ]
+        },
+        {
+          "question": "Next year Dev's cap drops from 6% to 5%. Is that unusual?",
+          "options": [
+            "No, insurers commonly change caps periodically",
+            "Yes, caps are locked for life",
+            "Only if he agrees"
+          ],
+          "answer": 0,
+          "right": "Right. Contracts commonly let the insurer reset features like the cap.",
+          "wrong": "Not quite. Insurers commonly change features like the cap from period to period.",
+          "facts": [
+            "I4-28"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Keep the dials straight",
+      "title": "Four terms that sound alike",
+      "rows": [
+        {
+          "value": "Participation",
+          "label": "You're credited a percentage of the gain",
+          "fact": "I4-20"
+        },
+        {
+          "value": "Cap",
+          "label": "The most you can earn in a period",
+          "fact": "I4-21"
+        },
+        {
+          "value": "Spread",
+          "label": "A set percentage subtracted from the gain",
+          "fact": "I4-22"
+        },
+        {
+          "value": "Point-to-point",
+          "label": "Index compared at two dates",
+          "fact": "I4-27"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I4-20a"
+    },
+    {
+      "type": "check",
+      "item": "I4-22a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "No mistake, Dev. Your contract credits 75% of the index gain, so a 10% year becomes 7.5%."
+      },
+      "client": "An indexed annuity shares the index's gains through participation, caps and spreads. Ask which ones your contract uses, and know they can change."
+    }
+  ]
+}

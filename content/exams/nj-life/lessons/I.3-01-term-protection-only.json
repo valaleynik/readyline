@@ -1,0 +1,73 @@
+{
+  "id": "I.3-01-term-protection-only",
+  "exam": "nj-life",
+  "topic": "I.3",
+  "order": 1,
+  "title": "The most coverage per dollar",
+  "length": "short",
+  "facts": [
+    "I3-01",
+    "I3-02",
+    "I3-05"
+  ],
+  "storyNumbers": [
+    "29",
+    "20 years",
+    "49",
+    "20-year"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The most coverage per dollar",
+      "paragraphs": [
+        "Aisha is 29 with two young kids and a tight budget. She needs as much coverage as possible for the next 20 years, until the kids are grown.",
+        "Cash value and lifelong coverage don't matter to her. Protection does."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Protection only",
+      "paragraphs": [
+        "Term pays a death benefit only if the insured dies during the term.",
+        "It generally costs less in the early years, but it builds no cash value.",
+        "For pure protection, term generally gives the largest coverage for each premium dollar."
+      ],
+      "facts": [
+        "I3-01",
+        "I3-02",
+        "I3-05"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Fast forward",
+      "title": "Aisha buys a 20-year term policy. She's alive and well at 49 when it ends.",
+      "question": "What does the policy pay?",
+      "options": [
+        "Nothing",
+        "Her cash value",
+        "A refund of premiums"
+      ],
+      "answer": 0,
+      "right": "Right. No death during the term, no payout, and term never built cash value.",
+      "wrong": "Not quite. Term pays only if the insured dies during the term, and it has no cash value.",
+      "facts": [
+        "I3-01",
+        "I3-02"
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I3-02a"
+    },
+    {
+      "type": "check",
+      "item": "I3-05a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Term is pure protection: the most coverage for your money, for as long as you need it, with no cash value along the way."
+    }
+  ]
+}

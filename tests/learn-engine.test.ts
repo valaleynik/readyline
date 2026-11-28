@@ -124,3 +124,21 @@ describe("mastery, rings and the weekly goal", () => {
     expect(studyDaysThisWeek(ev, wed)).toBe(2);
   });
 });
+
+import { credited, lossWith } from "../web/components/Learn";
+describe("lesson calculators match the sources' own worked examples", () => {
+  it("index crediting", () => {
+    expect(credited("participation", 10, 75, 0, 0)).toBe(7.5); // I4-20: 75% of 10% is 7.5%
+    expect(credited("combined", 10, 75, 0, 3)).toBe(4.5); // I4-23: (10% x 75% = 7.5%; 7.5% - 3% = 4.5%)
+    expect(credited("participation", 10, 80, 0, 0)).toBe(8); // I4-20a
+    expect(credited("cap", 11, 100, 6, 0)).toBe(6); // I4-21a
+    expect(credited("spread", 8, 100, 0, 2.5)).toBe(5.5); // I4-22a
+    expect(credited("combined", 12, 50, 0, 1)).toBe(5); // I4-23a
+  });
+  it("floor and buffer", () => {
+    expect(lossWith("buffer", 15, 10)).toBe(5); // I4-25a
+    expect(lossWith("buffer", 5, 10)).toBe(0);
+    expect(lossWith("floor", 25, 10)).toBe(10);
+    expect(lossWith("floor", 5, 10)).toBe(5);
+  });
+});

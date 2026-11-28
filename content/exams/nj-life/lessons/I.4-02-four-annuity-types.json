@@ -1,0 +1,172 @@
+{
+  "id": "I.4-02-four-annuity-types",
+  "exam": "nj-life",
+  "topic": "I.4",
+  "order": 2,
+  "title": "Who carries the risk",
+  "length": "long",
+  "facts": [
+    "I4-03",
+    "I4-04",
+    "I4-05",
+    "I4-06",
+    "I4-07",
+    "I4-12",
+    "I4-09"
+  ],
+  "storyNumbers": [
+    "58"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who carries the risk",
+      "paragraphs": [
+        "Grace is 58 and sat through a retirement seminar that pitched four kinds of deferred annuity in an hour. She left with four brochures and one question."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Grace's question",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "Which of these can actually lose my money?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Good question. It splits them right down the middle."
+        }
+      ],
+      "ask": {
+        "question": "Which two can lose money?",
+        "options": [
+          "RILA and variable",
+          "Fixed and fixed indexed",
+          "All four",
+          "None of them"
+        ],
+        "answer": 0,
+        "right": "Right. A RILA can lose money, and a variable annuity has no limit on losses.",
+        "wrong": "Not quite. The RILA and the variable annuity can lose money. Fixed has a minimum rate; fixed indexed never credits less than zero.",
+        "facts": [
+          "I4-05",
+          "I4-06"
+        ]
+      }
+    },
+    {
+      "type": "numbers",
+      "part": "The four, side by side",
+      "title": "Four deferred annuities",
+      "rows": [
+        {
+          "value": "Fixed",
+          "label": "Earns at least a guaranteed minimum rate; only the minimum is guaranteed",
+          "fact": "I4-03"
+        },
+        {
+          "value": "Fixed indexed",
+          "label": "Credited interest never less than zero, even in a down market",
+          "fact": "I4-04"
+        },
+        {
+          "value": "RILA",
+          "label": "Can lose money; the insurer sets limits on both gains and losses",
+          "fact": "I4-12"
+        },
+        {
+          "value": "Variable",
+          "label": "Mutual funds you choose, no limit on gains or losses",
+          "fact": "I4-06"
+        }
+      ],
+      "aid": "Memory aid: the two with risk, RILA and variable, are the two that are securities."
+    },
+    {
+      "type": "rule",
+      "big": "Two are securities",
+      "paragraphs": [
+        "RILAs and variable annuities are securities that must register with the SEC.",
+        "Every annuity's guarantees are only as strong as the insurer behind them: its financial strength and claims-paying ability."
+      ],
+      "facts": [
+        "I4-07",
+        "I4-09"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I4-12a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "No losses is the fixed indexed promise. A RILA can lose money."
+        },
+        {
+          "option": 1,
+          "tag": "Half right",
+          "why": "Gains are limited too. The insurer limits both."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong type",
+          "why": "A guaranteed minimum rate belongs to the fixed annuity."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · Grace's follow-ups",
+      "cases": [
+        {
+          "question": "Who stands behind an annuity's guarantees?",
+          "options": [
+            "The insurer's claims-paying ability",
+            "FDIC insurance",
+            "The SEC"
+          ],
+          "answer": 0,
+          "right": "Right. The issuing insurer's financial strength and claims-paying ability.",
+          "wrong": "Not quite. Annuity guarantees depend on the insurer's financial strength and claims-paying ability.",
+          "facts": [
+            "I4-09"
+          ]
+        },
+        {
+          "question": "The market drops hard this year. What's credited to Grace's fixed indexed annuity, at worst?",
+          "options": [
+            "Zero",
+            "A loss equal to the index",
+            "A loss up to the cap"
+          ],
+          "answer": 0,
+          "right": "Right. A fixed indexed annuity never credits less than zero.",
+          "wrong": "Not quite. Credited interest in a fixed indexed annuity never goes below zero.",
+          "facts": [
+            "I4-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I4-06a"
+    },
+    {
+      "type": "check",
+      "item": "I4-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "If losing principal keeps you up at night, look at fixed or fixed indexed. If you want market upside and accept losses, that's RILA or variable."
+      },
+      "client": "Fixed and fixed indexed protect your principal. RILAs and variable annuities can lose money, and they're registered securities."
+    }
+  ]
+}

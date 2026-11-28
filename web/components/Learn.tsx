@@ -69,7 +69,11 @@ export function LearnTab({
   const need = new Map(rings.map((r) => [r.code, r.examItems * (1 - r.fill)]));
   const chapterOf = (topic: string) => topic.split(".")[0]!;
   const open = lessons.filter((l) => !records[l.id]?.doneAt);
-  const suggested = [...open].sort((a, b) => (need.get(chapterOf(b.topic)) ?? 0) - (need.get(chapterOf(a.topic)) ?? 0))[0];
+  // nothing finished yet: start at the beginning (lessons are in chapter order). After that, go to the
+  // chapter with the most exam weight left unmastered, and take its earliest unfinished lesson.
+  const anyDone = lessons.some((l) => records[l.id]?.doneAt);
+  const bestChapter = [...new Set(open.map((l) => chapterOf(l.topic)))].sort((a, b) => (need.get(b) ?? 0) - (need.get(a) ?? 0))[0];
+  const suggested = anyDone ? open.find((l) => chapterOf(l.topic) === bestChapter) : open[0];
   const inProgress = open.find((l) => records[l.id] && !records[l.id]!.doneAt);
   const feature = inProgress ?? suggested;
   const weakest = [...rings].sort((a, b) => b.examItems * (1 - b.fill) - a.examItems * (1 - a.fill))[0];
@@ -477,6 +481,8 @@ function StepView({
           <p className="rl-overline">Try it</p>
           <h2 className="ls__h2">{b.title}</h2>
           {b.widget === "grace-calendar" && <GraceCalendar params={b.params} />}
+          {b.widget === "index-credit" && <IndexCredit params={b.params} />}
+          {b.widget === "loss-protection" && <LossProtection params={b.params} />}
           {b.facts.slice(0, 1).map((f) => (
             <div key={f}>{src(f)}</div>
           ))}
@@ -829,6 +835,113 @@ function GraceCalendar({ params }: { params: Record<string, number | string> }) 
             : "The grace period ended. What happens after it is its own lesson: lapse, nonforfeiture and reinstatement."}
         </p>
       </div>
+    </>
+  );
+}
+
+/* Index crediting: each mode uses only a formula stated in the sources. Participation then spread
+   (in that order) is the one stated combination; caps are shown on their own. Ranges keep every
+   result at or above zero, so the widget never shows a combination the sources don't describe. */
+export type CreditMode = "participation" | "cap" | "spread" | "combined";
+export function credited(mode: CreditMode, gain: number, participation: number, cap: number, spread: number): number {
+  const r = (x: number) => Math.round(x * 100) / 100;
+  if (mode === "participation") return r((gain * participation) / 100);
+  if (mode === "cap") return r(Math.min(gain, cap));
+  if (mode === "spread") return r(Math.max(0, gain - spread));
+  return r(Math.max(0, (gain * participation) / 100 - spread));
+}
+
+const pctTxt = (x: number) => `${Number.isInteger(x) ? x : x.toFixed(x * 10 === Math.round(x * 10) ? 1 : 2)}%`;
+
+function Slider({ id, label, value, min, max, step, onChange }: { id: string; label: string; value: number; min: number; max: number; step: number; onChange: (v: number) => void }) {
+  return (
+    <div className="ls-slider">
+      <label htmlFor={id}>{label}</label>
+      <strong>{pctTxt(value)}</strong>
+      <input id={id} type="range" min={min} max={max} step={step} value={value} onChange={(e) => onChange(Number(e.target.value))} />
+    </div>
+  );
+}
+
+function IndexCredit({ params }: { params: Record<string, number | string> }) {
+  const [mode, setMode] = useState<CreditMode>("participation");
+  const [gain, setGain] = useState(Number(params.gain ?? 10));
+  const [part, setPart] = useState(Number(params.participation ?? 75));
+  const [cap, setCap] = useState(Number(params.cap ?? 6));
+  const [spread, setSpread] = useState(Number(params.spread ?? 3));
+  const c = credited(mode, gain, part, cap, spread);
+  const how =
+    mode === "participation"
+      ? `${pctTxt(gain)} gain times ${pctTxt(part)} participation`
+      : mode === "cap"
+        ? gain > cap
+          ? `The gain is above the ${pctTxt(cap)} cap, so the cap is what's credited`
+          : `The gain is under the ${pctTxt(cap)} cap, so all of it is credited`
+        : mode === "spread"
+          ? `${pctTxt(gain)} gain minus the ${pctTxt(spread)} spread`
+          : `${pctTxt(gain)} times ${pctTxt(part)} is ${pctTxt(credited("participation", gain, part, cap, spread))}, then minus the ${pctTxt(spread)} spread`;
+  const tabs: [CreditMode, string][] = [
+    ["participation", "Participation"],
+    ["cap", "Cap"],
+    ["spread", "Spread"],
+    ["combined", "Participation + spread"],
+  ];
+  return (
+    <>
+      <div className="ls-tabs" role="tablist" aria-label="Crediting feature">
+        {tabs.map(([m, t]) => (
+          <button key={m} role="tab" aria-selected={mode === m} className={mode === m ? "on" : ""} onClick={() => setMode(m)}>
+            {t}
+          </button>
+        ))}
+      </div>
+      <Slider id="ic-gain" label="Index gain this period" value={gain} min={6} max={20} step={0.5} onChange={setGain} />
+      {(mode === "participation" || mode === "combined") && <Slider id="ic-part" label="Participation rate" value={part} min={50} max={100} step={5} onChange={setPart} />}
+      {mode === "cap" && <Slider id="ic-cap" label="Rate cap" value={cap} min={2} max={15} step={0.5} onChange={setCap} />}
+      {(mode === "spread" || mode === "combined") && <Slider id="ic-spread" label="Spread" value={spread} min={0} max={3} step={0.5} onChange={setSpread} />}
+      <div className="ls-res" aria-live="polite">
+        <p className="rl-overline">Credited</p>
+        <p className="ls-res__big">{pctTxt(c)}</p>
+        <p className="ls-res__line">{how}.</p>
+      </div>
+    </>
+  );
+}
+
+/* Floor vs. buffer for the same index loss. Buffer: the insurer absorbs the first B%, you lose the rest.
+   Floor: your loss stops at F%. */
+export function lossWith(kind: "buffer" | "floor", indexLoss: number, level: number): number {
+  return kind === "buffer" ? Math.max(0, indexLoss - level) : Math.min(indexLoss, level);
+}
+
+function LossProtection({ params }: { params: Record<string, number | string> }) {
+  const [loss, setLoss] = useState(Number(params.loss ?? 25));
+  const [buffer, setBuffer] = useState(Number(params.buffer ?? 10));
+  const [floor, setFloor] = useState(Number(params.floor ?? 10));
+  const b = lossWith("buffer", loss, buffer);
+  const f = lossWith("floor", loss, floor);
+  return (
+    <>
+      <Slider id="lp-loss" label="Index falls by" value={loss} min={0} max={40} step={1} onChange={setLoss} />
+      <div className="ls-pair">
+        <div className="ls-pair__col">
+          <Slider id="lp-buffer" label="Buffer" value={buffer} min={5} max={20} step={1} onChange={setBuffer} />
+          <div className="ls-res ls-res--sm" aria-live="polite">
+            <p className="rl-overline">With a buffer you lose</p>
+            <p className="ls-res__big">{pctTxt(b)}</p>
+            <p className="ls-res__line">{b === 0 ? `The buffer absorbs the whole ${pctTxt(loss)}.` : `The buffer absorbs the first ${pctTxt(buffer)}.`}</p>
+          </div>
+        </div>
+        <div className="ls-pair__col">
+          <Slider id="lp-floor" label="Floor" value={floor} min={5} max={20} step={1} onChange={setFloor} />
+          <div className="ls-res ls-res--sm ls-res--alt" aria-live="polite">
+            <p className="rl-overline">With a floor you lose</p>
+            <p className="ls-res__big">{pctTxt(f)}</p>
+            <p className="ls-res__line">{loss > floor ? `Your loss stops at ${pctTxt(floor)}.` : `Under the ${pctTxt(floor)} floor, you take the whole loss.`}</p>
+          </div>
+        </div>
+      </div>
+      <p className="ls__muted">{b < f ? "This drop, the buffer protects more." : b > f ? "This drop, the floor protects more." : "This drop, they come out even."}</p>
     </>
   );
 }

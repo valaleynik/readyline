@@ -44,3 +44,5 @@ Interactive pieces are code, registered in `WIDGETS` in `src/learn/schema.ts`, a
 | Widget | Params | Shows |
 | --- | --- | --- |
 | `grace-calendar` | `benefit`, `premium`, `deathDay` | A month to tap and a premium slider; the payout updates live, and days past the grace period point to the next lesson |
+| `index-credit` | `gain`, `participation`, `cap`, `spread` | Tabs for participation, cap, spread, and participation then spread; only the sources' formulas, tested against their worked examples |
+| `loss-protection` | `loss`, `buffer`, `floor` | One index loss, a buffer and a floor side by side |

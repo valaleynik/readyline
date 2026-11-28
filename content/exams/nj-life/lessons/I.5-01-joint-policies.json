@@ -1,0 +1,147 @@
+{
+  "id": "I.5-01-joint-policies",
+  "exam": "nj-life",
+  "topic": "I.5",
+  "order": 1,
+  "title": "One policy, two lives",
+  "length": "long",
+  "facts": [
+    "I5-01",
+    "I5-02",
+    "I5-10"
+  ],
+  "storyNumbers": [
+    "55",
+    "53",
+    "14 months"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "One policy, two lives",
+      "paragraphs": [
+        "Ken and Mei, 55 and 53, built a successful business and a large estate. They want their kids to inherit it without selling the business to pay taxes.",
+        "Their accountant says the big tax bill comes due after they've both died."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The meeting",
+      "lines": [
+        {
+          "who": "Mei",
+          "text": "We don't need money when the first of us dies. We need it after we're both gone. Is there a policy for that?"
+        },
+        {
+          "who": "You, their producer",
+          "me": true,
+          "text": "There is, and it covers both of you in one policy."
+        }
+      ],
+      "ask": {
+        "question": "Which policy fits Ken and Mei?",
+        "options": [
+          "Second-to-die",
+          "First-to-die",
+          "Two separate term policies"
+        ],
+        "answer": 0,
+        "right": "Right. Second-to-die pays when the last insured dies, and couples often use it for federal estate taxes.",
+        "wrong": "Not quite. They want money after both deaths: that's second-to-die, often used for federal estate taxes.",
+        "facts": [
+          "I5-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "First or last",
+      "paragraphs": [
+        "First-to-die: one policy on two people that pays when the first one dies. It costs less than two individual policies.",
+        "Second-to-die (survivorship): pays when the last one dies. Married couples often buy it to protect assets from federal estate taxes."
+      ],
+      "facts": [
+        "I5-01",
+        "I5-02"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A different client",
+      "title": "Two business partners want a payout the moment either one dies, to buy out the other's share.",
+      "question": "Which policy?",
+      "options": [
+        "First-to-die",
+        "Second-to-die",
+        "Survivorship"
+      ],
+      "answer": 0,
+      "right": "Right. They need money at the first death.",
+      "wrong": "Not quite. They need money when the first partner dies: first-to-die.",
+      "facts": [
+        "I5-01"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I5-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "First-to-die pays at the first death. The couple needs money after both have died."
+        },
+        {
+          "option": 1,
+          "tag": "Off track",
+          "why": "Shrinking coverage over time doesn't fit a bill that comes after both deaths."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong tool",
+          "why": "This isn't a policy on both lives. They need one policy on both of them that pays after both deaths."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · A hard case",
+      "cases": [
+        {
+          "question": "Fourteen months after a survivorship policy is issued, one spouse dies by suicide. The form doesn't elect to continue the survivorship contract. In New Jersey the insurer generally must:",
+          "options": [
+            "Reissue it as a single-life policy on the survivor, no new evidence",
+            "Rescind it and refund premiums",
+            "Pay the full face amount now"
+          ],
+          "answer": 0,
+          "right": "Right. It's reissued as a single-life contract on the survivor without evidence of insurability.",
+          "wrong": "Not quite. New Jersey has it reissued as single-life coverage on the survivor, without new evidence of insurability.",
+          "facts": [
+            "I5-10"
+          ],
+          "setup": [
+            "This one is rare, but the exam likes it."
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I5-01a"
+    },
+    {
+      "type": "check",
+      "item": "I5-10a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "A second-to-die policy pays when the second of you dies, right when the estate tax comes due, so the kids can keep the business."
+      },
+      "client": "Joint policies cover two lives with one policy. First-to-die pays at the first death; second-to-die pays at the last, often to cover estate taxes."
+    }
+  ]
+}

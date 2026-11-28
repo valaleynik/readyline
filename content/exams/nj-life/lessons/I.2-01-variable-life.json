@@ -1,0 +1,176 @@
+{
+  "id": "I.2-01-variable-life",
+  "exam": "nj-life",
+  "topic": "I.2",
+  "order": 1,
+  "title": "When your cash value rides the market",
+  "length": "long",
+  "facts": [
+    "I2-01",
+    "I2-02",
+    "I2-03",
+    "I2-21",
+    "I2-22"
+  ],
+  "storyNumbers": [
+    "41",
+    "$300,000",
+    "$50,000",
+    "$350,000",
+    "$250,000",
+    "2 years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When your cash value rides the market",
+      "paragraphs": [
+        "Ellen is 41 and likes to invest. A variable life policy lets her pick mutual-fund options for her cash value, so her insurance and her investing live in one place.",
+        "She picks two aggressive stock funds. Then the market has a bad year."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The statement arrives",
+      "lines": [
+        {
+          "who": "Ellen",
+          "text": "My cash value is way down. That's not supposed to happen with insurance, right? There must be a floor."
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Let's look at what variable life actually promises."
+        }
+      ],
+      "ask": {
+        "question": "What can happen to Ellen's money in variable life?",
+        "options": [
+          "A guaranteed minimum protects her",
+          "She could lose money, even what she put in",
+          "The insurer refunds her losses"
+        ],
+        "answer": 1,
+        "right": "Right. She can lose money, including her initial investment. The risk is hers.",
+        "wrong": "Not quite. In variable life she can lose money, including her initial investment.",
+        "facts": [
+          "I2-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "It moves with the market",
+      "paragraphs": [
+        "Variable life is the one whose cash value goes up and down with investments the owner picks, typically mutual funds.",
+        "The owner can lose money, including the initial investment.",
+        "Fees, expenses and taxes generally make it a poor place for short-term savings."
+      ],
+      "facts": [
+        "I2-01",
+        "I2-02",
+        "I2-03"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A new idea",
+      "title": "Ellen wants to park money in the policy for 2 years, then use it for a house down payment.",
+      "question": "Good fit?",
+      "options": [
+        "Yes, it's flexible",
+        "No, fees, expenses and taxes make it a poor short-term place"
+      ],
+      "answer": 1,
+      "right": "Right. Variable life generally doesn't suit short-term savings.",
+      "wrong": "Not quite. Substantial fees, expenses and taxes make it a poor short-term savings place.",
+      "facts": [
+        "I2-03"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I2-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Variable life has no guaranteed cash value. It moves with the funds she chose."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds fair",
+          "why": "Nobody refunds investment losses. The investment risk belongs to the owner."
+        },
+        {
+          "option": 2,
+          "tag": "Half right",
+          "why": "She can lose more than earnings. The initial investment can be lost too."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Two numbers on every statement",
+      "paragraphs": [
+        "Death benefit options: the face amount, the face amount plus the cash value, or the face amount plus the premiums paid.",
+        "Net amount at risk: the face amount minus the cash value. It falls as the cash value grows."
+      ],
+      "facts": [
+        "I2-21",
+        "I2-22"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Ellen's policy",
+      "cases": [
+        {
+          "question": "Face amount $300,000, cash value $50,000, and Ellen chose face amount plus cash value. Death benefit today?",
+          "options": [
+            "$250,000",
+            "$300,000",
+            "$350,000"
+          ],
+          "answer": 2,
+          "right": "Right. $300,000 plus $50,000.",
+          "wrong": "Not quite. With that option, it's face plus cash value: $350,000.",
+          "facts": [
+            "I2-21"
+          ]
+        },
+        {
+          "question": "Same policy with a level death benefit of $300,000. What's the net amount at risk?",
+          "options": [
+            "$50,000",
+            "$250,000",
+            "$350,000"
+          ],
+          "answer": 1,
+          "right": "Right. $300,000 minus $50,000.",
+          "wrong": "Not quite. Face minus cash value: $250,000.",
+          "facts": [
+            "I2-22"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I2-21a"
+    },
+    {
+      "type": "check",
+      "item": "I2-22a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Your cash value follows the funds you picked, up and down, and losses are possible. If you want this money for a house soon, let's keep it out of the policy."
+      },
+      "client": "Variable life gives you investment choice and investment risk. Treat it as long-term money."
+    }
+  ]
+}

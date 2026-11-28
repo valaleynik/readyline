@@ -49,7 +49,7 @@ export type Block =
   /** the close: an optional story line, what you'd tell a client; the recap is built from the lesson's facts */
   | { type: "wrapup"; story?: ChatLine; client: string };
 
-export const WIDGETS = ["grace-calendar"] as const;
+export const WIDGETS = ["grace-calendar", "index-credit", "loss-protection"] as const;
 
 export interface Lesson {
   id: string;

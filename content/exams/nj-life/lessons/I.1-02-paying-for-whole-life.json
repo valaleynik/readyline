@@ -1,0 +1,88 @@
+{
+  "id": "I.1-02-paying-for-whole-life",
+  "exam": "nj-life",
+  "topic": "I.1",
+  "order": 2,
+  "title": "Pay more now, or a lot more later",
+  "length": "short",
+  "facts": [
+    "I1-04",
+    "I1-05"
+  ],
+  "storyNumbers": [
+    "35",
+    "$250,000",
+    "85",
+    "30",
+    "70s"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Pay more now, or a lot more later",
+      "paragraphs": [
+        "Marcus is 35 and wants $250,000 of coverage until he's 85. His cousin tells him to skip whole life and just keep renewing cheap term every year.",
+        "On today's prices, his cousin looks right. Term is a fraction of the cost."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Now vs. later",
+      "paragraphs": [
+        "Whole life premiums start several times higher than term for the same coverage. But they're smaller than what you'd eventually pay by renewing term into your later years.",
+        "Limited-pay whole life, like 20-pay or paid-up at 65, squeezes the payments into fewer years, so each premium is higher."
+      ],
+      "facts": [
+        "I1-05",
+        "I1-04"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Marcus in his 70s",
+      "question": "If Marcus keeps renewing term every year, his premiums in his 70s, compared with whole life bought at 35, will most likely be:",
+      "options": [
+        "Much higher",
+        "About the same",
+        "Lower"
+      ],
+      "answer": 0,
+      "right": "Right. Term is cheap early and expensive late. Whole life costs more up front but less than renewing term into later years.",
+      "wrong": "Not quite. Renewing term into later years eventually costs more than whole life's level premium.",
+      "facts": [
+        "I1-05"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A 30-year-old buys whole life that's paid up at 65 instead of ordinary whole life, same coverage. Each premium is:",
+          "options": [
+            "Higher",
+            "Lower",
+            "The same"
+          ],
+          "answer": 0,
+          "right": "Right. Fewer years of payments means a bigger payment each year.",
+          "wrong": "Not quite. Paid-up at 65 packs the payments into fewer years, so each one is higher.",
+          "facts": [
+            "I1-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I1-05a"
+    },
+    {
+      "type": "check",
+      "item": "I1-04a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Term is cheapest today. If you need coverage into your later years, whole life's higher premium now is smaller than what renewing term would eventually cost."
+    }
+  ]
+}

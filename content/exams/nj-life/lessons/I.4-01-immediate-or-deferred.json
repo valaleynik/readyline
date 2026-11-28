@@ -1,0 +1,167 @@
+{
+  "id": "I.4-01-immediate-or-deferred",
+  "exam": "nj-life",
+  "topic": "I.4",
+  "order": 1,
+  "title": "Income now, or growth first",
+  "length": "long",
+  "facts": [
+    "I4-01",
+    "I4-02",
+    "I4-40",
+    "I4-41",
+    "I4-29",
+    "I4-10",
+    "I4-11"
+  ],
+  "storyNumbers": [
+    "67",
+    "$200,000",
+    "52",
+    "12"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Income now, or growth first",
+      "paragraphs": [
+        "Rosa is 67 and just retired with $200,000 in savings. She wants a check every month, starting soon.",
+        "Her brother Sam is 52 and still working. He wants his money to grow, tax-deferred, until he retires."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Same product for both?",
+      "lines": [
+        {
+          "who": "Rosa",
+          "text": "Sam says we should both just buy 'an annuity.' Is that the same thing for both of us?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Same family, different timing."
+        }
+      ],
+      "ask": {
+        "question": "Which fits each of them?",
+        "options": [
+          "Rosa immediate, Sam deferred",
+          "Both immediate",
+          "Both deferred"
+        ],
+        "answer": 0,
+        "right": "Right. Rosa wants income now; Sam wants growth first.",
+        "wrong": "Not quite. Rosa needs income soon, an immediate annuity. Sam wants growth first, a deferred one.",
+        "facts": [
+          "I4-01",
+          "I4-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Now or later",
+      "paragraphs": [
+        "Immediate annuity: bought with a single payment; income typically starts within one year. In New Jersey it must be paid in a lump sum, never in installments.",
+        "Deferred annuity: the money grows first, during the accumulation phase, and the growth is tax-deferred until income begins.",
+        "New Jersey also says one contract form can't be issued as both an immediate and a deferred annuity."
+      ],
+      "facts": [
+        "I4-01",
+        "I4-40",
+        "I4-02",
+        "I4-10",
+        "I4-41"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Rosa's budget",
+      "question": "Rosa asks to pay for her immediate annuity in 12 monthly installments. In New Jersey:",
+      "options": [
+        "Not allowed: it's one lump-sum payment",
+        "Allowed if all paid within a year",
+        "Allowed with a down payment"
+      ],
+      "answer": 0,
+      "right": "Right. An immediate annuity's premium must be a lump sum.",
+      "wrong": "Not quite. In New Jersey an immediate annuity can't be funded in installments.",
+      "facts": [
+        "I4-40"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I4-29a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Once income payments start, she generally can't withdraw from the account."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds specific",
+          "why": "There's no such allowance once payments have begun."
+        },
+        {
+          "option": 3,
+          "tag": "Mixed up",
+          "why": "The surrender period isn't the issue. Income has already started."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Sam changes his mind",
+      "cases": [
+        {
+          "question": "Before retiring, Sam wants to cash out his deferred annuity in one lump sum. What can that bring?",
+          "options": [
+            "Surrender charges, taxes and tax penalties",
+            "Nothing extra",
+            "A bonus for patience"
+          ],
+          "answer": 0,
+          "right": "Right. A lump-sum withdrawal may bring surrender charges, taxes and tax penalties.",
+          "wrong": "Not quite. Taking it as a lump sum may bring surrender charges, taxes and tax penalties.",
+          "facts": [
+            "I4-11"
+          ]
+        },
+        {
+          "question": "While Sam's money is growing, the earnings are:",
+          "options": [
+            "Tax-deferred",
+            "Taxed every year",
+            "Tax-free forever"
+          ],
+          "answer": 0,
+          "right": "Right. Tax-deferred until income payments begin.",
+          "wrong": "Not quite. Annuity growth is tax-deferred until income begins.",
+          "facts": [
+            "I4-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I4-01a"
+    },
+    {
+      "type": "check",
+      "item": "I4-41a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Rosa, an immediate annuity, paid in one lump sum, starts your checks within a year. Once they start, the money's committed, so let's keep an emergency fund outside it."
+      },
+      "client": "Immediate means income now from one payment. Deferred means growth first, tax-deferred, with charges and taxes if you cash out early."
+    }
+  ]
+}

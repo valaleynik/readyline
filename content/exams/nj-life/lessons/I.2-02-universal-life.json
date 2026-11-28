@@ -1,0 +1,175 @@
+{
+  "id": "I.2-02-universal-life",
+  "exam": "nj-life",
+  "topic": "I.2",
+  "order": 2,
+  "title": "Flexible premiums and the empty tank",
+  "length": "long",
+  "facts": [
+    "I2-10",
+    "I2-11",
+    "I2-20",
+    "I2-23",
+    "I2-24"
+  ],
+  "storyNumbers": [
+    "46",
+    "$500,000",
+    "$750,000",
+    "three years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Flexible premiums and the empty tank",
+      "paragraphs": [
+        "Tom is 46 and self-employed. Some months are great, some are dry. A fixed premium makes him nervous.",
+        "Universal life sounds made for him: pay more in good months, less in slow ones."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The pitch",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "So if I pay nothing for a while, the policy just waits for me?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "It's flexible. But there's a catch worth understanding first."
+        }
+      ],
+      "ask": {
+        "question": "What can Tom change in universal life?",
+        "options": [
+          "Premium payments and the face amount",
+          "Only the beneficiary",
+          "Nothing after it's issued"
+        ],
+        "answer": 0,
+        "right": "Right. He can vary premiums and adjust the face amount. Raising it may require proof of insurability.",
+        "wrong": "Not quite. Universal life lets him vary premiums and adjust the face amount.",
+        "facts": [
+          "I2-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Flexible, with a fuel gauge",
+      "paragraphs": [
+        "The policy has an account value. Premiums and interest go in; the policy's charges come out every month.",
+        "If premiums plus interest fall short of the charges, the account value drops. If it keeps dropping, the coverage ends."
+      ],
+      "facts": [
+        "I2-11",
+        "I2-10"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Three slow years",
+      "title": "Tom pays very little for three years. His payments plus interest don't cover the charges.",
+      "question": "If this keeps up, what happens?",
+      "options": [
+        "The account value keeps falling until coverage ends",
+        "The insurer waits until rates recover",
+        "The face amount grows to compensate"
+      ],
+      "answer": 0,
+      "right": "Right. The shortfall drains the account, and when it's empty the coverage ends.",
+      "wrong": "Not quite. The charges keep coming out, so the account value falls until coverage ends.",
+      "facts": [
+        "I2-11"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I2-11a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Sounds helpful",
+          "why": "There's no automatic switch to term. The shortfall comes out of the account value."
+        },
+        {
+          "option": 1,
+          "tag": "Backwards",
+          "why": "Nothing grows here. The account value shrinks."
+        },
+        {
+          "option": 2,
+          "tag": "Wishful",
+          "why": "The charges keep coming. That's exactly why the account value drops."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Tom's other questions",
+      "cases": [
+        {
+          "question": "Tom borrows from his cash value. What's the effect?",
+          "options": [
+            "Less cash value and a bigger chance of lapse, plus interest owed",
+            "A bigger death benefit",
+            "Nothing, it's his money"
+          ],
+          "answer": 0,
+          "right": "Right. Loans lower the cash value, raise the chance of lapse, may cut the death benefit, and usually carry interest.",
+          "wrong": "Not quite. A loan lowers the cash value, makes lapse more likely, may reduce the death benefit, and usually carries interest.",
+          "facts": [
+            "I2-23"
+          ]
+        },
+        {
+          "question": "Tom wants to raise his face amount from $500,000 to $750,000. What may the insurer ask for?",
+          "options": [
+            "Proof of insurability",
+            "Nothing",
+            "A new beneficiary"
+          ],
+          "answer": 0,
+          "right": "Right. Increases may require proof that he qualifies.",
+          "wrong": "Not quite. An increase may require proof of insurability.",
+          "facts": [
+            "I2-10"
+          ]
+        },
+        {
+          "question": "A no-lapse feature keeps coverage going even when the account can't pay the charges. The trade-off?",
+          "options": [
+            "It may significantly reduce the death benefit",
+            "None",
+            "It doubles the premium"
+          ],
+          "answer": 0,
+          "right": "Right. It keeps the policy in force but may significantly cut the death benefit.",
+          "wrong": "Not quite. The policy stays in force, but the death benefit may be significantly reduced.",
+          "facts": [
+            "I2-24"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I2-20a"
+    },
+    {
+      "type": "check",
+      "item": "I2-23a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Pay what you can when you can, but keep an eye on the account value. If it hits empty, the coverage ends."
+      },
+      "client": "Universal life bends with your budget. The account value is the fuel gauge: when premiums and interest don't cover the charges, it drains."
+    }
+  ]
+}

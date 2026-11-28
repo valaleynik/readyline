@@ -9,7 +9,7 @@ import { lessonSteps } from "../web/components/Learn";
 
 afterEach(cleanup);
 const data = bankJson as unknown as ExportedBank;
-const lesson = data.lessons![0]!;
+const lesson = data.lessons!.find((l) => l.id === "II.2-01-grace-period")!;
 
 function store() {
   let events: AnswerEvent[] = [];
@@ -25,6 +25,8 @@ function store() {
 }
 
 const next = () => fireEvent.click(screen.getByRole("button", { name: /^(Start|Next|Finish lesson)$/ }));
+const openLesson = (title: string) =>
+  fireEvent.click([...document.querySelectorAll(".lt-row")].find((b) => b.textContent!.includes(title))!);
 const nextBtn = () => document.querySelector(".ls__next") as HTMLButtonElement;
 
 describe("Learn tab and lesson player", () => {
@@ -39,7 +41,7 @@ describe("Learn tab and lesson player", () => {
     fireEvent.click(await screen.findByRole("button", { name: "Learn" }));
     expect(screen.getByText("Learn the material")).not.toBeNull();
     expect(document.querySelectorAll(".lt-ch").length).toBe(data.blueprint.sections.length);
-    fireEvent.click(screen.getByRole("button", { name: "Start lesson" }));
+    openLesson(lesson.title);
 
     const steps = lessonSteps(lesson);
     let checks = 0;
@@ -81,18 +83,46 @@ describe("Learn tab and lesson player", () => {
     expect(rec.doneAt).toBeGreaterThan(0);
     expect(rec.facts).toEqual(lesson.facts);
     // back on the Learn tab it reads Done
-    expect(screen.getByText("Done")).not.toBeNull();
+    expect([...document.querySelectorAll(".lt-row")].find((b) => b.textContent!.includes(lesson.title))!.textContent).toMatch(/Done/);
     // and home's plan counts the taught facts as introduced today
     fireEvent.click(screen.getByRole("button", { name: "Today" }));
     expect(document.querySelectorAll(".hm-ring").length).toBe(6);
     expect(screen.getByText(/study days this week/)).not.toBeNull();
   });
 
+  it("a new learner is pointed at the first lesson of Chapter I; after that, the biggest gap", async () => {
+    const s = store();
+    render(<StudyApp data={data} store={s} />);
+    fireEvent.click(await screen.findByRole("button", { name: "Learn" }));
+    expect(document.querySelector(".lt-next__title")!.textContent).toBe(data.lessons![0]!.title);
+    expect(data.lessons![0]!.topic).toBe("I.1");
+  });
+
+  it.each(data.lessons!.map((l) => [l.id, l] as const))("every lesson plays start to finish: %s", async (_id, l) => {
+    const s = store();
+    render(<StudyApp data={data} store={s} />);
+    fireEvent.click(await screen.findByRole("button", { name: "Learn" }));
+    openLesson(l.title);
+    const steps = lessonSteps(l);
+    for (let i = 0; i < steps.length; i++) {
+      expect(document.querySelector(".ls__dots")!.getAttribute("aria-valuenow")).toBe(String(i + 1));
+      for (const g of document.querySelectorAll(".ls-ch")) fireEvent.click(g.querySelectorAll("button")[0]!);
+      const flip = screen.queryByText("Why is this wrong? Tap to see");
+      if (flip) fireEvent.click(flip);
+      // every calculator shows a result
+      for (const r of document.querySelectorAll(".ls-res__big")) expect(r.textContent).toMatch(/\d/);
+      expect(nextBtn().getAttribute("aria-disabled")).toBe("false");
+      await act(async () => next());
+    }
+    expect(s.settings.lessons[l.id].doneAt).toBeGreaterThan(0);
+    expect(s.events.length).toBe(l.blocks.filter((b) => b.type === "check").length);
+  });
+
   it("leaving mid-lesson resumes on the same step with the same answers", async () => {
     const s = store();
     const r = render(<StudyApp data={data} store={s} />);
     fireEvent.click(await screen.findByRole("button", { name: "Learn" }));
-    fireEvent.click(screen.getByRole("button", { name: "Start lesson" }));
+    openLesson(lesson.title);
     next();
     fireEvent.click(document.querySelectorAll(".ls-ch button")[1]!); // a wrong prediction
     fireEvent.click(screen.getByLabelText("Close lesson"));

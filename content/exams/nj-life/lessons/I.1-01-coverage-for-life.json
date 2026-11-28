@@ -1,0 +1,106 @@
+{
+  "id": "I.1-01-coverage-for-life",
+  "exam": "nj-life",
+  "topic": "I.1",
+  "order": 1,
+  "title": "Coverage that never runs out",
+  "length": "short",
+  "facts": [
+    "I1-01",
+    "I1-02",
+    "I1-03"
+  ],
+  "storyNumbers": [
+    "34",
+    "60",
+    "20-year"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Coverage that never runs out",
+      "paragraphs": [
+        "Priya is 34, a nurse in Newark with two kids. She wants life insurance that never expires, no matter how long she lives.",
+        "Her agent puts two quotes on the table for the same amount of coverage: term and whole life. The whole life premium is much bigger."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "For life",
+      "title": "Whole life, the original permanent policy",
+      "paragraphs": [
+        "Whole life covers you for as long as you live, as long as the premiums are paid. You generally pay the same premium for life.",
+        "It belongs to the permanent family, along with universal life and variable universal life.",
+        "Permanent policies cost more than term because part of each premium goes into a savings element, the cash value."
+      ],
+      "facts": [
+        "I1-03",
+        "I1-02",
+        "I1-01"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Back to Priya",
+      "title": "Twenty-six years later, Priya turns 60.",
+      "question": "Compared with what she paid at 34, her whole life premium is:",
+      "options": [
+        "Generally the same",
+        "Higher, because she's older",
+        "Lower, because the cash value pays part of it"
+      ],
+      "answer": 0,
+      "right": "Right. Whole life generally keeps the same premium for as long as you live.",
+      "wrong": "Not quite. Whole life generally keeps the same premium for life. Age doesn't raise it.",
+      "facts": [
+        "I1-03"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Two quick ones",
+      "cases": [
+        {
+          "question": "Why does Priya's whole life quote cost more than term for the same coverage?",
+          "options": [
+            "It builds cash value",
+            "It pays for a set number of years",
+            "It skips state premium taxes"
+          ],
+          "answer": 0,
+          "right": "Right. The savings element, the cash value, is why permanent costs more.",
+          "wrong": "Not quite. It costs more because of the savings element: the cash value.",
+          "facts": [
+            "I1-01"
+          ]
+        },
+        {
+          "question": "Which of these is a permanent policy?",
+          "options": [
+            "Level term",
+            "Universal life",
+            "20-year term"
+          ],
+          "answer": 1,
+          "right": "Right. Universal life, variable universal life and whole life are all permanent.",
+          "wrong": "Not quite. Universal life is permanent, like whole life and variable universal life. Term isn't.",
+          "facts": [
+            "I1-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I1-03a"
+    },
+    {
+      "type": "check",
+      "item": "I1-02a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Whole life covers you as long as you live, generally at the same premium. It costs more than term because part of every payment builds cash value."
+    }
+  ]
+}
