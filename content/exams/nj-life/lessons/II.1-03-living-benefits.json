@@ -1,0 +1,82 @@
+{
+  "id": "II.1-03-living-benefits",
+  "exam": "nj-life",
+  "topic": "II.1",
+  "order": 3,
+  "title": "Using the death benefit while you're alive",
+  "length": "short",
+  "facts": [
+    "II1-13",
+    "II1-14"
+  ],
+  "storyNumbers": [
+    "71"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Using the death benefit while you're alive",
+      "paragraphs": [
+        "Harold is 71. His policy has two riders his late wife insisted on. Now he's ill and his daughter is asking what they're for."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Living benefits",
+      "paragraphs": [
+        "Long-term care rider: lets the insured use part of the death benefit for long-term care, usually triggered when they can't perform certain activities of daily living, like bathing or dressing.",
+        "Accelerated death benefit for terminal illness: the money paid out doesn't have to go toward care related to the illness."
+      ],
+      "facts": [
+        "II1-13",
+        "II1-14"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harold's daughter asks",
+      "cases": [
+        {
+          "question": "When would the long-term care rider usually start paying?",
+          "options": [
+            "When he needs help with daily tasks like bathing or dressing",
+            "When he's diagnosed with any illness",
+            "When he retires"
+          ],
+          "answer": 0,
+          "right": "Right. Inability to perform activities of daily living is the usual trigger.",
+          "wrong": "Not quite. It's usually triggered when he can't perform certain activities of daily living.",
+          "facts": [
+            "II1-13"
+          ]
+        },
+        {
+          "question": "Harold receives an accelerated death benefit for a terminal illness and wants to take his grandkids on a trip. Allowed?",
+          "options": [
+            "Yes, the money need not go toward care",
+            "No, it's only for medical bills",
+            "Only with the beneficiary's consent"
+          ],
+          "answer": 0,
+          "right": "Right. It doesn't have to be spent on care related to the illness.",
+          "wrong": "Not quite. Accelerated death benefit money doesn't have to be used for care.",
+          "facts": [
+            "II1-14"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-13a"
+    },
+    {
+      "type": "check",
+      "item": "II1-14a"
+    },
+    {
+      "type": "wrapup",
+      "client": "These riders let you use part of the death benefit while you're alive: for long-term care, or for anything at all if you're terminally ill."
+    }
+  ]
+}

@@ -1,0 +1,181 @@
+{
+  "id": "II.2-02-contract-and-clock",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 2,
+  "title": "What's in the contract, and the 2-year clock",
+  "length": "long",
+  "facts": [
+    "II2-05",
+    "II2-06",
+    "II2-04",
+    "II2-24",
+    "II2-73",
+    "II2-72"
+  ],
+  "storyNumbers": [
+    "three years",
+    "18 months",
+    "41",
+    "15 pounds",
+    "1 year",
+    "3 years",
+    "30 days"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "What's in the contract, and the 2-year clock",
+      "paragraphs": [
+        "When Kevin applied for life insurance at 41, he wrote down a weight 15 pounds lighter than the truth. Nobody noticed.",
+        "Three years later, during a routine review, the insurer does."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The letter",
+      "lines": [
+        {
+          "who": "Kevin",
+          "text": "They found the weight thing on my application. Can they cancel my policy now?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Timing is everything here. Let's check how long it's been in force."
+        }
+      ],
+      "ask": {
+        "question": "Kevin is alive and the policy has been in force for three years. Can the insurer contest its validity now?",
+        "options": [
+          "No, the 2-year contestable period has passed",
+          "Yes, any misstatement voids a policy",
+          "Yes, within 30 days of finding it"
+        ],
+        "answer": 0,
+        "right": "Right. After 2 years in force during his lifetime, it's incontestable except for nonpayment of premiums.",
+        "wrong": "Not quite. After 2 years in force during the insured's lifetime, the policy is incontestable except for nonpayment.",
+        "facts": [
+          "II2-04"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "2 years",
+      "paragraphs": [
+        "A policy becomes incontestable, except for nonpayment of premiums, after it's been in force during the insured's lifetime for 2 years from issue.",
+        "The entire contract is the policy plus the application, if a copy is attached. Nothing else.",
+        "Absent fraud, what the applicant says on the application is a representation, not a warranty."
+      ],
+      "facts": [
+        "II2-04",
+        "II2-05",
+        "II2-06"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A different client",
+      "title": "Lena's policy was issued 18 months ago. She dies, and the insurer finds a material misrepresentation.",
+      "question": "Can the insurer contest it?",
+      "options": [
+        "Yes, 2 years didn't pass in her lifetime",
+        "No, death makes it incontestable",
+        "Only with a court order"
+      ],
+      "answer": 0,
+      "right": "Right. The clock needs 2 years in force during the insured's lifetime. She died before it ran out.",
+      "wrong": "Not quite. The 2 years must pass during the insured's lifetime. At 18 months, it's still contestable.",
+      "facts": [
+        "II2-04"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-04a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "After 2 years in force during his lifetime, the policy can't be contested for misstatements."
+        },
+        {
+          "option": 1,
+          "tag": "Half right",
+          "why": "After 2 years in force during his lifetime, even this misstatement can't be used to contest the policy."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no 30-day discovery window. The 2-year clock is what counts."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Fine print on the contract",
+      "cases": [
+        {
+          "question": "Kevin's policy limits lawsuits about it to 1 year after the cause arises. In New Jersey that's:",
+          "options": [
+            "Not allowed: the minimum is 5 years",
+            "Allowed",
+            "Allowed if he signed it"
+          ],
+          "answer": 0,
+          "right": "Right. A policy can't limit the time to sue to less than 5 years.",
+          "wrong": "Not quite. The limit can't be less than 5 years after the cause of action accrues.",
+          "facts": [
+            "II2-24"
+          ]
+        },
+        {
+          "question": "The title on the policy's face page must state whether it's:",
+          "options": [
+            "Participating or nonparticipating",
+            "Term or permanent",
+            "Fixed or variable"
+          ],
+          "answer": 0,
+          "right": "Right. And it must briefly describe the policy without misleading.",
+          "wrong": "Not quite. The face-page title must say whether it's participating or nonparticipating.",
+          "facts": [
+            "II2-73"
+          ]
+        },
+        {
+          "question": "The insurer amends Kevin's policy to comply with a new law. Can he refuse the change?",
+          "options": [
+            "Yes, unless refusing would void the contract or break the law",
+            "Never",
+            "Always"
+          ],
+          "answer": 0,
+          "right": "Right. He can refuse, unless noncompliance would void the contract or violate New Jersey or federal law.",
+          "wrong": "Not quite. He may refuse, unless noncompliance would void the contract or break New Jersey or federal law.",
+          "facts": [
+            "II2-72"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-04b"
+    },
+    {
+      "type": "check",
+      "item": "II2-06a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Kevin, your policy has been in force more than 2 years, so the insurer can't contest it over your application. You're covered."
+      },
+      "client": "After 2 years in force while you're alive, your policy can't be challenged over your application, except for unpaid premiums."
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "id": "II.2-09-death-claims",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 9,
+  "title": "Paying the death claim: 45 and 60",
+  "length": "long",
+  "facts": [
+    "II2-17",
+    "II2-18",
+    "II2-19",
+    "II2-70"
+  ],
+  "storyNumbers": [
+    "May 1",
+    "June 30",
+    "June 15",
+    "May 31",
+    "July 30",
+    "30",
+    "90"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Paying the death claim: 45 and 60",
+      "paragraphs": [
+        "Teresa's husband died in April. She sent the insurer the death certificate and claim form, and it arrived May 1. Weeks pass with no word."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Teresa's call",
+      "lines": [
+        {
+          "who": "Teresa",
+          "text": "How long can they take? Do they just get to sit on it?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "No. New Jersey sets two deadlines."
+        }
+      ],
+      "ask": {
+        "question": "If nothing needs investigating, the claim must be settled within how many days after due proof of death?",
+        "options": [
+          "60",
+          "30",
+          "90"
+        ],
+        "answer": 0,
+        "right": "Right. 60 days after receiving due proof of death, plus any required documents.",
+        "wrong": "Not quite. 60 days after due proof of death.",
+        "facts": [
+          "II2-17",
+          "II2-70"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "45 and 60",
+      "paragraphs": [
+        "Death claims must be settled within 60 days after the insurer receives due proof of death and any required documents.",
+        "If a claim needs more investigation or is denied, the claimant must be told in writing, with the reason, by the 45th day.",
+        "Overdue death claims earn interest at the average return of the State of New Jersey Cash Management Fund."
+      ],
+      "facts": [
+        "II2-17",
+        "II2-70",
+        "II2-18",
+        "II2-19"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the date math",
+      "question": "Proof arrived May 1 and there's nothing to investigate. The latest settlement date:",
+      "options": [
+        "June 30",
+        "May 31",
+        "June 15",
+        "July 30"
+      ],
+      "answer": 0,
+      "right": "Right. 60 days from May 1.",
+      "wrong": "Not quite. 60 days from May 1 is June 30.",
+      "facts": [
+        "II2-17"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-17a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "30 isn't a death claim deadline here. Settlement is due within 60."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "45 is the deadline to explain a delay or denial in writing, not to pay."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "90 is longer than the law allows. It's 60."
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Keep them straight",
+      "title": "Two claim deadlines",
+      "rows": [
+        {
+          "value": "45th day",
+          "label": "Written notice, with the reason, if investigating or denying",
+          "fact": "II2-18"
+        },
+        {
+          "value": "60 days",
+          "label": "Settle the claim after due proof of death",
+          "fact": "II2-17"
+        }
+      ],
+      "aid": "Memory aid: 45 to explain, 60 to pay."
+    },
+    {
+      "type": "check",
+      "item": "II2-17b"
+    },
+    {
+      "type": "check",
+      "item": "II2-19a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Teresa, they must pay by June 30, or tell you in writing by the 45th day why they're investigating. If they pay late, they owe interest."
+      },
+      "client": "Insurers have 60 days to pay a death claim after getting the proof, and must explain any delay in writing by day 45."
+    }
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "id": "II.3-02-war-and-other-exclusions",
+  "exam": "nj-life",
+  "topic": "II.3",
+  "order": 2,
+  "title": "War, aviation and other exclusions",
+  "length": "short",
+  "facts": [
+    "II3-30",
+    "II3-31",
+    "II3-32",
+    "II3-33",
+    "II3-34",
+    "II3-35",
+    "II3-36"
+  ],
+  "storyNumbers": [
+    "$9,000",
+    "$12,500",
+    "eight months",
+    "$0"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "War, aviation and other exclusions",
+      "paragraphs": [
+        "New Jersey allows a few exclusions in individual life policies, and puts limits on each."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Allowed, with limits",
+      "paragraphs": [
+        "Aviation, avocation and war risk exclusions are permitted. The owner must be told about them, and a war risk exclusion must be stamped across the face of the policy.",
+        "Military war exclusion: death from war while serving, if death happens in service or within six months after service ends.",
+        "Civilian war exclusion: only within two years of issue, for death from war outside the home area.",
+        "If death comes from an excluded act, the insurer still pays at least the greater of premiums paid or the reserve, adjusted for dividends, loans, withdrawals and surrenders."
+      ],
+      "facts": [
+        "II3-30",
+        "II3-34",
+        "II3-31",
+        "II3-32",
+        "II3-33"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Apply it",
+      "cases": [
+        {
+          "question": "A veteran wounded in combat leaves the service and dies of the wounds eight months later. Can the military war exclusion apply?",
+          "options": [
+            "No, more than six months after service ended",
+            "Yes, the wound happened in service"
+          ],
+          "answer": 0,
+          "right": "Right. The exclusion only reaches deaths within six months after service.",
+          "wrong": "Not quite. Death came more than six months after service ended.",
+          "facts": [
+            "II3-31"
+          ]
+        },
+        {
+          "question": "Excluded aviation death. Premiums paid $9,000, reserve $12,500, nothing else. Minimum payout?",
+          "options": [
+            "$12,500",
+            "$9,000",
+            "$0"
+          ],
+          "answer": 0,
+          "right": "Right. The greater of premiums paid or the reserve.",
+          "wrong": "Not quite. At least the greater of premiums paid or the reserve: $12,500.",
+          "facts": [
+            "II3-33"
+          ]
+        },
+        {
+          "question": "Pre-existing condition exclusions in a New Jersey individual life form are allowed for:",
+          "options": [
+            "Disability benefits only",
+            "The death benefit"
+          ],
+          "answer": 0,
+          "right": "Right. Only disability benefits.",
+          "wrong": "Not quite. They're permitted only for disability benefits.",
+          "facts": [
+            "II3-35"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II3-34a"
+    },
+    {
+      "type": "check",
+      "item": "II3-36a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your policy may exclude certain risks like war or aviation. You'll be told about any, and even then the insurer pays at least the greater of the premiums you paid or the policy's reserve."
+    }
+  ]
+}

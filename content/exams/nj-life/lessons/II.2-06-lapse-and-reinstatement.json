@@ -1,0 +1,175 @@
+{
+  "id": "II.2-06-lapse-and-reinstatement",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 6,
+  "title": "Lapsed, and wanting it back",
+  "length": "long",
+  "facts": [
+    "II2-14",
+    "II2-15",
+    "II2-16",
+    "II2-63",
+    "II2-71",
+    "II3-02"
+  ],
+  "storyNumbers": [
+    "14 months",
+    "2 years",
+    "6 months",
+    "1 year",
+    "Six months"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Lapsed, and wanting it back",
+      "paragraphs": [
+        "Derek lost his job and let his whole life policy lapse. Now, 14 months later, he's working again and wants it back. Buying new coverage at his age would cost much more."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Derek calls",
+      "lines": [
+        {
+          "who": "Derek",
+          "text": "Is it too late? It's been over a year."
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Not necessarily. Reinstatement has a window."
+        }
+      ],
+      "ask": {
+        "question": "How long does Derek have to reinstate?",
+        "options": [
+          "3 years from the first unpaid premium's due date",
+          "1 year",
+          "6 months"
+        ],
+        "answer": 0,
+        "right": "Right. 3 years, unless it was surrendered for cash, its values ran out, or extended term expired.",
+        "wrong": "Not quite. It's 3 years from the first unpaid premium's due date.",
+        "facts": [
+          "II2-14"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "3 years",
+      "paragraphs": [
+        "A lapsed policy can be reinstated within 3 years of the first unpaid premium's due date, unless it was surrendered for cash, its values are exhausted, or extended term has expired.",
+        "Reinstatement requires a written application, evidence of insurability satisfactory to the insurer, the back premiums, and repaying or reinstating any policy debt, with interest."
+      ],
+      "facts": [
+        "II2-14",
+        "II2-15"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-14a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "Six months is far shorter than the law allows. The window is 3 years."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "A year sounds right, but the window is 3 years from the first unpaid premium's due date."
+        },
+        {
+          "option": 2,
+          "tag": "Close",
+          "why": "2 years is the contestable period. Reinstatement gets 3."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · After reinstatement",
+      "question": "Derek's policy is reinstated. How long can the insurer contest it over misstatements in his reinstatement application?",
+      "options": [
+        "The same period as after issue, measured from reinstatement",
+        "Not at all",
+        "For the rest of the policy's life"
+      ],
+      "answer": 0,
+      "right": "Right. A fresh contestable period, limited to the reinstatement statements.",
+      "wrong": "Not quite. The same period as after original issue, counted from reinstatement.",
+      "facts": [
+        "II2-16"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Fine print",
+      "cases": [
+        {
+          "question": "Derek's policy has no provision about contestability after reinstatement. Then it's:",
+          "options": [
+            "Incontestable from the reinstatement date",
+            "Contestable forever",
+            "Contestable for 1 year"
+          ],
+          "answer": 0,
+          "right": "Right. Incontestable from reinstatement, and liability limitations are waived.",
+          "wrong": "Not quite. Without such a provision, it's incontestable from the reinstatement date.",
+          "facts": [
+            "II2-71"
+          ]
+        },
+        {
+          "question": "Can the reinstated policy carry an exclusion?",
+          "options": [
+            "Only one that could have applied at original issue",
+            "Any the insurer wants",
+            "None at all"
+          ],
+          "answer": 0,
+          "right": "Right. The same exclusions that could have applied at issue, effective from reinstatement.",
+          "wrong": "Not quite. Only exclusions that could have applied at original issue.",
+          "facts": [
+            "II3-02"
+          ]
+        },
+        {
+          "question": "A universal life policy is reinstated after lapsing. What can't the insurer charge?",
+          "options": [
+            "Monthly deductions for the lapse period beyond the grace period",
+            "The grace-period deduction",
+            "Evidence of insurability"
+          ],
+          "answer": 0,
+          "right": "Right. It must offer 3 years to reinstate and can't charge deductions for the default period past the grace period.",
+          "wrong": "Not quite. It can't charge monthly deductions for the default period beyond the grace period.",
+          "facts": [
+            "II2-63"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-14a"
+    },
+    {
+      "type": "check",
+      "item": "II2-16a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Derek, you're inside the 3-year window. We'll need an application, proof you're insurable, and the back premiums with interest."
+      },
+      "client": "A lapsed policy can usually be reinstated within 3 years, often cheaper than buying new coverage at an older age."
+    }
+  ]
+}

@@ -1,0 +1,196 @@
+{
+  "id": "II.3-01-suicide-and-contest",
+  "exam": "nj-life",
+  "topic": "II.3",
+  "order": 1,
+  "title": "Suicide, and when the clock starts",
+  "length": "long",
+  "facts": [
+    "II3-10",
+    "II3-11",
+    "II3-20",
+    "II3-21",
+    "II3-22",
+    "II3-23",
+    "II3-01"
+  ],
+  "storyNumbers": [
+    "14 months",
+    "$300,000",
+    "three years",
+    "March 1",
+    "March 20",
+    "$250,000",
+    "$400,000",
+    "$150,000",
+    "18 months",
+    "8 months",
+    "Five years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Suicide, and when the clock starts",
+      "paragraphs": [
+        "This lesson covers suicide. It's on the exam because policies treat it differently in the first years, and producers have to explain it to grieving families.",
+        "A $300,000 policy with a standard two-year suicide clause. The insured dies by suicide 14 months after issue."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The beneficiary asks",
+      "lines": [
+        {
+          "who": "Beneficiary",
+          "text": "Will the policy pay anything?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "It will pay something. Let me explain what."
+        }
+      ],
+      "ask": {
+        "question": "Within the first two years, a typical suicide clause pays:",
+        "options": [
+          "The premiums paid, instead of the death benefit",
+          "The full $300,000",
+          "Nothing"
+        ],
+        "answer": 0,
+        "right": "Right. Premiums are returned instead of the death benefit.",
+        "wrong": "Not quite. Within the first two years the insurer pays back the premiums instead of the death benefit.",
+        "facts": [
+          "II3-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Two years",
+      "paragraphs": [
+        "A typical suicide clause: death by suicide within the first two years returns the premiums instead of the death benefit. After that period, suicide is covered like any other death.",
+        "The incontestable and suicide periods start on the earliest of the issue date, the policy date or any other effective date, unless the date was backdated to save age."
+      ],
+      "facts": [
+        "II3-10",
+        "II3-11",
+        "II3-20"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · When does the clock start?",
+      "title": "A policy shows a policy date of March 1 and an issue date of March 20, with no backdating to save age.",
+      "question": "The suicide and incontestable periods start:",
+      "options": [
+        "March 1, the earlier date",
+        "March 20, the issue date",
+        "When it's delivered"
+      ],
+      "answer": 0,
+      "right": "Right. The earliest of the dates.",
+      "wrong": "Not quite. They start on the earliest date: March 1.",
+      "facts": [
+        "II3-20"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II3-10a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "The full benefit applies after the two-year period. At 14 months, premiums are returned instead."
+        },
+        {
+          "option": 2,
+          "tag": "Too harsh",
+          "why": "The clause doesn't leave the family with nothing. Premiums come back."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "There's no half-benefit rule. It's the premiums paid."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Changes to the policy",
+      "cases": [
+        {
+          "question": "Five years after issue, the owner raises the face from $250,000 to $400,000 after a new exam. The insurer may contest:",
+          "options": [
+            "The $150,000 increase, for up to two years",
+            "The full $400,000",
+            "Nothing"
+          ],
+          "answer": 0,
+          "right": "Right. Up to two more years, limited to the increase.",
+          "wrong": "Not quite. It may contest only the increase, for up to two years.",
+          "facts": [
+            "II3-21"
+          ]
+        },
+        {
+          "question": "A cost-of-living rider raises the face amount with no new evidence. The increase:",
+          "options": [
+            "Isn't contestable",
+            "Starts a new two-year period"
+          ],
+          "answer": 0,
+          "right": "Right. No new evidence, no new right to contest.",
+          "wrong": "Not quite. Without new evidence of insurability, there's no new right to contest.",
+          "facts": [
+            "II3-22"
+          ]
+        },
+        {
+          "question": "Term issued 18 months ago is converted to whole life, same face. The insured dies by suicide 8 months later. The suicide period:",
+          "options": [
+            "Runs from the original policy's issue date",
+            "Restarts with the new policy"
+          ],
+          "answer": 0,
+          "right": "Right. With no increase in the amount at risk, it runs from the original issue date.",
+          "wrong": "Not quite. It runs from the original policy's issue date.",
+          "facts": [
+            "II3-23"
+          ]
+        },
+        {
+          "question": "The policy excludes death while piloting a private plane. Five years in, the insured dies piloting. Can the insurer deny it?",
+          "options": [
+            "Yes, under the exclusion",
+            "No, it's incontestable now"
+          ],
+          "answer": 0,
+          "right": "Right. Incontestability bars contests of validity, not exclusions.",
+          "wrong": "Not quite. The incontestable clause doesn't stop the insurer from relying on exclusions.",
+          "facts": [
+            "II3-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II3-21a"
+    },
+    {
+      "type": "check",
+      "item": "II3-23a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Within the first two years, the policy returns the premiums paid. I'll help you file for that, and I'm sorry for your loss."
+      },
+      "client": "A suicide clause applies only in the early years. After that period, suicide is covered like any other death."
+    }
+  ]
+}

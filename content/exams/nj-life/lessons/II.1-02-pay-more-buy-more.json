@@ -1,0 +1,177 @@
+{
+  "id": "II.1-02-pay-more-buy-more",
+  "exam": "nj-life",
+  "topic": "II.1",
+  "order": 2,
+  "title": "Riders that pay more, or let you buy more",
+  "length": "long",
+  "facts": [
+    "II1-11",
+    "II1-12",
+    "II1-22",
+    "II1-01"
+  ],
+  "storyNumbers": [
+    "50s",
+    "27",
+    "$200,000",
+    "$400,000",
+    "$600,000",
+    "$100,000",
+    "$300,000",
+    "$150,000",
+    "two or three"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Riders that pay more, or let you buy more",
+      "paragraphs": [
+        "Andre is 27, newly married, and his father and grandfather both had heart attacks in their 50s. He can only afford a $200,000 policy right now.",
+        "He knows he'll need much more coverage once he has kids, and he's afraid that by then his own heart won't pass an exam."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Andre's worry",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "If I get sick before I can afford more coverage, am I stuck at $200,000 forever?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "There's a rider built for exactly this."
+        }
+      ],
+      "ask": {
+        "question": "Which rider protects Andre's ability to buy more later?",
+        "options": [
+          "Guaranteed insurability",
+          "Waiver of premium",
+          "Accidental death benefit"
+        ],
+        "answer": 0,
+        "right": "Right. It suits someone with a family history of serious illness who can't yet afford a larger death benefit.",
+        "wrong": "Not quite. Guaranteed insurability is the one: buy more later, no medical exam.",
+        "facts": [
+          "II1-22"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Buy more later",
+      "paragraphs": [
+        "A guaranteed insurability rider lets the owner increase the death benefit at set future times without a medical exam.",
+        "The cost of each increase depends on age and the amount added, not on health."
+      ],
+      "facts": [
+        "II1-12",
+        "II1-22"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Six years later",
+      "title": "Andre is diagnosed with heart disease. Then an option date arrives, and he adds coverage.",
+      "question": "His premium for the added coverage is based on:",
+      "options": [
+        "His age and how much he adds",
+        "His new heart diagnosis",
+        "A medical exam on the option date"
+      ],
+      "answer": 0,
+      "right": "Right. Age and amount, not health. That's the whole point.",
+      "wrong": "Not quite. The cost depends on his age and the amount added, never his health.",
+      "facts": [
+        "II1-12"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II1-12a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Health doesn't enter into it. That's why the rider exists."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds safe",
+          "why": "The added coverage is priced at his age when he buys it, not at the original rate."
+        },
+        {
+          "option": 3,
+          "tag": "Backwards",
+          "why": "No medical exam is required on the option dates."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "The rider that pays more",
+      "paragraphs": [
+        "An accidental death benefit rider pays more than the policy's death benefit if death is accidental, sometimes two or three times as much: double or triple indemnity.",
+        "New Jersey's 2-year incontestable requirement doesn't have to cover disability, accidental death or dismemberment provisions."
+      ],
+      "facts": [
+        "II1-11",
+        "II1-01"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Do the math",
+      "cases": [
+        {
+          "question": "Andre's policy grows to $200,000 with a double indemnity rider. He dies in a covered accident. His wife receives:",
+          "options": [
+            "$200,000",
+            "$400,000",
+            "$600,000"
+          ],
+          "answer": 1,
+          "right": "Right. Double indemnity: twice the death benefit.",
+          "wrong": "Not quite. Double indemnity pays twice the death benefit: $400,000.",
+          "facts": [
+            "II1-11"
+          ]
+        },
+        {
+          "question": "Which part of a policy does New Jersey's 2-year incontestable rule NOT have to cover?",
+          "options": [
+            "An accidental death and dismemberment rider",
+            "The base death benefit",
+            "The beneficiary designation"
+          ],
+          "answer": 0,
+          "right": "Right. Disability and accidental death or dismemberment provisions are excluded from it.",
+          "wrong": "Not quite. Disability and accidental death or dismemberment provisions are excluded from the 2-year rule.",
+          "facts": [
+            "II1-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-11a"
+    },
+    {
+      "type": "check",
+      "item": "II1-22a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "With guaranteed insurability, you can add coverage at set dates later, priced on your age and the amount, even if your health changes."
+      },
+      "client": "Guaranteed insurability protects your ability to buy more later. Accidental death riders pay a multiple if death is accidental."
+    }
+  ]
+}

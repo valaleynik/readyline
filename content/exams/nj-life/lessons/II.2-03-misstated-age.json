@@ -1,0 +1,88 @@
+{
+  "id": "II.2-03-misstated-age",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 3,
+  "title": "The wrong age on the application",
+  "length": "short",
+  "facts": [
+    "II2-07",
+    "II2-53"
+  ],
+  "storyNumbers": [
+    "52",
+    "55",
+    "$100,000",
+    "$88,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The wrong age on the application",
+      "paragraphs": [
+        "Carol wrote 52 on her application. She was actually 55. No one caught it until her claim."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Adjust, don't cancel",
+      "paragraphs": [
+        "If age is misstated, the benefit becomes whatever the premium would have bought at the correct age.",
+        "The policy may not say it will be rescinded and premiums refunded. If the true age is outside the ages the insurer issues, it extrapolates a premium and benefit."
+      ],
+      "facts": [
+        "II2-07",
+        "II2-53"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Carol's claim",
+      "title": "Her $100,000 policy's premium would have bought $88,000 of coverage at 55.",
+      "question": "Her beneficiary receives:",
+      "options": [
+        "$88,000",
+        "$100,000",
+        "Nothing, it's misrepresentation",
+        "A refund of premiums"
+      ],
+      "answer": 0,
+      "right": "Right. What the premium would have bought at the correct age.",
+      "wrong": "Not quite. The benefit is what the premium would have bought at the true age: $88,000.",
+      "facts": [
+        "II2-07"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A different insured's true age is above the oldest age the insurer issues. The insurer:",
+          "options": [
+            "Extrapolates a premium and benefit",
+            "Rescinds and refunds",
+            "Pays the full face amount"
+          ],
+          "answer": 0,
+          "right": "Right. Extrapolate, never rescind.",
+          "wrong": "Not quite. It extrapolates a premium and benefit; rescinding is not allowed.",
+          "facts": [
+            "II2-53"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-07b"
+    },
+    {
+      "type": "check",
+      "item": "II2-53a"
+    },
+    {
+      "type": "wrapup",
+      "client": "A wrong age doesn't void your policy. The benefit is adjusted to what your premium would have bought at your real age."
+    }
+  ]
+}

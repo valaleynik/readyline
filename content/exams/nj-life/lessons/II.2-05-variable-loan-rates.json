@@ -1,0 +1,77 @@
+{
+  "id": "II.2-05-variable-loan-rates",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 5,
+  "title": "When the loan rate can change",
+  "length": "short",
+  "facts": [
+    "II2-55",
+    "II2-60",
+    "II2-61",
+    "II2-62"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When the loan rate can change",
+      "paragraphs": [
+        "Some policies charge a variable interest rate on loans. New Jersey puts guardrails on how often it moves and how you hear about it."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Guardrails",
+      "paragraphs": [
+        "The rate must be reset no less often than every 12 months, and no more often than every 3 months.",
+        "The insurer must give written notice of the initial rate no later than 30 days after a cash loan, and written notice at least 10 days before any increase.",
+        "If the rate resets more often than once a year, the policy can't end in a policy year just because the rate changed that year."
+      ],
+      "facts": [
+        "II2-55",
+        "II2-61",
+        "II2-60",
+        "II2-62"
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Four numbers",
+      "rows": [
+        {
+          "value": "12 months",
+          "label": "Longest gap between rate resets",
+          "fact": "II2-55"
+        },
+        {
+          "value": "3 months",
+          "label": "Shortest gap between rate resets",
+          "fact": "II2-55"
+        },
+        {
+          "value": "10 days",
+          "label": "Notice before a rate increase",
+          "fact": "II2-60"
+        },
+        {
+          "value": "30 days",
+          "label": "To give notice of the initial rate after a cash loan",
+          "fact": "II2-61"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-60a"
+    },
+    {
+      "type": "check",
+      "item": "II2-62a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If your loan rate is variable, it can only change on a schedule, and you'll hear about any increase at least 10 days ahead."
+    }
+  ]
+}

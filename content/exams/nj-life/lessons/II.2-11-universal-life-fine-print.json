@@ -1,0 +1,77 @@
+{
+  "id": "II.2-11-universal-life-fine-print",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 11,
+  "title": "Paying premiums: universal life and other fine print",
+  "length": "short",
+  "facts": [
+    "II2-51",
+    "II2-64",
+    "II2-65"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Paying premiums: universal life and other fine print",
+      "paragraphs": [
+        "Universal life doesn't have a fixed premium due date, so its grace period works differently. A few payment rules apply to every policy, too."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "30 or 60",
+      "paragraphs": [
+        "For account value policies like universal life, the grace period is at least 30 days after the policy value hits zero, or at least 60 days after the first monthly deduction date the value can't cover a full month.",
+        "A policy form can't let the insurer arbitrarily refuse premium payments.",
+        "Premiums may be paid by credit card, and count as paid when the card is billed."
+      ],
+      "facts": [
+        "II2-51",
+        "II2-64",
+        "II2-65"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Can a policy let the insurer refuse premiums whenever it likes?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Arbitrary refusal isn't allowed.",
+          "wrong": "Not quite. A form may not let the insurer arbitrarily refuse premiums.",
+          "facts": [
+            "II2-64"
+          ]
+        },
+        {
+          "question": "A premium paid by credit card counts as paid:",
+          "options": [
+            "When the card is billed",
+            "When the statement is paid",
+            "Next policy anniversary"
+          ],
+          "answer": 0,
+          "right": "Right. When the credit card facility is billed.",
+          "wrong": "Not quite. It counts as paid when the card is billed.",
+          "facts": [
+            "II2-65"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-51a"
+    },
+    {
+      "type": "wrapup",
+      "client": "With universal life, the grace period starts when the account can't cover the charges. You'll get at least 30 days."
+    }
+  ]
+}

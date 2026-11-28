@@ -1,0 +1,171 @@
+{
+  "id": "II.2-04-policy-loans",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 4,
+  "title": "Borrowing from your own policy",
+  "length": "long",
+  "facts": [
+    "II2-10",
+    "II2-11",
+    "II2-12",
+    "II2-13",
+    "II2-42",
+    "II2-46",
+    "II2-52"
+  ],
+  "storyNumbers": [
+    "2 full years",
+    "5"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Borrowing from your own policy",
+      "paragraphs": [
+        "Mia's whole life policy has been building cash value. Her car just died, and she'd rather borrow from the policy than a bank.",
+        "She's paid 2 full years of premiums so far."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Mia calls",
+      "lines": [
+        {
+          "who": "Mia",
+          "text": "I have cash value now. The insurer has to give me a loan if I ask, right?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Almost. One more box needs checking."
+        }
+      ],
+      "ask": {
+        "question": "After 2 full years of premiums, must the insurer offer Mia a policy loan?",
+        "options": [
+          "Not yet: 3 full years' premiums are required",
+          "Yes, as soon as there's cash value",
+          "Only after year 5"
+        ],
+        "answer": 0,
+        "right": "Right. Cash value and 3 full years of premiums paid.",
+        "wrong": "Not quite. A policy loan must be available once there's cash value and 3 full years' premiums have been paid.",
+        "facts": [
+          "II2-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Cash value + 3 years",
+      "paragraphs": [
+        "A policy loan must be available once the policy has cash value and 3 full years' premiums have been paid. This required loan provision doesn't apply to term insurance.",
+        "The insurer may defer a loan for up to 6 months, except a loan to pay a premium to the insurer.",
+        "If the loan balance reaches the loan value, the policy ends only after at least 30 days' mailed notice."
+      ],
+      "facts": [
+        "II2-10",
+        "II2-13",
+        "II2-11",
+        "II2-12"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A year later",
+      "title": "Mia now qualifies and asks for a loan to pay her next premium. The insurer says it will defer the loan for 6 months.",
+      "question": "Can it?",
+      "options": [
+        "No, a loan to pay a premium can't be deferred",
+        "Yes, any loan can be deferred 6 months",
+        "Yes, for 30 days"
+      ],
+      "answer": 0,
+      "right": "Right. The 6-month deferral doesn't apply to a loan that pays a premium to the insurer.",
+      "wrong": "Not quite. Loans to pay a premium to the insurer are the exception to the 6-month deferral.",
+      "facts": [
+        "II2-11"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-10b",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Cash value alone isn't enough. 3 full years of premiums must also be paid."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "She doesn't qualify for a required loan yet, so there's no amount owed at all."
+        },
+        {
+          "option": 3,
+          "tag": "Too late",
+          "why": "The requirement kicks in after 3 full years, not 5."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "The automatic premium loan",
+      "paragraphs": [
+        "An automatic premium loan pays an overdue premium with a policy loan, so the policy doesn't lapse if the loan value is enough. The owner usually has to elect it.",
+        "When it's used, the insurer must mail a notice showing the loan amount and interest rate within 30 days after the grace period ends.",
+        "And the grace period can't be cut short because the loans have grown too large. It's in addition to the loan protections."
+      ],
+      "facts": [
+        "II2-42",
+        "II2-46",
+        "II2-52"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 3 · Four loan numbers",
+      "title": "Loan deadlines that sound alike",
+      "rows": [
+        {
+          "value": "3 years",
+          "label": "Full premiums paid before a loan must be available",
+          "fact": "II2-10"
+        },
+        {
+          "value": "6 months",
+          "label": "Longest the insurer may defer a loan",
+          "fact": "II2-11"
+        },
+        {
+          "value": "30 days",
+          "label": "Mailed notice before ending a policy for loans",
+          "fact": "II2-12"
+        },
+        {
+          "value": "30 days after grace",
+          "label": "To mail the automatic premium loan notice",
+          "fact": "II2-46"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-11a"
+    },
+    {
+      "type": "check",
+      "item": "II2-42a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Mia, once you've paid 3 full years and have cash value, the loan is yours to take. Want me to set up the automatic premium loan too?"
+      },
+      "client": "You can borrow from a permanent policy's cash value after 3 full years. An automatic premium loan can keep it from lapsing if you miss a payment."
+    }
+  ]
+}

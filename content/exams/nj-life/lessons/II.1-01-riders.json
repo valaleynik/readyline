@@ -1,0 +1,104 @@
+{
+  "id": "II.1-01-riders",
+  "exam": "nj-life",
+  "topic": "II.1",
+  "order": 1,
+  "title": "Riders: add-ons that change the deal",
+  "length": "short",
+  "facts": [
+    "II1-20",
+    "II1-10",
+    "II1-21",
+    "II1-30",
+    "II1-31"
+  ],
+  "storyNumbers": [
+    "38"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Riders: add-ons that change the deal",
+      "paragraphs": [
+        "Sofia is 38, married, with a son. She's buying a life policy and her agent keeps saying 'you could add a rider for that.'",
+        "She wants to know what a rider actually is, and which ones matter for her family."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "A rider wins ties",
+      "paragraphs": [
+        "A rider attaches to a policy to add, take away or change coverage. If a rider and the original policy disagree, the rider controls.",
+        "Waiver of premium: if the insured develops an illness or disability the rider names, the owner can stop paying premiums and the policy stays in force.",
+        "Family rider: term insurance on all or certain family members, under the insured's policy."
+      ],
+      "facts": [
+        "II1-20",
+        "II1-10",
+        "II1-21"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Sofia's question",
+      "question": "Sofia adds a rider covering her husband. If Sofia dies first, what must the form tell her family?",
+      "options": [
+        "What happens to her husband's coverage",
+        "Nothing, riders end silently",
+        "Only the new premium"
+      ],
+      "answer": 0,
+      "right": "Right. The form must describe what happens to the other insured's coverage at the primary insured's death.",
+      "wrong": "Not quite. New Jersey requires the form to describe what happens to coverage on the other insured when the primary insured dies.",
+      "facts": [
+        "II1-30"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Two quick cases",
+      "cases": [
+        {
+          "question": "Sofia's rider says her husband's coverage ends when she dies. She dies halfway through a paid premium period. The insurer must:",
+          "options": [
+            "Return the unearned premium, or keep the coverage for the paid period",
+            "End it with no refund",
+            "Pay his face amount to her estate"
+          ],
+          "answer": 0,
+          "right": "Right. Either refund the unearned premium or continue coverage for the period paid.",
+          "wrong": "Not quite. It must return the unearned premium or continue the coverage for the paid period.",
+          "facts": [
+            "II1-30"
+          ]
+        },
+        {
+          "question": "One permitted way to keep her son's child rider going after Sofia dies is:",
+          "options": [
+            "Waiving the premium for it",
+            "Raising it to her face amount",
+            "Making him prove insurability"
+          ],
+          "answer": 0,
+          "right": "Right. Coverage on an other insured can continue by waiver of premium.",
+          "wrong": "Not quite. It can be continued after the primary insured's death by waiver of premium.",
+          "facts": [
+            "II1-31"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-20a"
+    },
+    {
+      "type": "check",
+      "item": "II1-10a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Riders let you shape the policy: keep it going if you're disabled, cover your family under one policy. And where a rider and the policy disagree, the rider wins."
+    }
+  ]
+}

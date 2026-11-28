@@ -1,0 +1,110 @@
+{
+  "id": "II.1-04-annuity-waivers",
+  "exam": "nj-life",
+  "topic": "II.1",
+  "order": 4,
+  "title": "When an annuity waives its surrender charge",
+  "length": "short",
+  "facts": [
+    "II1-40",
+    "II1-41",
+    "II1-42",
+    "II1-43"
+  ],
+  "storyNumbers": [
+    "64"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When an annuity waives its surrender charge",
+      "paragraphs": [
+        "Walter is 64 and owns a deferred annuity still inside its surrender period. It has a nursing home waiver and a terminal illness waiver. His family wants to know when they apply."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Who qualifies",
+      "paragraphs": [
+        "A nursing home waiver is limited to confinement of the owner, the annuitant, or the owner's or annuitant's spouse or civil union partner.",
+        "A terminal illness waiver can't require the condition to first appear, or be diagnosed, after the contract was issued.",
+        "If the insurer wants a second or third medical opinion to confirm terminal illness, it pays for it.",
+        "And once a surrender charge is waived, the annuity can't claw it back later."
+      ],
+      "facts": [
+        "II1-40",
+        "II1-41",
+        "II1-42",
+        "II1-43"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Walter's family asks",
+      "cases": [
+        {
+          "question": "Walter's adult son enters a nursing home. Does the waiver apply?",
+          "options": [
+            "No, only owner, annuitant, or their spouse or partner",
+            "Yes, any family member",
+            "Only if he's the beneficiary"
+          ],
+          "answer": 0,
+          "right": "Right. A son isn't on the list.",
+          "wrong": "Not quite. It's limited to the owner, the annuitant, or their spouse or civil union partner.",
+          "facts": [
+            "II1-40"
+          ]
+        },
+        {
+          "question": "Walter's terminal illness was diagnosed before he bought the annuity. Can the waiver exclude it for that reason?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The waiver can't require the condition to first appear after issue.",
+          "wrong": "Not quite. A terminal illness waiver can't require the condition to be diagnosed after the contract was issued.",
+          "facts": [
+            "II1-41"
+          ]
+        },
+        {
+          "question": "The insurer wants a second medical opinion. Who pays?",
+          "options": [
+            "The insurer",
+            "Walter",
+            "They split it"
+          ],
+          "answer": 0,
+          "right": "Right. It's at the insurer's expense.",
+          "wrong": "Not quite. Any second or third opinion the insurer requires is at its own expense.",
+          "facts": [
+            "II1-42"
+          ]
+        },
+        {
+          "question": "A year after waiving his surrender charge, can the insurer recover it?",
+          "options": [
+            "No",
+            "Yes, if he recovers"
+          ],
+          "answer": 0,
+          "right": "Right. A waived surrender charge can't be recovered later.",
+          "wrong": "Not quite. The annuity can't later recover a charge it waived.",
+          "facts": [
+            "II1-43"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-40a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your nursing home and terminal illness waivers let you reach your money without surrender charges. Once a charge is waived, it stays waived."
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "id": "II.2-10-settlement-options",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 10,
+  "title": "$200,000 doesn't have to come as one check",
+  "length": "short",
+  "facts": [
+    "II2-43",
+    "II2-44",
+    "II2-45",
+    "II2-25",
+    "II2-26",
+    "II2-74",
+    "II2-75"
+  ],
+  "storyNumbers": [
+    "$200,000",
+    "70",
+    "10 years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "$200,000 doesn't have to come as one check",
+      "paragraphs": [
+        "When an insured dies, the beneficiary can take a lump sum or have the insurer pay it out over time. Those choices are called settlement options."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Four options",
+      "paragraphs": [
+        "Interest only: the insurer keeps the proceeds and pays the interest.",
+        "Fixed period: paid out over a set number of months or years. Fixed amount: a set amount each period.",
+        "Life income: payments for the beneficiary's lifetime.",
+        "Every beneficiary gets easy-to-understand information on all the options, along with the claim form."
+      ],
+      "facts": [
+        "II2-43",
+        "II2-44",
+        "II2-45",
+        "II2-75"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Match the beneficiary",
+      "cases": [
+        {
+          "question": "A 70-year-old widow wants payments she can't outlive.",
+          "options": [
+            "Life income",
+            "Fixed period",
+            "Interest only"
+          ],
+          "answer": 0,
+          "right": "Right. Life income pays for her lifetime.",
+          "wrong": "Not quite. Life income pays for the beneficiary's lifetime.",
+          "facts": [
+            "II2-45"
+          ]
+        },
+        {
+          "question": "A son wants equal payments for exactly 10 years.",
+          "options": [
+            "Fixed period",
+            "Fixed amount",
+            "Life income"
+          ],
+          "answer": 0,
+          "right": "Right. The time is fixed.",
+          "wrong": "Not quite. A set number of years is the fixed period option.",
+          "facts": [
+            "II2-44"
+          ]
+        },
+        {
+          "question": "The insured never picked an option, and the beneficiary wants payments over time. Allowed?",
+          "options": [
+            "Yes, by agreement with the insurer",
+            "No, it must be a lump sum"
+          ],
+          "answer": 0,
+          "right": "Right. The insurer may hold the proceeds under an agreement with the beneficiaries. It doesn't have to keep them separate from its general assets.",
+          "wrong": "Not quite. The insurer and beneficiary can agree to it, and the funds may sit in its general assets.",
+          "facts": [
+            "II2-25",
+            "II2-26"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Retained asset accounts",
+      "paragraphs": [
+        "Some insurers put proceeds in an account with a checkbook. Those funds aren't FDIC insured; they're backed by the state guaranty associations, and the beneficiary can withdraw everything with one draft at any time."
+      ],
+      "facts": [
+        "II2-74"
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-43a"
+    },
+    {
+      "type": "check",
+      "item": "II2-74a"
+    },
+    {
+      "type": "wrapup",
+      "client": "You can take the benefit as one check, or have it paid as interest, over a set time, in set amounts, or for life."
+    }
+  ]
+}

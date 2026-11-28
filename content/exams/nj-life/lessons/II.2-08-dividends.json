@@ -1,0 +1,85 @@
+{
+  "id": "II.2-08-dividends",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 8,
+  "title": "Dividends: what you're owed",
+  "length": "short",
+  "facts": [
+    "II2-08",
+    "II2-09",
+    "II2-23",
+    "II2-54"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Dividends: what you're owed",
+      "paragraphs": [
+        "Participating policies can pay dividends. New Jersey sets a few rules about when and how."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Cash is always an option",
+      "paragraphs": [
+        "Every participating policy must let the dividend be taken in cash, plus any other options it offers.",
+        "Participating ordinary policies must apportion divisible surplus every year, starting no later than the end of the third policy year.",
+        "If a policy offers options besides cash, it must say which one applies automatically when the owner doesn't choose.",
+        "The owner gets at least 30 days after a dividend is due to elect an option."
+      ],
+      "facts": [
+        "II2-08",
+        "II2-09",
+        "II2-23",
+        "II2-54"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A participating policy offers several dividend options and the owner never picks. The policy must:",
+          "options": [
+            "Name a default option",
+            "Forfeit the dividend",
+            "Let the insurer choose each year"
+          ],
+          "answer": 0,
+          "right": "Right. It must state which option applies automatically.",
+          "wrong": "Not quite. It must say which option takes effect automatically.",
+          "facts": [
+            "II2-23"
+          ]
+        },
+        {
+          "question": "Annual surplus apportionment must start no later than the end of policy year:",
+          "options": [
+            "Three",
+            "One",
+            "Five"
+          ],
+          "answer": 0,
+          "right": "Right. The third policy year.",
+          "wrong": "Not quite. No later than the end of the third policy year.",
+          "facts": [
+            "II2-09"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-08a"
+    },
+    {
+      "type": "check",
+      "item": "II2-54a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If your policy pays dividends, you can always take them in cash, and you have at least 30 days to choose how."
+    }
+  ]
+}

@@ -1,0 +1,182 @@
+{
+  "id": "II.2-07-nonforfeiture",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 7,
+  "title": "Stop paying, keep something",
+  "length": "long",
+  "facts": [
+    "II2-20",
+    "II2-21",
+    "II2-22",
+    "II2-40",
+    "II2-41",
+    "II2-27",
+    "II2-28"
+  ],
+  "storyNumbers": [
+    "58",
+    "ten years",
+    "3",
+    "90 days",
+    "6 months",
+    "1 year"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Stop paying, keep something",
+      "paragraphs": [
+        "Gloria is 58. She's paid into a whole life policy for ten years and can't keep up the premiums.",
+        "She assumes that if she stops paying, she loses everything she put in."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Gloria's fear",
+      "lines": [
+        {
+          "who": "Gloria",
+          "text": "Ten years of premiums, and I just walk away with nothing?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "No. The cash value is yours, and you have three ways to use it."
+        }
+      ],
+      "ask": {
+        "question": "Gloria wants coverage for life with no more payments, even if smaller. Which option?",
+        "options": [
+          "Reduced paid-up insurance",
+          "Extended term",
+          "Cash surrender"
+        ],
+        "answer": 0,
+        "right": "Right. Reduced paid-up buys a smaller permanent policy, fully paid.",
+        "wrong": "Not quite. Reduced paid-up uses the cash value to buy a smaller paid-up permanent policy.",
+        "facts": [
+          "II2-41"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Three ways out",
+      "paragraphs": [
+        "Cash surrender: for ordinary insurance, a cash surrender value must be available once premiums have been paid for at least 3 full years.",
+        "Reduced paid-up: the cash value buys a smaller paid-up permanent policy. No more premiums.",
+        "Extended term: the cash value buys term insurance; how long it lasts depends on the cash value and the insured's age."
+      ],
+      "facts": [
+        "II2-22",
+        "II2-41",
+        "II2-40"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Gloria hesitates",
+      "title": "Gloria stops paying and doesn't respond to any notices.",
+      "question": "After 60 days with no election, what happens?",
+      "options": [
+        "The paid-up benefit the policy specifies takes effect",
+        "The policy lapses with nothing",
+        "The insurer mails her a check"
+      ],
+      "answer": 0,
+      "right": "Right. The policy's specified paid-up benefit kicks in automatically.",
+      "wrong": "Not quite. With no election within 60 days, the paid-up benefit specified in the policy takes effect automatically.",
+      "facts": [
+        "II2-21",
+        "II2-20"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-41a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Extended term buys term coverage that runs to a future date. She wants coverage for life."
+        },
+        {
+          "option": 1,
+          "tag": "Ends coverage",
+          "why": "Cash surrender ends the coverage. She wants to stay insured."
+        },
+        {
+          "option": 2,
+          "tag": "Not nonforfeiture",
+          "why": "An automatic premium loan keeps paying premiums. She wants no more payments."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Fine print",
+      "cases": [
+        {
+          "question": "After a premium default, how long does the owner have to request a paid-up nonforfeiture benefit?",
+          "options": [
+            "60 days after the due date",
+            "30 days",
+            "90 days"
+          ],
+          "answer": 0,
+          "right": "Right. No later than 60 days after the due date of the premium in default.",
+          "wrong": "Not quite. 60 days after the due date of the unpaid premium.",
+          "facts": [
+            "II2-20"
+          ]
+        },
+        {
+          "question": "Once on a paid-up benefit that started on or after the third anniversary, Gloria surrenders for cash. The insurer must pay within:",
+          "options": [
+            "30 days after a policy anniversary",
+            "6 months",
+            "1 year"
+          ],
+          "answer": 0,
+          "right": "Right. Within 30 days after any policy anniversary.",
+          "wrong": "Not quite. Within 30 days after any policy anniversary.",
+          "facts": [
+            "II2-27"
+          ]
+        },
+        {
+          "question": "Can the insurer swap in a different paid-up benefit?",
+          "options": [
+            "Yes, if actuarially equivalent with more coverage",
+            "Never",
+            "Yes, with less coverage"
+          ],
+          "answer": 0,
+          "right": "Right. An equivalent alternative giving a greater amount or longer period.",
+          "wrong": "Not quite. Only an actuarially equivalent one with a greater amount or longer period of coverage.",
+          "facts": [
+            "II2-28"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-40a"
+    },
+    {
+      "type": "check",
+      "item": "II2-21a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Gloria, you don't lose the ten years. Take the cash, keep a smaller policy for life, or keep full coverage for a while as term. If you don't choose within 60 days, the policy picks for you."
+      },
+      "client": "Stopping premiums doesn't erase your cash value: you can take it, turn it into smaller lifelong coverage, or buy term with it."
+    }
+  ]
+}
