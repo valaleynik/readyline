@@ -353,21 +353,23 @@ export default function AuthScreen({
         <section className="si__form" aria-labelledby="au-title">
           {body}
         </section>
-        <aside className="si__proof" aria-hidden="true">
-          <div className="rl-card si__q">
+        <aside className="si__proof" aria-label="About Readyline">
+          <p className="rl-overline">New Jersey Life Producer exam</p>
+          <h2 className="si__pitch">Short daily sessions. Walk in ready.</h2>
+          <div className="si__q">
             <p className="rl-overline">State law · Review</p>
             <p className="si__stem">A person collects premiums for an out-of-state insurer but never sells a policy. Under New Jersey law, this is:</p>
             <div className="rl-option rl-option--correct si__opt">
-              <span className="rl-option__key">✓</span>
+              <span className="rl-option__key" aria-hidden="true">✓</span>
               <span>Prohibited: receiving premiums is transacting insurance</span>
             </div>
-            <p className="si__cite">N.J.S.A. 17B:17-13 · quoted from the statute</p>
+            <p className="si__cite">N.J.S.A. 17B:17-13</p>
           </div>
-          <div className="rl-card si__chance">
-            <p className="rl-overline">Pass chance on exam day</p>
-            <p className="si__big">Not yet</p>
-            <p className="rl-muted">Unlocks when your own answers back it up. No number on day one.</p>
-          </div>
+          <ul className="si__points">
+            <li>Every answer traced to New Jersey law or a regulator source</li>
+            <li>Reviews timed for just before you&apos;d forget</li>
+            <li>A pass chance only once your own answers back it up</li>
+          </ul>
         </aside>
       </main>
     </div>
