@@ -1,0 +1,179 @@
+{
+  "id": "V.2-03-sales-words",
+  "exam": "nj-life",
+  "topic": "V.2",
+  "order": 3,
+  "title": "Consult, solicit, negotiate",
+  "length": "long",
+  "facts": [
+    "V2-10",
+    "V2-11",
+    "V2-12",
+    "V2-13"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Consult, solicit, negotiate",
+      "paragraphs": [
+        "New Jersey law gives exact meanings to words people use loosely. Which word fits decides which license and which rules apply."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Rita's question",
+      "lines": [
+        {
+          "who": "Rita",
+          "text": "I charge a fee to review people's policies. I don't sell anything. What am I?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "An insurance consultant."
+        }
+      ],
+      "ask": {
+        "question": "Someone paid to advise on the benefits, advantages or disadvantages of policies is an:",
+        "options": [
+          "Insurance consultant",
+          "Insurance agent",
+          "Insurer"
+        ],
+        "answer": 0,
+        "right": "Right. An insurance consultant.",
+        "wrong": "Not quite. Paid advice about policies is the work of an insurance consultant.",
+        "facts": [
+          "V2-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "The words, exactly",
+      "paragraphs": [
+        "Insurance consultant: paid to give advice about the benefits, advantages or disadvantages of insurance policies. Attorneys, CPAs and bank trust officers paid no commission are excluded.",
+        "Solicit: attempting to sell insurance, or urging a person to apply for a particular kind of insurance from a particular insurer.",
+        "Negotiate: conferring with or advising a purchaser about the substantive terms of a particular policy, by someone who sells or obtains insurance for purchasers.",
+        "A producer license does not by itself give the holder authority to represent or commit an insurer."
+      ],
+      "facts": [
+        "V2-10",
+        "V2-11",
+        "V2-12",
+        "V2-13"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Name the act",
+      "cases": [
+        {
+          "question": "A producer urges a neighbor to apply for term life with one particular insurer.",
+          "options": [
+            "Soliciting",
+            "Negotiating"
+          ],
+          "answer": 0,
+          "right": "Right. Urging someone to apply with a particular insurer is soliciting.",
+          "wrong": "Not quite. That's soliciting.",
+          "facts": [
+            "V2-11"
+          ]
+        },
+        {
+          "question": "A producer walks a buyer through the terms and conditions of a specific policy.",
+          "options": [
+            "Negotiating",
+            "Soliciting"
+          ],
+          "answer": 0,
+          "right": "Right. Conferring about the terms of a particular policy is negotiating.",
+          "wrong": "Not quite. That's negotiating.",
+          "facts": [
+            "V2-12"
+          ]
+        },
+        {
+          "question": "A CPA advises a client on his life policies as part of tax work and is paid no commission. Is she an insurance consultant?",
+          "options": [
+            "No, CPAs paid no commission are excluded",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. CPAs paid no commission are excluded.",
+          "wrong": "Not quite. Attorneys, CPAs and bank trust officers paid no commission are excluded.",
+          "facts": [
+            "V2-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V2-13a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "A license alone doesn't let him represent or commit any insurer."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds right",
+          "why": "Being licensed in New Jersey doesn't give him authority with every insurer here."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "A client's waiver can't create authority to commit an insurer."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Does a producer license by itself let you commit an insurer to a risk?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The license alone doesn't give that authority.",
+          "wrong": "Not quite. A license alone doesn't authorize representing or committing an insurer.",
+          "facts": [
+            "V2-13"
+          ]
+        },
+        {
+          "question": "A bank trust officer who earns commissions on insurance advice. Is the exclusion still available?",
+          "options": [
+            "No, the exclusion is for those paid no commission",
+            "Yes, bank trust officers are always excluded"
+          ],
+          "answer": 0,
+          "right": "Right. The exclusion covers those paid no commission.",
+          "wrong": "Not quite. The exclusion applies only when no commission is paid.",
+          "facts": [
+            "V2-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V2-11a"
+    },
+    {
+      "type": "check",
+      "item": "V2-12a"
+    },
+    {
+      "type": "wrapup",
+      "client": "As a fee-based adviser who doesn't sell, you're an insurance consultant under New Jersey law."
+    }
+  ]
+}

@@ -1,0 +1,168 @@
+{
+  "id": "VI.3-04-best-interest",
+  "exam": "nj-life",
+  "topic": "VI.3",
+  "order": 4,
+  "title": "Annuities: the consumer's best interest",
+  "length": "long",
+  "facts": [
+    "VI3-60",
+    "VI3-61",
+    "VI3-62"
+  ],
+  "storyNumbers": [
+    "68",
+    "3 years",
+    "12 months"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Annuities: the consumer's best interest",
+      "paragraphs": [
+        "Helen, 68, has an annuity she bought 3 years ago. Another producer is urging her to swap it for a new one.",
+        "New Jersey holds every annuity recommendation to one standard."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Helen's question",
+      "lines": [
+        {
+          "who": "Helen",
+          "text": "He says the new one is better. How do I know he's thinking about me?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "The law says he has to."
+        }
+      ],
+      "ask": {
+        "question": "When recommending an annuity, a producer must act in:",
+        "options": [
+          "The consumer's best interest",
+          "The insurer's interest",
+          "Whatever way pays most"
+        ],
+        "answer": 0,
+        "right": "Right. The consumer's best interest.",
+        "wrong": "Not quite. The standard is the consumer's best interest.",
+        "facts": [
+          "VI3-60"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Best interest",
+      "paragraphs": [
+        "When recommending an annuity, a producer must act in the consumer's best interest, without putting the producer's or insurer's financial interest ahead of the consumer's.",
+        "In an exchange or replacement, the producer considers surrender charges, lost benefits, new fees, and any other exchange within the preceding 60 months.",
+        "The best interest rule doesn't require recommending the annuity with the lowest compensation."
+      ],
+      "facts": [
+        "VI3-60",
+        "VI3-61",
+        "VI3-62"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Helen's swap",
+      "cases": [
+        {
+          "question": "Helen's current annuity has a surrender charge. Must the producer weigh it?",
+          "options": [
+            "Yes, surrender charges are considered",
+            "No, only the new product matters"
+          ],
+          "answer": 0,
+          "right": "Right. Surrender charges are part of the review.",
+          "wrong": "Not quite. Surrender charges, lost benefits and new fees are all considered.",
+          "facts": [
+            "VI3-61"
+          ]
+        },
+        {
+          "question": "Helen's annuity came from an exchange 3 years ago. Does the producer consider that?",
+          "options": [
+            "Yes, it's within the preceding 60 months",
+            "No, only the last 12 months count"
+          ],
+          "answer": 0,
+          "right": "Right. 3 years is inside the 60-month look-back.",
+          "wrong": "Not quite. Exchanges within the preceding 60 months are considered.",
+          "facts": [
+            "VI3-61"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI3-62a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Overreach",
+          "why": "The rule doesn't require recommending the lowest-paying annuity."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no waiver for this. Lowest compensation simply isn't required."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Nothing requires showing the highest-paying product first."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A producer recommends the annuity that pays him more, because it truly fits Helen best. Is that a violation by itself?",
+          "options": [
+            "No, if it's in her best interest",
+            "Yes, he must pick the lowest commission"
+          ],
+          "answer": 0,
+          "right": "Right. Lowest compensation isn't required; her best interest is.",
+          "wrong": "Not quite. The rule doesn't require the lowest compensation.",
+          "facts": [
+            "VI3-62"
+          ]
+        },
+        {
+          "question": "A producer puts the insurer's sales goal ahead of Helen's needs. Is that allowed?",
+          "options": [
+            "No",
+            "Yes, if she signs"
+          ],
+          "answer": 0,
+          "right": "Right. The insurer's financial interest can't come first.",
+          "wrong": "Not quite. Neither the producer's nor the insurer's financial interest may come ahead of hers.",
+          "facts": [
+            "VI3-60"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI3-60a"
+    },
+    {
+      "type": "check",
+      "item": "VI3-61a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Before any swap, I'll look at your surrender charges, the benefits you'd lose, new fees, and your earlier exchange, and recommend only what's in your best interest."
+    }
+  ]
+}

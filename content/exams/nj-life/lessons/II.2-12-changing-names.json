@@ -1,0 +1,185 @@
+{
+  "id": "II.2-12-changing-names",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 12,
+  "title": "Changing the owner or beneficiary",
+  "length": "long",
+  "facts": [
+    "II2-80",
+    "II2-81",
+    "II2-82",
+    "II2-83",
+    "II2-84"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Changing the owner or beneficiary",
+      "paragraphs": [
+        "Grace is redoing her estate plan. She wants to change her policy's owner to her trust, and swap the beneficiary from her brother to her two kids.",
+        "Paperwork takes time to reach the insurer. What happens in between?"
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Grace's question",
+      "lines": [
+        {
+          "who": "Grace",
+          "text": "I signed the change form today, but it'll take a week to reach the insurer. When does it count?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "From the day you signed it."
+        }
+      ],
+      "ask": {
+        "question": "A change of owner or beneficiary takes effect on:",
+        "options": [
+          "The date the owner signs the notice",
+          "The date the insurer receives it",
+          "The next policy anniversary"
+        ],
+        "answer": 0,
+        "right": "Right. The signing date.",
+        "wrong": "Not quite. It takes effect on the date the owner signs the notice.",
+        "facts": [
+          "II2-80",
+          "II2-81"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Who gets paid",
+      "title": "Changes and backups",
+      "paragraphs": [
+        "A change of owner takes effect on the date the owner signs the notice, subject to anything the insurer paid or did before receiving it.",
+        "A change of beneficiary works the same way: effective when signed, subject to payments the insurer made before receiving it.",
+        "An irrevocable beneficiary cannot be changed without that beneficiary's consent.",
+        "A contingent beneficiary receives the benefit when the primary beneficiary is unable to receive it.",
+        "If no beneficiary is named, or the beneficiary has died, the death benefit is paid to the insured's estate."
+      ],
+      "facts": [
+        "II2-80",
+        "II2-81",
+        "II2-82",
+        "II2-83",
+        "II2-84"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Apply it",
+      "cases": [
+        {
+          "question": "Grace signs a beneficiary change, then dies before the insurer receives it. The insurer hasn't paid anyone yet. Who should be paid?",
+          "options": [
+            "The new beneficiaries, her kids",
+            "Her brother, the old beneficiary"
+          ],
+          "answer": 0,
+          "right": "Right. The change took effect when she signed it.",
+          "wrong": "Not quite. The change was effective on the signing date.",
+          "facts": [
+            "II2-81"
+          ]
+        },
+        {
+          "question": "Grace's ex-husband is her irrevocable beneficiary. She wants to name her kids instead. What does she need?",
+          "options": [
+            "Her ex-husband's consent",
+            "Only a signed form"
+          ],
+          "answer": 0,
+          "right": "Right. An irrevocable beneficiary must consent.",
+          "wrong": "Not quite. An irrevocable beneficiary can't be changed without consent.",
+          "facts": [
+            "II2-82"
+          ]
+        },
+        {
+          "question": "Grace names her kids primary and her brother contingent. Both kids die before her. Who's paid?",
+          "options": [
+            "Her brother",
+            "Her estate"
+          ],
+          "answer": 0,
+          "right": "Right. The contingent takes when the primary can't.",
+          "wrong": "Not quite. The contingent beneficiary receives it when the primary can't.",
+          "facts": [
+            "II2-83"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-84a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Sounds fair",
+          "why": "Relatives don't take directly. With no living beneficiary, it goes to the estate."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "The proceeds aren't sent to unclaimed property just because no beneficiary is living."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "The producer has no claim to the death benefit."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Grace signs a change of owner. Before receiving it, the insurer pays a policy loan to the old owner. Is the insurer protected?",
+          "options": [
+            "Yes, the change is subject to what it did before receiving notice",
+            "No, it must pay again"
+          ],
+          "answer": 0,
+          "right": "Right. Effective on signing, but subject to what the insurer did before receiving it.",
+          "wrong": "Not quite. The change is subject to anything the insurer paid or did before it received the notice.",
+          "facts": [
+            "II2-80"
+          ]
+        },
+        {
+          "question": "Grace names no contingent, and her only beneficiary dies before her. Where does the death benefit go?",
+          "options": [
+            "Her estate",
+            "Her closest relative"
+          ],
+          "answer": 0,
+          "right": "Right. No living beneficiary means the estate.",
+          "wrong": "Not quite. It's paid to the insured's estate.",
+          "facts": [
+            "II2-84"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-80a"
+    },
+    {
+      "type": "check",
+      "item": "II2-82a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your change counts from the day you signed it. Name a contingent beneficiary too, so the money doesn't fall into your estate if your first choice can't take it."
+    }
+  ]
+}

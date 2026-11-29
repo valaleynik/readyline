@@ -1,0 +1,178 @@
+{
+  "id": "III.2-04-risk-classes",
+  "exam": "nj-life",
+  "topic": "III.2",
+  "order": 4,
+  "title": "Preferred, standard, rated",
+  "length": "long",
+  "facts": [
+    "III2-52",
+    "III2-53",
+    "III2-54"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Preferred, standard, rated",
+      "paragraphs": [
+        "Three friends apply for the same policy on the same day: Ana runs marathons, Ben is in average health, and Chris flies his own small plane on weekends.",
+        "Same product, three different outcomes. The underwriter sorts each one into a class."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Ben's question",
+      "lines": [
+        {
+          "who": "Ben",
+          "text": "Why did Ana get a better rate than me? We're the same age."
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Her health put her in a more favorable class."
+        }
+      ],
+      "ask": {
+        "question": "An applicant more favorable than the requirements most policies are issued on may be classified as:",
+        "options": [
+          "Preferred risk",
+          "Standard risk",
+          "Rated"
+        ],
+        "answer": 0,
+        "right": "Right. Preferred.",
+        "wrong": "Not quite. More favorable than standard may be preferred.",
+        "facts": [
+          "III2-52"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Risk classes",
+      "paragraphs": [
+        "A standard risk meets the physical, occupational and other requirements most of the insurer's policies are issued on.",
+        "More favorable applicants may be classified as preferred risks. Less favorable ones may be rated, or refused coverage altogether.",
+        "A rated policy is issued with an additional premium to cover extra risk, such as impaired health, a hazardous occupation or hobby, or being a private pilot.",
+        "MIB collects information about medical conditions and hazardous avocations and, with the applicant's authorization, reports it to insurers underwriting individual life and health coverage."
+      ],
+      "facts": [
+        "III2-52",
+        "III2-53",
+        "III2-54"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Sort the three",
+      "cases": [
+        {
+          "question": "Ben fits the requirements most of the insurer's policies are issued on. He's a:",
+          "options": [
+            "Standard risk",
+            "Preferred risk"
+          ],
+          "answer": 0,
+          "right": "Right. Standard.",
+          "wrong": "Not quite. Meeting the usual requirements is standard.",
+          "facts": [
+            "III2-52"
+          ]
+        },
+        {
+          "question": "Chris is a private pilot. The insurer offers coverage with an additional premium. His policy is:",
+          "options": [
+            "Rated",
+            "Standard"
+          ],
+          "answer": 0,
+          "right": "Right. An additional premium for extra risk makes it rated.",
+          "wrong": "Not quite. Extra premium for extra risk is a rated policy.",
+          "facts": [
+            "III2-53"
+          ]
+        },
+        {
+          "question": "Does the insurer need Chris's authorization to get his information from MIB?",
+          "options": [
+            "Yes, MIB reports with the applicant's authorization",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. MIB reports with the applicant's authorization.",
+          "wrong": "Not quite. MIB reports to insurers with the applicant's authorization.",
+          "facts": [
+            "III2-54"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III2-53a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Backwards",
+          "why": "Preferred is for more favorable applicants, not extra risk."
+        },
+        {
+          "option": 1,
+          "tag": "Too far",
+          "why": "He was offered coverage, so it wasn't declined."
+        },
+        {
+          "option": 2,
+          "tag": "Mixed up",
+          "why": "A standard policy has no additional premium for extra risk."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Ana took up skydiving. Which class is that hobby likely to push her toward?",
+          "options": [
+            "Rated",
+            "Preferred"
+          ],
+          "answer": 0,
+          "right": "Right. A hazardous hobby is extra risk, which can mean a rated policy.",
+          "wrong": "Not quite. A hazardous hobby can lead to a rated policy.",
+          "facts": [
+            "III2-53"
+          ]
+        },
+        {
+          "question": "Does MIB report for group life underwriting?",
+          "options": [
+            "No, it reports for individual coverage",
+            "Yes, for all coverage"
+          ],
+          "answer": 0,
+          "right": "Right. Its reports are for individual, not group, underwriting.",
+          "wrong": "Not quite. MIB reports for underwriting individual coverage.",
+          "facts": [
+            "III2-54"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III2-52a"
+    },
+    {
+      "type": "check",
+      "item": "III2-54a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your rate depends on your risk class. Healthier than usual can mean preferred; extra risk like flying your own plane can mean a rated policy with an added premium."
+    }
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "id": "VI.3-05-advertising",
+  "exam": "nj-life",
+  "topic": "VI.3",
+  "order": 5,
+  "title": "Ads: who's responsible, what's misleading",
+  "length": "long",
+  "facts": [
+    "VI3-63",
+    "VI3-64",
+    "VI3-65",
+    "VI3-66"
+  ],
+  "storyNumbers": [
+    "2026"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Ads: who's responsible, what's misleading",
+      "paragraphs": [
+        "Tom, a producer, writes a flyer for an insurer's whole life policy. His headline: \"The Family Savings Plan. Love it or your money back!\"",
+        "Two things are wrong with it, and it's not only Tom's problem."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Tom's question",
+      "lines": [
+        {
+          "who": "Tom",
+          "text": "I wrote the flyer myself. That makes it my responsibility, not the insurer's, right?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. The insurer that sponsors it is responsible."
+        }
+      ],
+      "ask": {
+        "question": "Every life or annuity advertisement is the responsibility of:",
+        "options": [
+          "The insurer sponsoring it",
+          "Whoever wrote it",
+          "The publisher"
+        ],
+        "answer": 0,
+        "right": "Right. The sponsoring insurer, no matter who wrote it.",
+        "wrong": "Not quite. The insurer sponsoring the ad is responsible, no matter who wrote it.",
+        "facts": [
+          "VI3-63"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Advertising rules",
+      "paragraphs": [
+        "Every life or annuity advertisement is the responsibility of the insurer sponsoring it, no matter who wrote it.",
+        "An ad may not call a policy an \"investment\" or \"savings plan\" in a way that misleads buyers into thinking they get something other than a policy.",
+        "Offering a refund if the buyer isn't satisfied does not cure a misleading advertisement.",
+        "Insurers keep group, blanket and franchise advertisements in their advertising file for five years from last use."
+      ],
+      "facts": [
+        "VI3-63",
+        "VI3-65",
+        "VI3-66",
+        "VI3-64"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Fix Tom's flyer",
+      "cases": [
+        {
+          "question": "\"The Family Savings Plan\" makes readers think they're opening a savings account. Allowed?",
+          "options": [
+            "No, it's misleading",
+            "Yes, whole life has cash value"
+          ],
+          "answer": 0,
+          "right": "Right. Calling it a savings plan that way misleads buyers.",
+          "wrong": "Not quite. It can't mislead buyers into thinking they get something other than a policy.",
+          "facts": [
+            "VI3-65"
+          ]
+        },
+        {
+          "question": "Does \"your money back\" make the misleading headline acceptable?",
+          "options": [
+            "No, a refund offer doesn't cure it",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. A refund offer doesn't fix a misleading ad.",
+          "wrong": "Not quite. A refund offer does not cure a misleading ad.",
+          "facts": [
+            "VI3-66"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI3-65a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Cash value doesn't make it a savings account. Calling it one that way misleads buyers."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "A footnote doesn't fix a misleading name."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Being a mutual insurer changes nothing here."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer's group life ad was last used in 2026. Until when does it stay in the advertising file?",
+          "options": [
+            "Five years from that last use",
+            "One year"
+          ],
+          "answer": 0,
+          "right": "Right. Five years from last use.",
+          "wrong": "Not quite. Group, blanket and franchise ads are kept five years from last use.",
+          "facts": [
+            "VI3-64"
+          ]
+        },
+        {
+          "question": "A marketing firm wrote the insurer's annuity ad. Who answers for it?",
+          "options": [
+            "The insurer sponsoring it",
+            "The marketing firm only"
+          ],
+          "answer": 0,
+          "right": "Right. The sponsoring insurer, no matter who wrote it.",
+          "wrong": "Not quite. Responsibility stays with the sponsoring insurer.",
+          "facts": [
+            "VI3-63"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI3-63a"
+    },
+    {
+      "type": "check",
+      "item": "VI3-66a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Every ad you see for this policy is the insurer's responsibility. It's life insurance with cash value, not a savings account."
+    }
+  ]
+}

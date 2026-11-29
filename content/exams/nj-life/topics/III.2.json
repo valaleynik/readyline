@@ -345,6 +345,76 @@
           "optionStyle": "category"
         }
       ]
+    },
+    {
+      "id": "III2-52",
+      "statement": "A standard risk meets the physical, occupational and other requirements most of the insurer's policies are issued on; more favorable applicants may be preferred risks, and less favorable ones may be rated or refused.",
+      "source": "cdi-life-guide",
+      "quote": "Someone whose characteristics are more favorable may be classified as a “Preferred Risk.”",
+      "items": [
+        {
+          "id": "III2-52a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An applicant's health and habits are better than those most of an insurer's policies are issued on. She may be classified as a:",
+          "options": [
+            "Standard risk",
+            "Rated risk",
+            "Preferred risk",
+            "Declined risk"
+          ],
+          "answer": 2,
+          "explanation": "Standard risk fits most of the insurer's policies. More favorable characteristics may earn a preferred classification; less favorable ones may be rated or refused.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "III2-53",
+      "statement": "A rated policy is issued with an additional premium to cover extra risk, such as impaired health, a hazardous occupation or hobby, or being a private pilot.",
+      "source": "cdi-life-guide",
+      "quote": "A policy issued with an additional premium to cover the extra risk involved if an insured has impaired health, a hazardous occupation or hobby, or is a private pilot.",
+      "items": [
+        {
+          "id": "III2-53a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A private pilot is offered coverage, but with an additional premium for the extra risk. His policy is:",
+          "options": [
+            "A preferred policy",
+            "A declined application",
+            "A standard policy",
+            "A rated policy"
+          ],
+          "answer": 3,
+          "explanation": "A rated policy carries an additional premium for extra risk such as impaired health, a hazardous occupation or hobby, or flying as a private pilot."
+        }
+      ]
+    },
+    {
+      "id": "III2-54",
+      "statement": "MIB collects information about medical conditions and hazardous avocations and, with the applicant's authorization, reports it to insurers underwriting individual life and health coverage.",
+      "source": "cfpb-mib",
+      "quote": "Collects information about medical conditions and hazardous avocations. It reports this information to life and health insurance companies with your authorization to assess risk and eligibility during the underwriting of individual",
+      "items": [
+        {
+          "id": "III2-54a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insurer checks an applicant's MIB file while underwriting her individual life policy. What does that file contain?",
+          "options": [
+            "Information on her health conditions and risky hobbies",
+            "Information on her credit card balances and debts",
+            "Copies of her complete medical records from her doctors",
+            "Information on premiums she paid to insurance companies"
+          ],
+          "answer": 0,
+          "explanation": "MIB collects information about medical conditions and hazardous avocations and reports it to insurers, with the applicant's authorization, for individual underwriting."
+        }
+      ]
     }
   ]
 }

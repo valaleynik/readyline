@@ -1,0 +1,182 @@
+{
+  "id": "V.4-05-office-name-notice",
+  "exam": "nj-life",
+  "topic": "V.4",
+  "order": 5,
+  "title": "Your office, your name, your notice",
+  "length": "long",
+  "facts": [
+    "V4-70",
+    "V4-71",
+    "V4-72",
+    "V4-73"
+  ],
+  "storyNumbers": [
+    "2 weeks"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Your office, your name, your notice",
+      "paragraphs": [
+        "Carlos is opening a second office in Trenton for his agency. He has a sign on order, an assistant hired, and his first appointments booked.",
+        "Three rules decide whether he's ready: registering the branch, staffing it, and naming it. A fourth covers what he tells clients about their information."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Carlos's question",
+      "lines": [
+        {
+          "who": "Carlos",
+          "text": "We open next month. Can I register the branch after we're up and running?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. Register it before you open."
+        }
+      ],
+      "ask": {
+        "question": "A branch office must be registered:",
+        "options": [
+          "Within 30 days before business is first conducted there",
+          "Within 30 days after opening",
+          "At license renewal"
+        ],
+        "answer": 0,
+        "right": "Right. Within 30 days before.",
+        "wrong": "Not quite. It's within 30 days before business is first conducted there.",
+        "facts": [
+          "V4-70"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Office rules",
+      "paragraphs": [
+        "A producer must register a branch office with the Department within 30 days before business is first conducted there.",
+        "A branch office may not engage in insurance-related conduct unless at least one licensed individual producer is present.",
+        "If an agency's business name includes \"insurance,\" it must be joined with a word like \"agency\" or \"brokerage.\"",
+        "An insurer or agent gives a written notice of information practices: at delivery if information comes only from the applicant or public records, or when collection starts if it comes from other sources."
+      ],
+      "facts": [
+        "V4-70",
+        "V4-71",
+        "V4-72",
+        "V4-73"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Carlos's checklist",
+      "cases": [
+        {
+          "question": "Carlos is at a client meeting and only his unlicensed assistant is at the branch. Can she quote policies?",
+          "options": [
+            "No, a licensed producer must be present",
+            "Yes, for existing clients"
+          ],
+          "answer": 0,
+          "right": "Right. At least one licensed producer has to be there.",
+          "wrong": "Not quite. No insurance conduct without a licensed producer present.",
+          "facts": [
+            "V4-71"
+          ]
+        },
+        {
+          "question": "Which sign can Carlos put up?",
+          "options": [
+            "Trenton Insurance Agency",
+            "Trenton Insurance"
+          ],
+          "answer": 0,
+          "right": "Right. \"Insurance\" joined with \"agency.\"",
+          "wrong": "Not quite. \"Insurance\" has to be joined with a word like \"agency.\"",
+          "facts": [
+            "V4-72"
+          ]
+        },
+        {
+          "question": "The insurer will order an investigative report on an applicant. When does she get the notice of information practices?",
+          "options": [
+            "When collection starts",
+            "At delivery"
+          ],
+          "answer": 0,
+          "right": "Right. Other sources mean notice when collection starts.",
+          "wrong": "Not quite. With outside sources, notice comes when collection starts.",
+          "facts": [
+            "V4-73"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V4-72a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "\"Insurance\" alone isn't enough. It must be joined with a word like \"agency.\""
+        },
+        {
+          "option": 2,
+          "tag": "Misleading",
+          "why": "A name suggesting a government department misleads the public."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong kind",
+          "why": "\"Company\" suggests an insurer, not an agency."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "All the information on an application comes from the applicant herself. When is the notice of information practices given?",
+          "options": [
+            "At delivery",
+            "When collection starts"
+          ],
+          "answer": 0,
+          "right": "Right. Applicant-only or public records means notice at delivery.",
+          "wrong": "Not quite. With applicant-only information, notice can come at delivery.",
+          "facts": [
+            "V4-73"
+          ]
+        },
+        {
+          "question": "Carlos opens the branch, then registers it 2 weeks later. Did he comply?",
+          "options": [
+            "No, it's due within 30 days before",
+            "Yes, within 30 days"
+          ],
+          "answer": 0,
+          "right": "Right. Registration comes before, not after.",
+          "wrong": "Not quite. The window is within 30 days before business starts.",
+          "facts": [
+            "V4-70"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V4-70a"
+    },
+    {
+      "type": "check",
+      "item": "V4-71a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Register the branch before you open, keep a licensed producer there whenever it's doing business, and call it an agency, not just \"insurance.\""
+    }
+  ]
+}

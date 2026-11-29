@@ -1,0 +1,166 @@
+{
+  "id": "IV.2-02-who-pays",
+  "exam": "nj-life",
+  "topic": "IV.2",
+  "order": 2,
+  "title": "Who pays for employer plans",
+  "length": "long",
+  "facts": [
+    "IV2-20",
+    "IV2-21",
+    "IV3-20"
+  ],
+  "storyNumbers": [
+    "40-person"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who pays for employer plans",
+      "paragraphs": [
+        "Nina runs a 40-person company. She's setting up group life for everyone, and a separate deferred compensation plan for two key executives.",
+        "Who pays the group premium changes who has to be covered."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Nina's question",
+      "lines": [
+        {
+          "who": "Nina",
+          "text": "Can my employees chip in on the group life premium through payroll?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Yes. The premium can come from you, from them, or both."
+        }
+      ],
+      "ask": {
+        "question": "Group life premiums may come from:",
+        "options": [
+          "The employer, the employees, or both",
+          "The employer only",
+          "The employees only"
+        ],
+        "answer": 0,
+        "right": "Right. Either or both.",
+        "wrong": "Not quite. They can come from the employer, the employees, or both.",
+        "facts": [
+          "IV2-21"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Who pays, who's in",
+      "paragraphs": [
+        "Group life premiums may be paid from the employer's funds, from funds contributed by insured employees, or from both.",
+        "If employees contribute nothing, the policy is noncontributory and must cover all eligible employees, except those who reject it in writing.",
+        "A nonqualified deferred compensation plan is a plan that defers compensation. The term doesn't include qualified employer plans like 401(a) plans."
+      ],
+      "facts": [
+        "IV2-21",
+        "IV2-20",
+        "IV3-20"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Nina's choices",
+      "cases": [
+        {
+          "question": "Nina pays the whole group premium. Can she cover only the employees who sign up?",
+          "options": [
+            "No, all eligible employees except those who reject it in writing",
+            "Yes, enrollment is optional"
+          ],
+          "answer": 0,
+          "right": "Right. Noncontributory means all eligible employees unless they reject it in writing.",
+          "wrong": "Not quite. With no employee contributions, all eligible employees are covered unless they reject it in writing.",
+          "facts": [
+            "IV2-20"
+          ]
+        },
+        {
+          "question": "Nina's company also has a 401(a) plan. Is it a nonqualified deferred compensation plan?",
+          "options": [
+            "No, qualified plans are excluded",
+            "Yes, it defers compensation"
+          ],
+          "answer": 0,
+          "right": "Right. Qualified employer plans aren't included.",
+          "wrong": "Not quite. The term doesn't include qualified employer plans like 401(a) plans.",
+          "facts": [
+            "IV3-20"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV2-20a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Backwards",
+          "why": "When the employer pays it all, employees don't have to sign up. They're in unless they reject it in writing."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no half rule. All eligible employees are covered."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "No medical exam condition applies here."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "One of Nina's employees doesn't want the noncontributory coverage. How does he opt out?",
+          "options": [
+            "By rejecting it in writing",
+            "By not enrolling"
+          ],
+          "answer": 0,
+          "right": "Right. Rejection has to be in writing.",
+          "wrong": "Not quite. He's covered unless he rejects it in writing.",
+          "facts": [
+            "IV2-20"
+          ]
+        },
+        {
+          "question": "The executives' plan holds back part of their pay until retirement, outside any qualified plan. It's:",
+          "options": [
+            "A nonqualified deferred compensation plan",
+            "A qualified employer plan"
+          ],
+          "answer": 0,
+          "right": "Right. It defers compensation and isn't a qualified plan.",
+          "wrong": "Not quite. A plan deferring pay outside qualified plans is nonqualified deferred compensation.",
+          "facts": [
+            "IV3-20"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "IV2-21a"
+    },
+    {
+      "type": "check",
+      "item": "IV3-20a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If you pay the whole premium, everyone eligible is covered unless they reject it in writing. The executives' plan is nonqualified deferred compensation, separate from your 401(a)."
+    }
+  ]
+}

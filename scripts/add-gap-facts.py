@@ -269,6 +269,22 @@ F("VI3-66", "VI.3", "njac-11-2-23-4", "Offering a refund if the buyer isn't sati
   "An ad makes a misleading claim but promises a full refund to unhappy buyers. Is the ad acceptable?",
   ["Yes, the refund offer cures it", "Yes, if the free look is 30 days", "No, a refund offer doesn't fix misleading statements", "No, refund offers are banned in ads"], 2,
   "A refund offer, or making the policy available before purchase, doesn't remedy misleading statements."),
+# ---------- added on recheck ----------
+F("III2-52", "III.2", "cdi-life-guide", "A standard risk meets the physical, occupational and other requirements most of the insurer's policies are issued on; more favorable applicants may be preferred risks, and less favorable ones may be rated or refused.",
+  "Someone whose characteristics are more favorable may be classified as a \u201cPreferred Risk.\u201d",
+  "An applicant's health and habits are better than those most of an insurer's policies are issued on. She may be classified as a:",
+  ["Preferred risk", "Standard risk", "Rated risk", "Declined risk"], 0,
+  "Standard risk fits most of the insurer's policies. More favorable characteristics may earn a preferred classification; less favorable ones may be rated or refused.", "scenario"),
+F("III2-53", "III.2", "cdi-life-guide", "A rated policy is issued with an additional premium to cover extra risk, such as impaired health, a hazardous occupation or hobby, or being a private pilot.",
+  "A policy issued with an additional premium to cover the extra risk involved if an insured has impaired health, a hazardous occupation or hobby, or is a private pilot.",
+  "A private pilot is offered coverage, but with an additional premium for the extra risk. His policy is:",
+  ["A preferred policy", "A rated policy", "A declined application", "A standard policy"], 1,
+  "A rated policy carries an additional premium for extra risk such as impaired health, a hazardous occupation or hobby, or flying as a private pilot.", "scenario"),
+F("III2-54", "III.2", "cfpb-mib", "MIB collects information about medical conditions and hazardous avocations and, with the applicant's authorization, reports it to insurers underwriting individual life and health coverage.",
+  "Collects information about medical conditions and hazardous avocations. It reports this information to life and health insurance companies with your authorization to assess risk and eligibility during the underwriting of individual",
+  "An insurer checks an applicant's MIB file while underwriting her individual life policy. What does that file contain?",
+  ["Her credit card balances", "Her past policy premiums", "Information about her medical conditions and hazardous avocations", "Her full medical records from every doctor"], 2,
+  "MIB collects information about medical conditions and hazardous avocations and reports it to insurers, with the applicant's authorization, for individual underwriting.", "scenario"),
 ]
 
 # Keep keys balanced: rotate answers so the correct option lands evenly on A-D.

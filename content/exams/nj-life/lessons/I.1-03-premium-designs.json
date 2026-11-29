@@ -1,0 +1,182 @@
+{
+  "id": "I.1-03-premium-designs",
+  "exam": "nj-life",
+  "topic": "I.1",
+  "order": 3,
+  "title": "One payment, a schedule, or your call",
+  "length": "long",
+  "facts": [
+    "I1-20",
+    "I1-21",
+    "I2-30",
+    "I4-50"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "One payment, a schedule, or your call",
+      "paragraphs": [
+        "Elena just sold her bakery. She has a lump of cash now, but her income from here on will be uneven: some good months, some slow ones.",
+        "She wants permanent life insurance and an annuity for retirement. The first question isn't which company. It's how she wants to pay."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Elena's first question",
+      "lines": [
+        {
+          "who": "Elena",
+          "text": "Can I just pay for the whole policy today and never think about it again?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Yes. That's a single premium design."
+        }
+      ],
+      "ask": {
+        "question": "A policy paid for with one lump-sum premium is a:",
+        "options": [
+          "Single premium policy",
+          "Limited pay policy",
+          "Flexible premium policy"
+        ],
+        "answer": 0,
+        "right": "Right. One payment, fully paid.",
+        "wrong": "Not quite. One lump-sum payment is a single premium policy.",
+        "facts": [
+          "I1-20"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "How the premium is paid",
+      "title": "Four designs to know",
+      "paragraphs": [
+        "Single premium: the policy is paid for with one lump-sum premium payment.",
+        "Flexible premium adjustable life: the owner can vary how much and when premiums are paid, and may be able to adjust the amount of insurance.",
+        "Current assumption (interest-sensitive) whole life: a required scheduled premium, with an account value credited at current rates but never below a guaranteed minimum interest rate.",
+        "Deferred annuities can be bought with a single premium, or with fixed or flexible premium payments over time."
+      ],
+      "facts": [
+        "I1-20",
+        "I1-21",
+        "I2-30",
+        "I4-50"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Match the design",
+      "cases": [
+        {
+          "question": "Elena wants to pay into a policy when business is good and skip when it's slow, and maybe raise coverage later.",
+          "options": [
+            "Flexible premium adjustable life",
+            "Current assumption whole life"
+          ],
+          "answer": 0,
+          "right": "Right. Flexible amount and timing, adjustable coverage.",
+          "wrong": "Not quite. Current assumption whole life has a required scheduled premium.",
+          "facts": [
+            "I1-21",
+            "I2-30"
+          ]
+        },
+        {
+          "question": "A whole life policy has a set premium schedule, and its account value earns whatever rate the insurer declares, with a guaranteed floor.",
+          "options": [
+            "Current assumption whole life",
+            "Single premium whole life"
+          ],
+          "answer": 0,
+          "right": "Right. Scheduled premium, current rates, guaranteed minimum.",
+          "wrong": "Not quite. That's current assumption, also called interest-sensitive, whole life.",
+          "facts": [
+            "I2-30"
+          ]
+        },
+        {
+          "question": "Elena wants to add money to her deferred annuity a little at a time, in whatever amounts she can.",
+          "options": [
+            "Flexible premium payments",
+            "A single premium only"
+          ],
+          "answer": 0,
+          "right": "Right. Deferred annuities can take flexible premium payments over time.",
+          "wrong": "Not quite. Deferred annuities aren't limited to a single premium.",
+          "facts": [
+            "I4-50"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I1-21a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Mixed up",
+          "why": "Current assumption whole life has a required scheduled premium. The owner can't vary it."
+        },
+        {
+          "option": 2,
+          "tag": "Mixed up",
+          "why": "Limited pay whole life has a fixed premium for a set number of years."
+        },
+        {
+          "option": 3,
+          "tag": "Mixed up",
+          "why": "Modified premium whole life changes premiums on a set schedule, not at the owner's choice."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "What does current assumption whole life guarantee about the interest credited to its account value?",
+          "options": [
+            "A minimum rate, with current rates above it possible",
+            "The current rate, locked for life"
+          ],
+          "answer": 0,
+          "right": "Right. Current rates can change, but never below the guaranteed minimum.",
+          "wrong": "Not quite. Only the minimum rate is guaranteed. The current rate can change.",
+          "facts": [
+            "I2-30"
+          ]
+        },
+        {
+          "question": "Does a flexible premium adjustable life policy always let the owner change the death benefit?",
+          "options": [
+            "It may, depending on the policy",
+            "No, only the premium can change"
+          ],
+          "answer": 0,
+          "right": "Right. Premiums are flexible; adjusting the coverage may be allowed.",
+          "wrong": "Not quite. The design may also let the owner adjust the amount of insurance.",
+          "facts": [
+            "I1-21"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I1-20a"
+    },
+    {
+      "type": "check",
+      "item": "I2-30a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Since your income will be uneven, a flexible premium design lets you pay when you can. If you'd rather be done today, a single premium pays for it all at once."
+    }
+  ]
+}

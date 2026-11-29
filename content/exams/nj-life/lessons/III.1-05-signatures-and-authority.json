@@ -1,0 +1,182 @@
+{
+  "id": "III.1-05-signatures-and-authority",
+  "exam": "nj-life",
+  "topic": "III.1",
+  "order": 5,
+  "title": "Who signs, who decides",
+  "length": "long",
+  "facts": [
+    "III1-40",
+    "III1-41",
+    "III1-42",
+    "II2-87"
+  ],
+  "storyNumbers": [
+    "30-day"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who signs, who decides",
+      "paragraphs": [
+        "Dana wants to own a policy on her husband, Ray. You sit down at their kitchen table with the application.",
+        "Before anyone signs, you need to know whose signatures go where, what you can promise, and what the home office can change later."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Dana's question",
+      "lines": [
+        {
+          "who": "Dana",
+          "text": "I'm paying for it and I'll own it. Can I just sign for both of us?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. Ray signs too, as the insured."
+        }
+      ],
+      "ask": {
+        "question": "Dana owns a policy on her adult husband. Who signs the application?",
+        "options": [
+          "Both of them",
+          "Dana only",
+          "Ray only"
+        ],
+        "answer": 0,
+        "right": "Right. Each adult proposed insured signs, and the owner too if different.",
+        "wrong": "Not quite. The adult insured signs, and so does the owner when it's someone else.",
+        "facts": [
+          "III1-40"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "The application's limits",
+      "paragraphs": [
+        "The application is signed by each adult proposed insured, and by the owner if the owner is someone else.",
+        "The application is also where the applicant chooses the premium mode and billing, and can name a payor other than the owner.",
+        "A sales representative has no authority to accept a risk, pass on insurability, or change the application, policy or receipt.",
+        "If the home office changes the plan, amount, age, gender, class or benefits applied for, it needs the written consent of the owner and the proposed insured."
+      ],
+      "facts": [
+        "III1-40",
+        "II2-87",
+        "III1-42",
+        "III1-41"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "At the table",
+      "cases": [
+        {
+          "question": "Dana wants monthly bank drafts, billed to her account. Where does she choose that?",
+          "options": [
+            "On the application",
+            "On the policy after delivery"
+          ],
+          "answer": 0,
+          "right": "Right. Premium mode and billing are chosen on the application.",
+          "wrong": "Not quite. The application lets the applicant choose mode and billing.",
+          "facts": [
+            "II2-87"
+          ]
+        },
+        {
+          "question": "Ray asks you, \"So I'm approved, right?\" What can you say?",
+          "options": [
+            "Only the insurer decides insurability",
+            "Yes, you're approved"
+          ],
+          "answer": 0,
+          "right": "Right. A producer can't accept the risk or pass on insurability.",
+          "wrong": "Not quite. The producer has no authority to accept the risk.",
+          "facts": [
+            "III1-42"
+          ]
+        },
+        {
+          "question": "The home office wants to issue Ray's policy at a lower amount than applied for. What does it need?",
+          "options": [
+            "Written consent from Dana and Ray",
+            "Nothing, lower is fine"
+          ],
+          "answer": 0,
+          "right": "Right. Changes to the amount need the owner's and insured's written consent.",
+          "wrong": "Not quite. Any home office change to the amount needs written consent.",
+          "facts": [
+            "III1-41"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III1-42a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "The producer can't accept the risk, so his words don't start coverage."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no 30-day rule that makes a producer's promise binding."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Writing it on the receipt doesn't help. He can't change the receipt either."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Dana's adult son will pay the premiums, though Dana owns the policy. Can the application name him?",
+          "options": [
+            "Yes, as a payor other than the owner",
+            "No, the owner must pay"
+          ],
+          "answer": 0,
+          "right": "Right. The application can name a payor other than the owner.",
+          "wrong": "Not quite. A payor other than the owner can be named.",
+          "facts": [
+            "II2-87"
+          ]
+        },
+        {
+          "question": "The home office moves Ray to a different risk class. Does Dana alone signing off cover it?",
+          "options": [
+            "No, Ray must consent in writing too",
+            "Yes, she's the owner"
+          ],
+          "answer": 0,
+          "right": "Right. Both the owner and the proposed insured must consent.",
+          "wrong": "Not quite. The proposed insured must consent too.",
+          "facts": [
+            "III1-41"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III1-40a"
+    },
+    {
+      "type": "check",
+      "item": "III1-41a"
+    },
+    {
+      "type": "wrapup",
+      "client": "You'll both sign. I can take the application, but only the insurer decides whether Ray is approved, and any change it makes needs both your written consent."
+    }
+  ]
+}

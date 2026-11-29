@@ -1,0 +1,170 @@
+{
+  "id": "II.1-05-family-riders",
+  "exam": "nj-life",
+  "topic": "II.1",
+  "order": 5,
+  "title": "Riders for the family",
+  "length": "long",
+  "facts": [
+    "II1-50",
+    "II1-51",
+    "II1-53"
+  ],
+  "storyNumbers": [
+    "6-year-old",
+    "10",
+    "16",
+    "21"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Riders for the family",
+      "paragraphs": [
+        "Sam buys a policy on his 6-year-old son, Leo, and pays the premiums himself.",
+        "His worry: if something happens to him, who keeps paying for Leo's policy?"
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Sam's question",
+      "lines": [
+        {
+          "who": "Sam",
+          "text": "If I die or can't work, does Leo's policy just lapse?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Not if you add a payor benefit."
+        }
+      ],
+      "ask": {
+        "question": "A payor benefit waives the child's premiums if the payor:",
+        "options": [
+          "Becomes totally disabled or dies",
+          "Changes jobs",
+          "Misses a payment"
+        ],
+        "answer": 0,
+        "right": "Right. Disability or death of the payor.",
+        "wrong": "Not quite. It waives premiums if the payor becomes totally disabled or dies.",
+        "facts": [
+          "II1-50"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Covering more than one person",
+      "title": "Payor benefit and additional insureds",
+      "paragraphs": [
+        "A payor benefit waives premiums due for an insured child if the payor becomes totally disabled or dies.",
+        "It can stop at a specified age of the insured child, and that age can't be earlier than 18.",
+        "Additional term benefits can cover the primary insured and additional insureds, built into the policy or added by rider."
+      ],
+      "facts": [
+        "II1-50",
+        "II1-51",
+        "II1-53"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Apply it",
+      "cases": [
+        {
+          "question": "Sam becomes totally disabled when Leo is 10. Who pays Leo's premiums?",
+          "options": [
+            "They're waived under the payor benefit",
+            "Leo has to pay them"
+          ],
+          "answer": 0,
+          "right": "Right. The payor benefit waives them.",
+          "wrong": "Not quite. The payor benefit waives the premiums.",
+          "facts": [
+            "II1-50"
+          ]
+        },
+        {
+          "question": "Sam's policy has its own term coverage and also covers his wife through a rider. Is that allowed?",
+          "options": [
+            "Yes, additional insureds can be covered",
+            "No, a rider covers only the primary insured"
+          ],
+          "answer": 0,
+          "right": "Right. Additional term benefits can cover the primary insured and additional insureds.",
+          "wrong": "Not quite. Additional insureds can be covered too.",
+          "facts": [
+            "II1-53"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II1-51a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too young",
+          "why": "The specified age can't be earlier than 18."
+        },
+        {
+          "option": 1,
+          "tag": "Too young",
+          "why": "16 is earlier than 18, so it's not allowed."
+        },
+        {
+          "option": 2,
+          "tag": "Not the floor",
+          "why": "21 could be chosen, but 18 is the earliest age allowed."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A payor benefit is written to stop when the child turns 16. Is that allowed?",
+          "options": [
+            "No, it can't be earlier than 18",
+            "Yes, any age can be chosen"
+          ],
+          "answer": 0,
+          "right": "Right. 18 is the floor.",
+          "wrong": "Not quite. The specified age can't be earlier than 18.",
+          "facts": [
+            "II1-51"
+          ]
+        },
+        {
+          "question": "Does the payor benefit waive premiums because the child becomes disabled?",
+          "options": [
+            "No, it's about the payor",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. It turns on the payor's disability or death.",
+          "wrong": "Not quite. It waives premiums when the payor, not the child, becomes disabled or dies.",
+          "facts": [
+            "II1-50"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-50a"
+    },
+    {
+      "type": "check",
+      "item": "II1-53a"
+    },
+    {
+      "type": "wrapup",
+      "client": "With a payor benefit, Leo's premiums are waived if you die or become totally disabled, so his coverage doesn't lapse."
+    }
+  ]
+}

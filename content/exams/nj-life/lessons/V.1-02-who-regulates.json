@@ -1,0 +1,165 @@
+{
+  "id": "V.1-02-who-regulates",
+  "exam": "nj-life",
+  "topic": "V.1",
+  "order": 2,
+  "title": "States regulate insurance",
+  "length": "long",
+  "facts": [
+    "V1-10",
+    "V1-11",
+    "V1-12"
+  ],
+  "storyNumbers": [
+    "1945"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "States regulate insurance",
+      "paragraphs": [
+        "Banks answer to federal regulators. Insurance mostly doesn't. A federal law from 1945 is why."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "A new producer's question",
+      "lines": [
+        {
+          "who": "New producer",
+          "text": "So who's actually in charge of insurance, Washington or Trenton?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Mainly the state."
+        }
+      ],
+      "ask": {
+        "question": "Under the McCarran-Ferguson Act, the business of insurance is subject to:",
+        "options": [
+          "State laws on regulation and taxation",
+          "Federal law first",
+          "NAIC rules"
+        ],
+        "answer": 0,
+        "right": "Right. State law.",
+        "wrong": "Not quite. The business of insurance is subject to state laws on its regulation and taxation.",
+        "facts": [
+          "V1-10"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "The states lead",
+      "paragraphs": [
+        "Under the McCarran-Ferguson Act, the business of insurance is subject to state laws on its regulation and taxation.",
+        "No federal law overrides a state insurance law unless the federal law specifically relates to the business of insurance.",
+        "In New Jersey, the commissioner may order anyone violating Title 17 or 17B to cease and desist, and adopts rules and regulations for the department."
+      ],
+      "facts": [
+        "V1-10",
+        "V1-11",
+        "V1-12"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Apply it",
+      "cases": [
+        {
+          "question": "A general federal law conflicts with a New Jersey insurance law, but says nothing about insurance. Which wins?",
+          "options": [
+            "The state insurance law",
+            "The federal law"
+          ],
+          "answer": 0,
+          "right": "Right. Federal law overrides only if it specifically relates to insurance.",
+          "wrong": "Not quite. It must specifically relate to the business of insurance to override.",
+          "facts": [
+            "V1-11"
+          ]
+        },
+        {
+          "question": "A company keeps selling after being warned it's violating Title 17B. What can the commissioner do?",
+          "options": [
+            "Order it to cease and desist",
+            "Nothing without a court"
+          ],
+          "answer": 0,
+          "right": "Right. The commissioner can issue a cease and desist order.",
+          "wrong": "Not quite. The commissioner may order a violator to cease and desist.",
+          "facts": [
+            "V1-12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V1-11a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Sounds right",
+          "why": "A later federal law doesn't win just by being later. It must specifically relate to insurance."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong body",
+          "why": "The NAIC has no power to override state law."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Operating in several states doesn't put an insurer under federal law."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Who adopts the rules and regulations for New Jersey's insurance department?",
+          "options": [
+            "The commissioner",
+            "Congress"
+          ],
+          "answer": 0,
+          "right": "Right. The commissioner adopts them.",
+          "wrong": "Not quite. The commissioner adopts the department's rules and regulations.",
+          "facts": [
+            "V1-12"
+          ]
+        },
+        {
+          "question": "Insurance premium taxes are set by:",
+          "options": [
+            "State law",
+            "Federal law"
+          ],
+          "answer": 0,
+          "right": "Right. Regulation and taxation are left to state law.",
+          "wrong": "Not quite. The business of insurance is subject to state taxation laws.",
+          "facts": [
+            "V1-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V1-10a"
+    },
+    {
+      "type": "check",
+      "item": "V1-12a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Insurance is regulated by the states. Here, that's New Jersey's commissioner, who can order anyone breaking the insurance laws to stop."
+    }
+  ]
+}

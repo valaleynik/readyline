@@ -1,0 +1,3 @@
+Collects information about medical conditions and hazardous avocations. It reports this information to life and health insurance companies with your authorization to assess risk and eligibility during the underwriting of individual (rather than as a member of a group) life, health, disability income, critical illness, and long-term care insurance policies.
+MIB, Inc. is a subsidiary of MIB Group, Inc.
+If the company has a file about you, it will provide one free report every 12 months if you request it.

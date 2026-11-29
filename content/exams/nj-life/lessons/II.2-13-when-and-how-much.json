@@ -1,0 +1,175 @@
+{
+  "id": "II.2-13-when-and-how-much",
+  "exam": "nj-life",
+  "topic": "II.2",
+  "order": 13,
+  "title": "When the insurer pays, and how much",
+  "length": "long",
+  "facts": [
+    "II2-85",
+    "II2-86",
+    "III3-20"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When the insurer pays, and how much",
+      "paragraphs": [
+        "Three claims hit the same claims desk on one Monday. Each one turns on a rule that decides whether the insurer pays and how much."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "A claims question",
+      "lines": [
+        {
+          "who": "Claims examiner",
+          "text": "The insured and his wife died together in a crash. No one can tell who died first. Who gets the money?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "New Jersey treats the insured as the one who survived."
+        }
+      ],
+      "ask": {
+        "question": "When the insured and beneficiary die with no sufficient evidence they didn't die at the same time, proceeds go as if:",
+        "options": [
+          "The insured survived the beneficiary",
+          "The beneficiary survived the insured"
+        ],
+        "answer": 0,
+        "right": "Right. As if the insured survived.",
+        "wrong": "Not quite. Proceeds are distributed as if the insured survived the beneficiary.",
+        "facts": [
+          "II2-85"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Three payout rules",
+      "paragraphs": [
+        "Simultaneous death: if the insured and beneficiary die and there's no sufficient evidence they didn't die at the same time, the proceeds are distributed as if the insured survived the beneficiary. So the contingent beneficiary or the insured's estate takes.",
+        "Misstatement of age or sex: on a policy priced by sex, the benefit is what the most recent premium would have bought at the correct age and sex.",
+        "No coverage before delivery: under the standard application agreement, the insurer has no liability until the policy is issued, delivered and accepted, and the first premium is paid in full while each proposed insured is alive."
+      ],
+      "facts": [
+        "II2-85",
+        "II2-86",
+        "III3-20"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Work the desk",
+      "cases": [
+        {
+          "question": "The couple in the crash named no contingent beneficiary. Since the insured is treated as surviving his wife, the proceeds go to:",
+          "options": [
+            "The insured's estate",
+            "The wife's estate"
+          ],
+          "answer": 0,
+          "right": "Right. The beneficiary is treated as dying first, so it goes to the insured's estate.",
+          "wrong": "Not quite. The insured is treated as the survivor, so the wife's estate doesn't take.",
+          "facts": [
+            "II2-85"
+          ]
+        },
+        {
+          "question": "A policy priced by sex listed the insured as female. He was male. The benefit is:",
+          "options": [
+            "What the last premium would have bought for a male",
+            "The full face amount"
+          ],
+          "answer": 0,
+          "right": "Right. It's adjusted to the correct sex.",
+          "wrong": "Not quite. The benefit is what the most recent premium would have bought at the correct sex.",
+          "facts": [
+            "II2-86"
+          ]
+        },
+        {
+          "question": "A policy was issued but not yet delivered, and no premium was paid. The proposed insured dies. Under the standard agreement, the insurer owes:",
+          "options": [
+            "Nothing",
+            "The full benefit"
+          ],
+          "answer": 0,
+          "right": "Right. No liability before delivery and the first premium.",
+          "wrong": "Not quite. The insurer has no liability until delivery, acceptance and payment of the first premium.",
+          "facts": [
+            "III3-20"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-85a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Backwards",
+          "why": "It's the insured, not the beneficiary, who is treated as surviving."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "The policy's issue date has nothing to do with the order of death."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "The law sets the rule. The insurer doesn't get to pick."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "The first premium is paid in full at delivery, but the proposed insured died the day before. Is the insurer liable under the standard agreement?",
+          "options": [
+            "No, each proposed insured must be alive",
+            "Yes, the premium was paid"
+          ],
+          "answer": 0,
+          "right": "Right. The first premium has to be paid while each proposed insured is alive.",
+          "wrong": "Not quite. Payment while the proposed insured is alive is one of the conditions.",
+          "facts": [
+            "III3-20"
+          ]
+        },
+        {
+          "question": "An insured's age was understated on a policy priced by sex. The death benefit is figured by:",
+          "options": [
+            "What the last premium buys at the correct age and sex",
+            "Refunding all premiums"
+          ],
+          "answer": 0,
+          "right": "Right. Same adjustment for age and sex.",
+          "wrong": "Not quite. The benefit is adjusted, not refunded.",
+          "facts": [
+            "II2-86"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II2-86a"
+    },
+    {
+      "type": "check",
+      "item": "III3-20a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Name a contingent beneficiary in case you and your spouse die together. And remember, coverage under the standard agreement starts once the policy is delivered and the first premium is paid."
+    }
+  ]
+}

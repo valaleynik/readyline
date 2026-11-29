@@ -1895,6 +1895,30 @@
       "sha256": "46c31a501d930e26f93d4fb889cf1eb363046381768d32096c5ae84dc107ab61",
       "verifiedAgainstOfficial": false,
       "note": "Excerpts copied verbatim from the regulator's page via the browser. Tier 2: general product concepts only."
+    },
+    {
+      "id": "cfpb-mib",
+      "kind": "guidance",
+      "citation": "CFPB, Consumer reporting companies: MIB, Inc.",
+      "title": "MIB, Inc.",
+      "act": "Consumer Financial Protection Bureau",
+      "url": "https://www.consumerfinance.gov/consumer-tools/credit-reports-and-scores/consumer-reporting-companies/companies-list/mib-inc/",
+      "retrievedAt": "2026-11-28",
+      "sha256": "4cce4878ab93147ff97cc82d25f0bb54e893d8816b90e95314719e0c51b6971d",
+      "verifiedAgainstOfficial": false,
+      "note": "Federal regulator's description of MIB"
+    },
+    {
+      "id": "cdi-life-guide",
+      "kind": "guidance",
+      "citation": "California Department of Insurance, Life Insurance Guide (glossary)",
+      "title": "Life Insurance Guide",
+      "act": "California Department of Insurance",
+      "url": "https://www.insurance.ca.gov/01-consumers/105-type/95-guides/07-life/life-ins-guide.cfm",
+      "retrievedAt": "2026-11-28",
+      "sha256": "93c6b9ca72088da12f3c8f92438733fbddd70d21d2012821871d5ca794d0d37b",
+      "verifiedAgainstOfficial": false,
+      "note": "State regulator consumer guide glossary"
     }
   ]
 }

@@ -1,0 +1,170 @@
+{
+  "id": "III.2-03-classify-decline-reinsure",
+  "exam": "nj-life",
+  "topic": "III.2",
+  "order": 3,
+  "title": "Classify, decline, reinsure",
+  "length": "long",
+  "facts": [
+    "III2-50",
+    "III2-51",
+    "V2-14",
+    "V2-15"
+  ],
+  "storyNumbers": [
+    "60-year-old",
+    "30-year-old"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Classify, decline, reinsure",
+      "paragraphs": [
+        "Three applications land on an underwriter's desk: a teacher, a commercial diver, and a business owner applying for a very large policy.",
+        "Each one shows a different tool underwriting uses."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "Why does my quote change with my age and job?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Because the insurer sorts applicants into rate groups."
+        }
+      ],
+      "ask": {
+        "question": "Deciding how rates differ by age, occupation, sex and health, and applying those rules to applications, is:",
+        "options": [
+          "Risk classification",
+          "Reinsurance",
+          "Replacement"
+        ],
+        "answer": 0,
+        "right": "Right. That's risk classification.",
+        "wrong": "Not quite. That's risk classification.",
+        "facts": [
+          "III2-50"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Underwriting tools",
+      "paragraphs": [
+        "Risk classification: how an insurer decides rates should differ by characteristics like age, occupation, sex and health, and applies those rules to applications.",
+        "Declination: the insurer's rejection of an application, usually for health or occupation.",
+        "Reinsurance: an insurer may reinsure the risks it is authorized to insure, moving part of a risk to another insurer.",
+        "A domestic insurer needs the commissioner's approval before ceding all or a substantial part of its risks by reinsurance, except reinsurance of single risks or group policies."
+      ],
+      "facts": [
+        "III2-50",
+        "III2-51",
+        "V2-14",
+        "V2-15"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Sort the desk",
+      "cases": [
+        {
+          "question": "The diver's application is rejected because of his occupation. That's a:",
+          "options": [
+            "Declination",
+            "Lapse"
+          ],
+          "answer": 0,
+          "right": "Right. A rejection of the application is a declination.",
+          "wrong": "Not quite. A lapse ends an existing policy; a rejected application is a declination.",
+          "facts": [
+            "III2-51"
+          ]
+        },
+        {
+          "question": "The business owner's policy is so large the insurer passes part of the risk to another insurer. That's:",
+          "options": [
+            "Reinsurance",
+            "Assignment"
+          ],
+          "answer": 0,
+          "right": "Right. Moving risk to another insurer is reinsurance.",
+          "wrong": "Not quite. That's reinsurance.",
+          "facts": [
+            "V2-14"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V2-15a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Made up",
+          "why": "Policyholders don't sign off on the insurer's reinsurance."
+        },
+        {
+          "option": 1,
+          "tag": "Wrong body",
+          "why": "The NAIC writes model laws. The commissioner approves."
+        },
+        {
+          "option": 2,
+          "tag": "Too broad",
+          "why": "Single risks need no approval, but ceding a substantial part of all its risks does."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A New Jersey domestic insurer reinsures one single large policy. Does it need the commissioner's approval?",
+          "options": [
+            "No, single risks are excepted",
+            "Yes, always"
+          ],
+          "answer": 0,
+          "right": "Right. Reinsurance of single risks is excepted.",
+          "wrong": "Not quite. Single risks and group policies are excepted.",
+          "facts": [
+            "V2-15"
+          ]
+        },
+        {
+          "question": "Is charging a 60-year-old more than a 30-year-old for the same coverage part of risk classification?",
+          "options": [
+            "Yes, rates can differ by age",
+            "No, it's unfair discrimination"
+          ],
+          "answer": 0,
+          "right": "Right. Age is a classification characteristic.",
+          "wrong": "Not quite. Rates differing by age is risk classification.",
+          "facts": [
+            "III2-50"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "III2-51a"
+    },
+    {
+      "type": "check",
+      "item": "V2-14a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your rate reflects your risk class, which depends on things like your age, job and health. The insurer may also reinsure part of a large policy, which doesn't change your coverage."
+    }
+  ]
+}

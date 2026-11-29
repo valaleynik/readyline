@@ -1,0 +1,170 @@
+{
+  "id": "V.3-09-appointments",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 9,
+  "title": "Appointed, canceled, surplus lines",
+  "length": "long",
+  "facts": [
+    "V3-50",
+    "V3-51",
+    "V3-52"
+  ],
+  "storyNumbers": [
+    "June 1",
+    "June 12",
+    "June 6",
+    "5 days",
+    "July 1",
+    "30"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Appointed, canceled, surplus lines",
+      "paragraphs": [
+        "Your license says you may sell. An insurer's appointment says you may sell for it. And some coverage can only be placed with insurers that aren't authorized here at all."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Your question",
+      "lines": [
+        {
+          "who": "You",
+          "text": "I'm licensed. How does an insurer actually make me its agent?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "By written contract, with a notice of appointment filed."
+        }
+      ],
+      "ask": {
+        "question": "An insurer appoints a licensed producer as its agent by:",
+        "options": [
+          "Written contract, with a notice of appointment filed",
+          "A handshake",
+          "The producer's own filing"
+        ],
+        "answer": 0,
+        "right": "Right. Written contract, notice filed with the commissioner.",
+        "wrong": "Not quite. It takes a written contract and a notice of appointment filed with the commissioner.",
+        "facts": [
+          "V3-51"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Appointments",
+      "paragraphs": [
+        "An insurer appoints a licensed producer as its agent by written contract, and files a notice of appointment with the commissioner.",
+        "When an agency contract is canceled, the insurer files notice of cancellation within 15 days, and the appointment doesn't end until the notice is filed.",
+        "A surplus lines producer is authorized to sell, solicit or negotiate coverage with unauthorized insurers under the surplus lines law."
+      ],
+      "facts": [
+        "V3-51",
+        "V3-52",
+        "V3-50"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Apply it",
+      "cases": [
+        {
+          "question": "An insurer cancels your contract on June 1 but doesn't file the notice until June 12. When did your appointment end?",
+          "options": [
+            "June 12, when the notice was filed",
+            "June 1"
+          ],
+          "answer": 0,
+          "right": "Right. It doesn't end until the notice is filed.",
+          "wrong": "Not quite. The appointment ends when the notice is filed.",
+          "facts": [
+            "V3-52"
+          ]
+        },
+        {
+          "question": "A risk no authorized insurer will take needs coverage from an unauthorized insurer. Who can place it?",
+          "options": [
+            "A surplus lines producer",
+            "Any licensed producer"
+          ],
+          "answer": 0,
+          "right": "Right. That's what the surplus lines license is for.",
+          "wrong": "Not quite. Placing coverage with unauthorized insurers takes a surplus lines producer.",
+          "facts": [
+            "V3-50"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-52a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "June 6 is only 5 days. The rule allows 15."
+        },
+        {
+          "option": 1,
+          "tag": "Too long",
+          "why": "July 1 is 30 days out. Notice is due within 15."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "Notice is due within 15 days, not months later."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Does a verbal agreement with an insurer make you its appointed agent?",
+          "options": [
+            "No, it takes a written contract",
+            "Yes, if a notice is filed"
+          ],
+          "answer": 0,
+          "right": "Right. The appointment is by written contract.",
+          "wrong": "Not quite. A written contract is required, plus the filed notice.",
+          "facts": [
+            "V3-51"
+          ]
+        },
+        {
+          "question": "Within how many days must an insurer file notice of cancellation of an agency contract?",
+          "options": [
+            "15",
+            "30"
+          ],
+          "answer": 0,
+          "right": "Right. 15 days.",
+          "wrong": "Not quite. It's within 15 days.",
+          "facts": [
+            "V3-52"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-50a"
+    },
+    {
+      "type": "check",
+      "item": "V3-51a"
+    },
+    {
+      "type": "wrapup",
+      "client": "I'm appointed with this insurer by written contract, so I can place your policy with it."
+    }
+  ]
+}

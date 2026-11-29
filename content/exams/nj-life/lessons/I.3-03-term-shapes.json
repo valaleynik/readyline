@@ -1,0 +1,183 @@
+{
+  "id": "I.3-03-term-shapes",
+  "exam": "nj-life",
+  "topic": "I.3",
+  "order": 3,
+  "title": "Term that shrinks, term that stays level, term on top",
+  "length": "long",
+  "facts": [
+    "I3-20",
+    "I3-21",
+    "II1-52"
+  ],
+  "storyNumbers": [
+    "30-year",
+    "under 5",
+    "65",
+    "20 years"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Term that shrinks, term that stays level, term on top",
+      "paragraphs": [
+        "Marcus and Jade just bought a house with a 30-year mortgage. They have two kids under 5 and a modest budget.",
+        "They need a lot of coverage while the kids are young and the mortgage is big, and less later. Term insurance comes in shapes that fit that."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Jade's question",
+      "lines": [
+        {
+          "who": "Jade",
+          "text": "The mortgage gets smaller every year. Does the insurance have to stay the same?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. Term can be built to shrink with it."
+        }
+      ],
+      "ask": {
+        "question": "Coverage that gets smaller over the term, with no cash value, is:",
+        "options": [
+          "Decreasing term",
+          "Level term",
+          "Whole life"
+        ],
+        "answer": 0,
+        "right": "Right. Decreasing term.",
+        "wrong": "Not quite. Coverage that shrinks over the term is decreasing term.",
+        "facts": [
+          "I3-20"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Shapes of term",
+      "title": "Forms of individual term life",
+      "paragraphs": [
+        "Individual term life includes renewable term for various periods, term to a specified age, and decreasing term.",
+        "For a higher premium, some term policies keep the same price each year for a guaranteed period, instead of rising at each renewal.",
+        "Term can also ride on a permanent policy. For example, a $100,000 whole life policy with a $400,000 term rider pays $500,000 while the rider is in force."
+      ],
+      "facts": [
+        "I3-20",
+        "I3-21",
+        "II1-52"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Fit the shape",
+      "cases": [
+        {
+          "question": "Marcus wants coverage until he turns 65, then nothing. Which form of term fits?",
+          "options": [
+            "Term to a specified age",
+            "Decreasing term"
+          ],
+          "answer": 0,
+          "right": "Right. Term to a specified age ends at that age.",
+          "wrong": "Not quite. Decreasing term shrinks; term to a specified age ends at the age chosen.",
+          "facts": [
+            "I3-20"
+          ]
+        },
+        {
+          "question": "Jade wants the same price every year for 20 years. Compared with yearly renewable term, that price usually starts:",
+          "options": [
+            "Higher",
+            "Lower"
+          ],
+          "answer": 0,
+          "right": "Right. The guaranteed level price costs more up front.",
+          "wrong": "Not quite. Locking a level price for a guaranteed period costs a higher premium.",
+          "facts": [
+            "I3-21"
+          ]
+        },
+        {
+          "question": "Marcus has a $100,000 whole life policy and adds a $400,000 term rider. He dies while the rider is in force. The death benefit is:",
+          "options": [
+            "$500,000",
+            "$400,000"
+          ],
+          "answer": 0,
+          "right": "Right. Both pay: $100,000 plus $400,000.",
+          "wrong": "Not quite. The rider adds to the base policy, for $500,000 in all.",
+          "facts": [
+            "II1-52"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I3-21a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Backwards",
+          "why": "A locked level price costs more, not less, than yearly renewable term at first."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "Both are term, but the guarantee of a level price is what you pay extra for."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Level pricing for a guaranteed period comes at a higher premium."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "When the term rider expires, what's left on Marcus's $100,000 whole life policy with the $400,000 rider?",
+          "options": [
+            "The $100,000 whole life coverage",
+            "Nothing"
+          ],
+          "answer": 0,
+          "right": "Right. The base whole life policy keeps going.",
+          "wrong": "Not quite. Only the rider ends. The $100,000 whole life stays.",
+          "facts": [
+            "II1-52"
+          ]
+        },
+        {
+          "question": "Is renewable term for various periods a form of individual term life?",
+          "options": [
+            "Yes",
+            "No, renewable coverage is permanent"
+          ],
+          "answer": 0,
+          "right": "Right. Renewable term is still term.",
+          "wrong": "Not quite. Renewable term is one of the listed forms of term.",
+          "facts": [
+            "I3-20"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "I3-20a"
+    },
+    {
+      "type": "check",
+      "item": "II1-52a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Decreasing term can shrink with your mortgage, and a term rider can add a big layer of coverage on top of a smaller whole life policy while the kids are young."
+    }
+  ]
+}
