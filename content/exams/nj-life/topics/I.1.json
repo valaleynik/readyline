@@ -120,6 +120,54 @@
           "explanation": "Whole life premiums start higher than term premiums but are smaller than the premiums you would eventually pay if you kept renewing term into your later years."
         }
       ]
+    },
+    {
+      "id": "I1-20",
+      "statement": "A single-premium policy is paid for with one lump-sum premium payment.",
+      "source": "iddoi-life",
+      "quote": "Some UL policies require a single premium (one lump-sum premium payment)",
+      "items": [
+        {
+          "id": "I1-20a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client wants permanent coverage that is fully paid for with one payment when she buys it. Which premium arrangement fits?",
+          "options": [
+            "Single premium",
+            "Limited-pay over 10 years",
+            "Continuous premiums for life",
+            "Flexible premiums she can skip"
+          ],
+          "answer": 0,
+          "explanation": "A single premium is one lump-sum payment. Limited-pay spreads payments over a set number of years, and continuous or flexible premiums keep going.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "I1-21",
+      "statement": "A flexible premium adjustable life policy lets the owner vary the amount and timing of premiums, and may let the owner adjust the amount of insurance.",
+      "source": "iiprc-life-products",
+      "quote": "A Flexible Premium Adjustable Life policy allows the owner to vary the amount and/or timing of premium payments and may allow the owner to adjust the amount of insurance.",
+      "items": [
+        {
+          "id": "I1-21a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A policyowner can change how much she pays and when, and can raise or lower the death benefit. Which policy does she own?",
+          "options": [
+            "Current assumption whole life",
+            "Flexible premium adjustable life",
+            "Limited pay whole life",
+            "Modified premium whole life"
+          ],
+          "answer": 1,
+          "explanation": "The owner can change how much and when premiums are paid, and may adjust the amount of insurance. Fixed premiums describe traditional whole life, and a set term describes term insurance.",
+          "optionStyle": "category"
+        }
+      ]
     }
   ]
 }

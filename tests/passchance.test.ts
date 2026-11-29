@@ -47,7 +47,7 @@ describe("pass chance gate", () => {
   });
 
   it("unlocks for a learner the model fits, as a rounded, capped number with a score range", () => {
-    const { events, lastDay } = study(10);
+    const { events, lastDay } = study(14);
     const pc = passChance(events, bank, lastDay + 3_600_000);
     expect(pc.show).toBe(true);
     expect(pc.chance! * 100 % 5).toBeCloseTo(0);
@@ -57,7 +57,7 @@ describe("pass chance gate", () => {
   });
 
   it("hides again when the learner's results stop matching the model's predictions", () => {
-    const { events, lastDay } = study(10);
+    const { events, lastDay } = study(14);
     const day = lastDay + DAY;
     const wrong: AnswerEvent[] = [...events];
     let st = events.reduce((s, e) => applyAnswer(s, bank, e), initState(bank));
@@ -76,7 +76,7 @@ describe("pass chance gate", () => {
   });
 
   it("once unlocked, survives a short break but not a long one", () => {
-    const { events, lastDay } = study(10);
+    const { events, lastDay } = study(14);
     expect(passChance(events, bank, lastDay + 8 * DAY).show).toBe(true);
     expect(passChance(events, bank, lastDay + 11 * DAY).show).toBe(false);
   });

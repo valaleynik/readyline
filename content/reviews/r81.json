@@ -1,0 +1,272 @@
+[
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "picked \"Flexible premium adjustable life\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "Options are parallel product names of similar length; linking 'change how much she pays' to 'flexible premium adjustable' requires knowing what the product is.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "picked \"Current assumption whole life\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "All four are whole life variants of similar form; no stem words repeated in only the key.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I2-30a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "picked \"Decreasing term insurance\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "'Shrinks' vs 'decreasing' is a meaning link that requires knowing the product; options are parallel in form.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I3-20a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "picked \"Flexible premium\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "Four short parallel 'X premium' options; no form cue.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I4-50a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "picked \"Surplus lines producer\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-81",
+    "detail": "Stem does not echo 'surplus lines'; choosing it requires knowing the term covers unauthorized insurers.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V3-50a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  }
+]

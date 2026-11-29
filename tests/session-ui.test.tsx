@@ -35,7 +35,7 @@ describe("study session screens", () => {
       expect(now).toBeGreaterThanOrEqual(last);
       last = now;
       const text = document.querySelector(".ss")!.textContent!;
-      const order = ["The answer", "Why", "The law"].map((t) => text.indexOf(t));
+      const order = ["The answer", "Why", text.includes("The law") ? "The law" : "Source"].map((t) => text.indexOf(t));
       expect(order.every((x) => x >= 0)).toBe(true);
       expect([...order].sort((a, b) => a - b)).toEqual(order);
       if (pick !== item.answer) expect(screen.getByText(/Your answer:/)).not.toBeNull();

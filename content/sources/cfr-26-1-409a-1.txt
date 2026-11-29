@@ -1,0 +1,5 @@
+(a) Nonqualified deferred compensation plan—(1) In general. Except as otherwise provided in this paragraph (a), the term nonqualified deferred compensation plan means any plan (within the meaning of paragraph (c) of this section) that provides for the deferral of compensation (within the meaning of paragraph (b) of this section).
+
+(2) Qualified employer plans. The term nonqualified deferred compensation plan does not include a qualified employer plan. The term qualified employer plan means any of the following plans:
+
+(i) Any plan described in section 401(a) and a trust exempt from tax under section 501(a) or that is described in section 402(d).

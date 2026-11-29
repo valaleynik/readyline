@@ -445,6 +445,170 @@
           "retired": "Answerable by common sense or ethics instinct."
         }
       ]
+    },
+    {
+      "id": "VI3-60",
+      "statement": "When recommending an annuity, a producer must act in the consumer's best interest without putting the producer's or insurer's financial interest ahead of the consumer's.",
+      "source": "njac-11-4-59a-3",
+      "quote": "an insurance producer shall act in the best interest of the consumer pursuant to the circumstances known at the time the recommendation is made, without placing the producer's or the insurer's financial interest ahead of the consumer's interest",
+      "items": [
+        {
+          "id": "VI3-60a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "When a New Jersey producer recommends an annuity, the standard of conduct is:",
+          "options": [
+            "Suitability as judged by the insurer's guidelines",
+            "The consumer's stated wishes, without further review",
+            "The product paying the producer the lowest commission",
+            "The consumer's best interest"
+          ],
+          "answer": 3,
+          "explanation": "Annuity recommendations must be in the consumer's best interest, without placing the producer's or insurer's financial interest ahead of the consumer's.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "VI3-61",
+      "statement": "In an annuity exchange or replacement, the producer considers surrender charges, lost benefits, new fees, and any other exchange within the preceding 60 months.",
+      "source": "njac-11-4-59a-3",
+      "quote": "an exchange or replacement within the preceding 60 months",
+      "items": [
+        {
+          "id": "VI3-61a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client wants to replace an annuity she bought through another exchange 3 years ago. In weighing the replacement, the producer must consider prior exchanges within the preceding:",
+          "options": [
+            "60 months",
+            "12 months",
+            "24 months",
+            "36 months"
+          ],
+          "answer": 0,
+          "explanation": "For an annuity exchange or replacement, the producer considers surrender charges, lost benefits, added fees, and whether the consumer had another exchange within the preceding 60 months."
+        }
+      ]
+    },
+    {
+      "id": "VI3-62",
+      "statement": "The best interest rule doesn't require recommending the annuity with the lowest compensation.",
+      "source": "njac-11-4-59a-3",
+      "quote": "do not mean the annuity with the lowest one-time or multiple occurrence compensation structure shall necessarily be recommended",
+      "items": [
+        {
+          "id": "VI3-62a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Does the annuity best interest standard require the producer to recommend the annuity that pays the producer the least?",
+          "options": [
+            "Yes, in every case",
+            "No, lowest compensation isn't required",
+            "Yes, unless the consumer waives it",
+            "No, the highest-paying one must be shown first"
+          ],
+          "answer": 1,
+          "explanation": "The care obligation doesn't mean the lowest-compensation annuity must be recommended."
+        }
+      ]
+    },
+    {
+      "id": "VI3-63",
+      "statement": "Every life or annuity advertisement is the responsibility of the insurer sponsoring it, no matter who wrote it.",
+      "source": "njac-11-2-23-8",
+      "quote": "All advertisements, regardless of by whom written, created or designed, shall be the responsibility of the insurer sponsoring the same.",
+      "items": [
+        {
+          "id": "VI3-63a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A producer writes and runs his own ad for an insurer's annuity. Who is responsible for the ad?",
+          "options": [
+            "Only the producer",
+            "The newspaper that ran it",
+            "The insurer sponsoring it",
+            "No one, if it's accurate"
+          ],
+          "answer": 2,
+          "explanation": "Advertisements are the responsibility of the sponsoring insurer, regardless of who created them.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "VI3-64",
+      "statement": "Insurers keep group, blanket and franchise advertisements in their advertising file for five years from last use.",
+      "source": "njac-11-2-23-8",
+      "quote": "All such advertisements shall be maintained in said file for a period of five years from their last use.",
+      "items": [
+        {
+          "id": "VI3-64a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How long must an insurer keep a group life advertisement in its advertising file?",
+          "options": [
+            "One year from last use",
+            "Three years from last use",
+            "Five years from last use",
+            "Seven years from last use"
+          ],
+          "answer": 2,
+          "explanation": "Advertisements in the file are kept for five years from their last use.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "VI3-65",
+      "statement": "An advertisement may not call a policy an \"investment\" or \"savings plan\" in a way that misleads buyers into thinking they get something other than a policy.",
+      "source": "njac-11-2-23-4",
+      "quote": "No advertisement shall use the terms \"investment,\" \"investment plan,\" \"founder's plan,\" \"charter plan,\" \"savings,\" \"savings plan,\" or other similar terms in connection with a policy when they have the tendency to mislead",
+      "items": [
+        {
+          "id": "VI3-65a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An ad calls a whole life policy a \"Savings Plan\" so readers think they're opening a savings account. This is:",
+          "options": [
+            "Prohibited as misleading",
+            "Allowed, since whole life has cash value",
+            "Allowed with a footnote",
+            "Allowed if the insurer is mutual"
+          ],
+          "answer": 0,
+          "explanation": "Terms like savings plan or investment plan can't be used in a way that misleads buyers into thinking they're getting something other than a policy."
+        }
+      ]
+    },
+    {
+      "id": "VI3-66",
+      "statement": "Offering a refund if the buyer isn't satisfied does not cure a misleading advertisement.",
+      "source": "njac-11-2-23-4",
+      "quote": "an offer is made to refund the premium if the purchaser is not satisfied does not remedy misleading statements",
+      "items": [
+        {
+          "id": "VI3-66a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An ad makes a misleading claim but promises a full refund to unhappy buyers. Is the ad acceptable?",
+          "options": [
+            "Yes, the refund offer cures it",
+            "No, a refund offer doesn't fix misleading statements",
+            "Yes, if the free look is 30 days",
+            "No, refund offers are banned in ads"
+          ],
+          "answer": 1,
+          "explanation": "A refund offer, or making the policy available before purchase, doesn't remedy misleading statements."
+        }
+      ]
     }
   ]
 }

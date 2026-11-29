@@ -146,6 +146,53 @@
           "explanation": "N.J.A.C. 11:4-41.11(a)5-6 provides that if requalification requires issuing a new policy at current rates, the entire contract may be contestable for up to two years, and the transaction is a replacement subject to N.J.A.C. 11:4-2."
         }
       ]
+    },
+    {
+      "id": "I3-20",
+      "statement": "Individual term life includes renewable term for various periods, term to a specified age, and decreasing term.",
+      "source": "iiprc-term-life",
+      "quote": "These standards apply to all forms of individual term life insurance, including renewable term for various term periods, term to a specified age, and decreasing term insurance.",
+      "items": [
+        {
+          "id": "I3-20a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A homeowner wants coverage that shrinks each year along with her mortgage balance and builds no cash value. Which policy fits?",
+          "options": [
+            "Level term insurance",
+            "Endowment insurance",
+            "Universal life",
+            "Decreasing term insurance"
+          ],
+          "answer": 3,
+          "explanation": "Term forms include renewable term, term to a specified age and decreasing term. The others are permanent policies.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "I3-21",
+      "statement": "For a higher premium, some term policies keep the same price each year for a guaranteed period.",
+      "source": "naic-buyers-guide",
+      "quote": "For a higher premium, some companies will give you the right to keep the policy in force for a guaranteed period at the same price each year.",
+      "items": [
+        {
+          "id": "I3-21a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client wants term coverage whose price stays the same every year for a guaranteed period, rather than rising at each renewal. Compared with yearly renewable term, this usually costs:",
+          "options": [
+            "More, in exchange for the guaranteed level price",
+            "Less, because the price is locked in",
+            "The same, since both are term insurance",
+            "Nothing extra, since level pricing is standard"
+          ],
+          "answer": 0,
+          "explanation": "A guaranteed same price each year for a period costs a higher premium than coverage that is repriced at each renewal."
+        }
+      ]
     }
   ]
 }

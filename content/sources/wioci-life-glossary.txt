@@ -1,0 +1,5 @@
+Declination: The rejection by a life insurance company of an application for life insurance, usually for reasons of health or occupation.
+
+Risk Classification: The process by which a company decides how its premium rates for life insurance should differ according to the characteristics of individuals insured (for example, age, occupation, sex, state of health) and then applies the resulting rules to individual applications. (See underwriting.)
+
+Underwriting: The process of classifying applicants for insurance by identifying such characteristics as age, sex, health, occupation, and hobbies. People with similar characteristics are grouped together and are charged a premium based on the group’s level of risk. This process includes rejection or declination of unacceptable risks.

@@ -623,6 +623,98 @@
           "retired": "Answerable by ethics instinct alone (fraud is obviously wrong)."
         }
       ]
+    },
+    {
+      "id": "V4-70",
+      "statement": "A producer must register a branch office with the Department within 30 days before business is first conducted there.",
+      "source": "njac-11-17-2-9",
+      "quote": "a branch office registration form within 30 days before business is first conducted there",
+      "items": [
+        {
+          "id": "V4-70a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A producer plans to open a branch office on May 31. When must the branch office registration be filed?",
+          "options": [
+            "Within 30 days after business is first conducted there",
+            "At the next renewal of the producer's license",
+            "Once the branch has been open for a year",
+            "Within 30 days before business is first conducted there"
+          ],
+          "answer": 3,
+          "explanation": "The branch office registration is filed within 30 days before business is first conducted there."
+        }
+      ]
+    },
+    {
+      "id": "V4-71",
+      "statement": "A branch office may not engage in insurance-related conduct unless at least one licensed individual producer is present.",
+      "source": "njac-11-17-2-9",
+      "quote": "No branch office may engage in insurance related conduct unless at least one licensed individual insurance producer is present.",
+      "items": [
+        {
+          "id": "V4-71a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A branch office's only licensed producer is on vacation. Its unlicensed assistant wants to keep quoting policies. Is that allowed?",
+          "options": [
+            "No, a licensed producer has to be there",
+            "Yes, if the producer approves by phone",
+            "Yes, for existing clients",
+            "No, the branch has to close its doors"
+          ],
+          "answer": 0,
+          "explanation": "Insurance-related conduct requires at least one licensed individual producer present. The branch can stay open to service accounts, but unlicensed staff can't do licensed work."
+        }
+      ]
+    },
+    {
+      "id": "V4-72",
+      "statement": "If an agency's business name includes \"insurance,\" it must be joined with a word like \"agency\" or \"brokerage\".",
+      "source": "njac-11-17-2-8",
+      "quote": "If the word \"insurance\" or its equivalent is contained in the name, it must be joined with wording such as \"agency\" or \"brokerage\" to distinguish the entity from an insurance underwriting company",
+      "items": [
+        {
+          "id": "V4-72a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which business name would New Jersey allow for a producer's agency?",
+          "options": [
+            "Garden State Insurance",
+            "Garden State Insurance Agency",
+            "New Jersey State Insurance Department Services",
+            "Garden State Insurance Company"
+          ],
+          "answer": 1,
+          "explanation": "A name with \"insurance\" must add a word like agency or brokerage, and no name may imply a government affiliation or look like an insurer."
+        }
+      ]
+    },
+    {
+      "id": "V4-73",
+      "statement": "An insurer or agent gives a written notice of information practices: at delivery if information comes only from the applicant or public records, or when collection starts if it comes from other sources.",
+      "source": "njsa-17-23a-4",
+      "quote": "At the time the collection of personal information is initiated when personal information is collected from a source other than the applicant or public records",
+      "items": [
+        {
+          "id": "V4-73a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insurer will gather information about an applicant from her doctors and an investigative report. When must it give her its notice of information practices?",
+          "options": [
+            "At the time the policy is delivered",
+            "Within 30 days after the information is collected",
+            "When the collection of that information begins",
+            "Only if she asks for the information"
+          ],
+          "answer": 2,
+          "explanation": "When information comes from sources other than the applicant or public records, the notice is given when collection starts. Otherwise, it can be given at delivery."
+        }
+      ]
     }
   ]
 }

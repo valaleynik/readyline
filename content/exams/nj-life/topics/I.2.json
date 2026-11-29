@@ -237,6 +237,30 @@
           "retired": "Feature name restates the scenario (no-lapse); guessable by term matching."
         }
       ]
+    },
+    {
+      "id": "I2-30",
+      "statement": "Current assumption (interest-sensitive) whole life has a required scheduled premium and an account value credited at no less than a guaranteed minimum interest rate.",
+      "source": "iiprc-life-products",
+      "quote": "an interest sensitive account value that is the retrospective accumulation of premiums less charges accumulated at no less than a guaranteed minimum interest rate",
+      "items": [
+        {
+          "id": "I2-30a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A whole life policy credits its account value at rates the insurer sets from time to time, with a guaranteed minimum rate. Which policy is it?",
+          "options": [
+            "Variable whole life",
+            "Limited pay whole life",
+            "Current assumption whole life",
+            "Modified premium whole life"
+          ],
+          "answer": 2,
+          "explanation": "Its account value builds from premiums less charges at current interest rates, with a guaranteed minimum rate underneath. The scheduled premium is still required.",
+          "optionStyle": "category"
+        }
+      ]
     }
   ]
 }

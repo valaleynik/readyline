@@ -148,6 +148,144 @@
           "optionStyle": "category"
         }
       ]
+    },
+    {
+      "id": "V2-10",
+      "statement": "An insurance consultant is paid to give advice about the benefits, advantages or disadvantages of insurance policies; attorneys, CPAs and bank trust officers paid no commission are excluded.",
+      "source": "njsa-17-22a-28",
+      "quote": "acts or holds himself out to the public or any licensee as offering any advice, counsel, opinion or service with respect to the benefits, advantages or disadvantages under any insurance policy",
+      "items": [
+        {
+          "id": "V2-10a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "For a fee, Rita reviews people's existing life policies and advises them on their advantages and disadvantages. She doesn't sell for any insurer. In New Jersey she is acting as:",
+          "options": [
+            "An insurance agent",
+            "A surplus lines producer",
+            "An insurance consultant",
+            "A managing general agent"
+          ],
+          "answer": 2,
+          "explanation": "Giving paid advice about the benefits, advantages or disadvantages of policies is acting as an insurance consultant."
+        }
+      ]
+    },
+    {
+      "id": "V2-11",
+      "statement": "\"Solicit\" means attempting to sell insurance or urging a person to apply for a particular kind of insurance from a particular insurer.",
+      "source": "njsa-17-22a-28",
+      "quote": "“Solicit” means attempting to sell insurance or asking or urging a person to apply for a particular kind of insurance from a particular insurer.",
+      "items": [
+        {
+          "id": "V2-11a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Urging someone to apply for a particular kind of insurance from a particular insurer is, by definition:",
+          "options": [
+            "Negotiating",
+            "Selling",
+            "Consulting",
+            "Soliciting"
+          ],
+          "answer": 3,
+          "explanation": "Soliciting is attempting to sell, or asking or urging a person to apply for a particular kind of insurance from a particular insurer."
+        }
+      ]
+    },
+    {
+      "id": "V2-12",
+      "statement": "\"Negotiate\" means conferring with or advising a purchaser about the substantive terms of a particular policy, by someone who sells or obtains insurance for purchasers.",
+      "source": "njsa-17-22a-28",
+      "quote": "“Negotiate” means the act of conferring directly with or offering advice directly to a purchaser or prospective purchaser of a particular contract or policy of insurance concerning any of the substantive benefits, terms or conditions of the contract or policy",
+      "items": [
+        {
+          "id": "V2-12a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A producer meets a buyer to discuss the benefits, terms and conditions of a particular policy. By definition, the producer is:",
+          "options": [
+            "Negotiating",
+            "Consulting",
+            "Reinsuring",
+            "Underwriting"
+          ],
+          "answer": 0,
+          "explanation": "Conferring with or advising a purchaser about a particular policy's substantive terms is negotiating."
+        }
+      ]
+    },
+    {
+      "id": "V2-13",
+      "statement": "A producer license does not by itself give the holder authority to represent or commit an insurer.",
+      "source": "njsa-17-22a-28",
+      "quote": "The license itself does not create any authority, actual, apparent or inherent, in the holder to represent or commit an insurer.",
+      "items": [
+        {
+          "id": "V2-13a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A newly licensed producer, not yet appointed by any insurer, tells a client he can bind coverage with any company. Does his license give him that authority?",
+          "options": [
+            "Yes, a license authorizes him for every insurer",
+            "No, that authority comes from an insurer's appointment",
+            "Yes, for any insurer licensed in New Jersey",
+            "No, unless the client signs a waiver"
+          ],
+          "answer": 1,
+          "explanation": "The license alone creates no authority to represent or commit an insurer. That comes from an appointment."
+        }
+      ]
+    },
+    {
+      "id": "V2-14",
+      "statement": "An insurer may reinsure the risks it is authorized to insure.",
+      "source": "njsa-17b-18-63",
+      "quote": "An insurer may reinsure such risks as it is authorized to insure, subject to the provisions of this Code.",
+      "items": [
+        {
+          "id": "V2-14a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer wants to transfer part of a large policy's risk to another insurer. It can do this through:",
+          "options": [
+            "Replacement",
+            "Assignment",
+            "Reinsurance",
+            "Rebating"
+          ],
+          "answer": 2,
+          "explanation": "An insurer may reinsure the risks it is authorized to insure."
+        }
+      ]
+    },
+    {
+      "id": "V2-15",
+      "statement": "A domestic insurer must get the commissioner's approval before ceding all or a substantial part of its risks by reinsurance, except reinsurance of single risks or group policies.",
+      "source": "njsa-17b-18-63",
+      "quote": "until such contract of reinsurance shall have been approved by him",
+      "items": [
+        {
+          "id": "V2-15a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A New Jersey domestic insurer wants to cede a substantial part of all its outstanding risks to another insurer. What must happen first?",
+          "options": [
+            "Each policyholder must sign a consent",
+            "The NAIC must review the contract",
+            "Nothing, reinsurance needs no approval",
+            "The commissioner must approve the reinsurance contract"
+          ],
+          "answer": 3,
+          "explanation": "Ceding all or a substantial part of its outstanding risks needs the commissioner's approval. Reinsuring single risks or group policies is exempt."
+        }
+      ]
     }
   ]
 }

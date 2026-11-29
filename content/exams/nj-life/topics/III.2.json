@@ -297,6 +297,54 @@
           "retired": "Only realistic downside among options; guessable."
         }
       ]
+    },
+    {
+      "id": "III2-50",
+      "statement": "Risk classification is how an insurer decides how rates differ by characteristics like age, occupation, sex and health, and applies those rules to applications.",
+      "source": "wioci-life-glossary",
+      "quote": "Risk Classification: The process by which a company decides how its premium rates for life insurance should differ according to the characteristics of individuals insured",
+      "items": [
+        {
+          "id": "III2-50a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer decides how its rates should differ by age, occupation, sex and health, then applies those rules to each application. This is:",
+          "options": [
+            "Reinsurance",
+            "Replacement",
+            "Risk classification",
+            "Nonforfeiture"
+          ],
+          "answer": 2,
+          "explanation": "Setting how rates differ by insured characteristics and applying it to applications is risk classification.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "III2-51",
+      "statement": "A declination is an insurer's rejection of an application, usually for health or occupation.",
+      "source": "wioci-life-glossary",
+      "quote": "Declination: The rejection by a life insurance company of an application for life insurance, usually for reasons of health or occupation.",
+      "items": [
+        {
+          "id": "III2-51a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer rejects an application because of the applicant's dangerous occupation. This is called a:",
+          "options": [
+            "Lapse",
+            "Surrender",
+            "Rescission",
+            "Declination"
+          ],
+          "answer": 3,
+          "explanation": "Rejecting an application, usually for health or occupation, is a declination.",
+          "optionStyle": "category"
+        }
+      ]
     }
   ]
 }

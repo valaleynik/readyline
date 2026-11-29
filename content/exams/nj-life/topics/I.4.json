@@ -605,6 +605,30 @@
           "explanation": "N.J.A.C. 11:4-43.3(c)3 bars issuing the same contract form as both an immediate and a deferred annuity."
         }
       ]
+    },
+    {
+      "id": "I4-50",
+      "statement": "Deferred annuities can be bought with a single premium or with fixed or flexible premium payments over time.",
+      "source": "iiprc-life-products",
+      "quote": "annuity contracts that provide for single premium, modified single premium, fixed or flexible premium payments over the life of a contract or for a limited payment period",
+      "items": [
+        {
+          "id": "I4-50a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client wants to pay into her deferred annuity from time to time, choosing each payment amount herself. Which premium type fits?",
+          "options": [
+            "Single premium",
+            "Flexible premium",
+            "Level premium",
+            "Immediate premium"
+          ],
+          "answer": 1,
+          "explanation": "Flexible premiums let the owner pay varying amounts over time. A single premium is one payment, and an immediate annuity starts income right away.",
+          "optionStyle": "category"
+        }
+      ]
     }
   ]
 }

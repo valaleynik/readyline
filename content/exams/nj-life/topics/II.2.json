@@ -1345,6 +1345,191 @@
           "explanation": "N.J.A.C. 11:4-61.3(a),(d) requires the insurer to give all beneficiaries easy-to-understand information on all settlement options, provided with the claim form."
         }
       ]
+    },
+    {
+      "id": "II2-80",
+      "statement": "A change of owner takes effect on the date the owner signs the notice, subject to anything the insurer paid or did before receiving it.",
+      "source": "iiprc-term-life",
+      "quote": "changes in owner designation, unless otherwise specified by the owner, shall take effect on the date the notice of change is signed by the owner",
+      "items": [
+        {
+          "id": "II2-80a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An owner signs a change-of-owner form on March 3. The insurer receives it March 10. Unless the owner specified otherwise, the change takes effect:",
+          "options": [
+            "March 10, the date the notice reached the insurer",
+            "The policy anniversary after the change",
+            "March 3, the date the owner signed it",
+            "The date the new owner countersigns it"
+          ],
+          "answer": 2,
+          "explanation": "Owner changes take effect on the signing date, subject to payments or actions the insurer took before receiving the notice."
+        }
+      ]
+    },
+    {
+      "id": "II2-81",
+      "statement": "A change of beneficiary takes effect on the date the owner signs the notice, subject to payments the insurer made before receiving it.",
+      "source": "iiprc-term-life",
+      "quote": "changes in beneficiary, unless otherwise specified by the owner, shall take effect on the date the notice of change is signed by the owner, subject to any payments made or actions taken by the company prior to receipt of this notice",
+      "items": [
+        {
+          "id": "II2-81a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "The insurer paid a claim to the old beneficiary before it received the owner's signed change-of-beneficiary form. What protects the insurer?",
+          "options": [
+            "The change applies only to payments made after the owner signs it",
+            "The change is void until the next policy anniversary passes",
+            "The new beneficiary has to sue the old one before the insurer is involved",
+            "The change takes effect subject to payments the insurer already made"
+          ],
+          "answer": 3,
+          "explanation": "The change dates from the signature, but is subject to payments or actions the insurer took before receiving the notice."
+        }
+      ]
+    },
+    {
+      "id": "II2-82",
+      "statement": "An irrevocable beneficiary cannot be changed without that beneficiary's consent.",
+      "source": "iiprc-term-life",
+      "quote": "such a beneficiary cannot be changed without the consent of the irrevocable beneficiary",
+      "items": [
+        {
+          "id": "II2-82a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "As part of a divorce, Mark named his former wife as irrevocable beneficiary. To name someone else, he needs:",
+          "options": [
+            "His former wife's consent",
+            "A new medical exam",
+            "The insurer's approval alone",
+            "Nothing beyond a signed form"
+          ],
+          "answer": 0,
+          "explanation": "An irrevocable beneficiary can't be changed without that beneficiary's consent. A revocable one can be changed by the owner."
+        }
+      ]
+    },
+    {
+      "id": "II2-83",
+      "statement": "A contingent beneficiary receives the benefit when the primary beneficiary is unable to receive it.",
+      "source": "lii-wex-contingent-beneficiary",
+      "quote": "In insurance contracts, a contingent beneficiary is one who benefits when the prior beneficiary of the policy is unable to receive the benefit.",
+      "items": [
+        {
+          "id": "II2-83a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Maria named her husband as primary beneficiary and her sister as contingent beneficiary. Her husband died before she did. Who receives the death benefit?",
+          "options": [
+            "Her husband's estate",
+            "Her sister",
+            "Maria's estate",
+            "The insurer keeps it"
+          ],
+          "answer": 1,
+          "explanation": "The contingent beneficiary takes when the primary beneficiary can't receive the benefit."
+        }
+      ]
+    },
+    {
+      "id": "II2-84",
+      "statement": "If no beneficiary is named, or the beneficiary has died, the death benefit is paid to the insured's estate.",
+      "source": "txdi-life-guide",
+      "quote": "If you don’t name a beneficiary, or your beneficiary is dead, the company will pay the death benefit to your estate.",
+      "items": [
+        {
+          "id": "II2-84a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured named no contingent beneficiary, and his only beneficiary died before him. The death benefit goes to:",
+          "options": [
+            "His closest blood relative directly",
+            "The state's unclaimed property fund",
+            "His estate",
+            "The producer who sold the policy"
+          ],
+          "answer": 2,
+          "explanation": "With no living beneficiary named, the death benefit is paid to the insured's estate."
+        }
+      ]
+    },
+    {
+      "id": "II2-85",
+      "statement": "If the insured and the beneficiary die and there is no sufficient evidence that they did not die at the same time, the proceeds are distributed as if the insured survived the beneficiary.",
+      "source": "njsa-3b-6-5",
+      "quote": "the proceeds of the policy shall be distributed as if the insured had survived the beneficiary",
+      "items": [
+        {
+          "id": "II2-85a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured and his only named beneficiary die in the same car crash, with no evidence of who died first. In New Jersey, the proceeds are distributed as if:",
+          "options": [
+            "The beneficiary survived the insured",
+            "Both died before the policy was issued",
+            "The insurer may choose either",
+            "The insured survived the beneficiary"
+          ],
+          "answer": 3,
+          "explanation": "When there's no sufficient evidence they died otherwise than simultaneously, the law treats the insured as surviving the beneficiary, so the proceeds don't pass through the beneficiary."
+        }
+      ]
+    },
+    {
+      "id": "II2-86",
+      "statement": "If a policy is priced by sex and the sex or age is misstated, the benefit is what the most recent premium would have bought at the correct age and sex.",
+      "source": "iiprc-term-life",
+      "quote": "a misstatement of age or sex provision, providing that the amount payable or death benefit shall be such as the most recent premium paid would have purchased at the correct age or the correct age and sex",
+      "items": [
+        {
+          "id": "II2-86a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A sex-distinct policy lists the wrong sex for the insured. The insurer finds out at the death claim. The benefit is:",
+          "options": [
+            "An amount adjusted to the insured's correct sex",
+            "The full face amount shown in the policy",
+            "A refund of the premiums paid",
+            "Nothing, since the policy is voided"
+          ],
+          "answer": 0,
+          "explanation": "A misstatement of age or sex adjusts the benefit to what the most recent premium would have purchased at the correct age and sex."
+        }
+      ]
+    },
+    {
+      "id": "II2-87",
+      "statement": "The life application lets the applicant choose the premium mode and billing, and name a payor other than the owner.",
+      "source": "iiprc-life-application",
+      "quote": "The application shall allow the applicant to specify the amount paid with the application, a payor if other than the owner, premium mode and billing information.",
+      "items": [
+        {
+          "id": "II2-87a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Where does an applicant usually choose how often premiums will be paid, such as monthly or annually?",
+          "options": [
+            "In the free look notice",
+            "On the application",
+            "On a rider form",
+            "On the beneficiary designation form"
+          ],
+          "answer": 1,
+          "explanation": "The application lets the applicant specify the premium mode and billing, plus a payor other than the owner.",
+          "optionStyle": "category"
+        }
+      ]
     }
   ]
 }

@@ -360,6 +360,98 @@
           "retired": "Consumer-favorable answer guessable by fairness instinct."
         }
       ]
+    },
+    {
+      "id": "II1-50",
+      "statement": "A payor benefit waives premiums due for an insured child if the payor becomes totally disabled or dies.",
+      "source": "iiprc-payor-benefit",
+      "quote": "“waiver benefit” means waiver of premiums due under the policy for an insured child in the event of the payor’s total disability or death",
+      "items": [
+        {
+          "id": "II1-50a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A father pays the premiums on a policy insuring his 6-year-old daughter. Which benefit keeps her coverage going without premiums if he dies or becomes totally disabled?",
+          "options": [
+            "Guaranteed insurability",
+            "Accidental death benefit",
+            "Payor benefit",
+            "Waiver of premium on the insured"
+          ],
+          "answer": 2,
+          "explanation": "The payor benefit waives the child's premiums when the person paying them dies or is totally disabled. Ordinary waiver of premium turns on the insured's own disability."
+        }
+      ]
+    },
+    {
+      "id": "II1-51",
+      "statement": "A payor benefit can stop at a specified age of the insured child, which can't be earlier than 18.",
+      "source": "iiprc-payor-benefit",
+      "quote": "before the benefit anniversary on which the insured child attains a specified age no less than age 18",
+      "items": [
+        {
+          "id": "II1-51a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A payor benefit may limit the waiver to the period before the insured child reaches a specified age. The earliest age it may specify is:",
+          "options": [
+            "12",
+            "16",
+            "21",
+            "18"
+          ],
+          "answer": 3,
+          "explanation": "The specified age for the child can be no less than 18."
+        }
+      ]
+    },
+    {
+      "id": "II1-52",
+      "statement": "Additional term insurance can be added to a permanent policy, for example a $100,000 whole life policy with a $400,000 term rider.",
+      "source": "txdi-life-guide",
+      "quote": "Additional term insurance adds term life coverage to a permanent life policy. For instance, if you need $500,000 worth of total coverage, you could buy a $100,000 whole-life policy with a $400,000 term life rider.",
+      "items": [
+        {
+          "id": "II1-52a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client buys a $100,000 whole life policy with a $400,000 term rider. Her total death benefit while the rider is in force is:",
+          "options": [
+            "$500,000",
+            "$100,000",
+            "$300,000",
+            "$400,000"
+          ],
+          "answer": 0,
+          "explanation": "A term rider adds term coverage to the permanent policy: $100,000 plus $400,000."
+        }
+      ]
+    },
+    {
+      "id": "II1-53",
+      "statement": "Additional term benefits can cover the primary insured and additional insureds, built into the policy or added by rider.",
+      "source": "iiprc-life-products",
+      "quote": "These standards apply to additional term life insurance benefits provided for the primary and any additional insureds",
+      "items": [
+        {
+          "id": "II1-53a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Additional term life insurance benefits under an individual policy can cover:",
+          "options": [
+            "Additional insureds, but not the primary insured",
+            "The primary insured and additional insureds",
+            "The primary insured, but no one else",
+            "Group members under an employer plan"
+          ],
+          "answer": 1,
+          "explanation": "Additional term benefits can apply to the primary insured and to any additional insureds."
+        }
+      ]
     }
   ]
 }

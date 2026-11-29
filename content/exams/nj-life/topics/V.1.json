@@ -76,6 +76,75 @@
           "optionStyle": "ordered"
         }
       ]
+    },
+    {
+      "id": "V1-10",
+      "statement": "Under the McCarran-Ferguson Act, the business of insurance is subject to state laws on its regulation and taxation.",
+      "source": "usc-15-1012",
+      "quote": "The business of insurance, and every person engaged therein, shall be subject to the laws of the several States which relate to the regulation or taxation of such business.",
+      "items": [
+        {
+          "id": "V1-10a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under the McCarran-Ferguson Act, the business of insurance is subject mainly to:",
+          "options": [
+            "Federal laws on insurance regulation and taxation",
+            "NAIC model laws on insurance regulation",
+            "SEC rules on insurance registration",
+            "State laws on insurance regulation and taxation"
+          ],
+          "answer": 3,
+          "explanation": "The Act leaves regulation and taxation of insurance to the states."
+        }
+      ]
+    },
+    {
+      "id": "V1-11",
+      "statement": "No federal law overrides a state insurance law unless the federal law specifically relates to the business of insurance.",
+      "source": "usc-15-1012",
+      "quote": "No Act of Congress shall be construed to invalidate, impair, or supersede any law enacted by any State for the purpose of regulating the business of insurance",
+      "items": [
+        {
+          "id": "V1-11a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "When does a federal law override a state law regulating insurance?",
+          "options": [
+            "When the federal law specifically relates to the business of insurance",
+            "Whenever Congress passes a later law",
+            "When the NAIC recommends it",
+            "When an insurer operates in two or more states"
+          ],
+          "answer": 0,
+          "explanation": "A federal act doesn't supersede state insurance regulation unless it specifically relates to the business of insurance."
+        }
+      ]
+    },
+    {
+      "id": "V1-12",
+      "statement": "The New Jersey commissioner may order anyone violating Title 17 or 17B to cease and desist, and adopts rules and regulations for the department.",
+      "source": "njsa-17-1-15",
+      "quote": "to order any person violating any provision of Title 17 of the Revised Statutes or Title 17B of the New Jersey Statutes to cease and desist from engaging in such conduct",
+      "items": [
+        {
+          "id": "V1-12a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which power does New Jersey's commissioner have over a person violating Title 17 or 17B?",
+          "options": [
+            "To order the person jailed without a trial",
+            "To order the person to cease and desist",
+            "To order damages paid to consumers",
+            "To order the person's taxes changed"
+          ],
+          "answer": 1,
+          "explanation": "The commissioner may order any violator of Title 17 or 17B to cease and desist, and adopts the department's rules and regulations."
+        }
+      ]
     }
   ]
 }

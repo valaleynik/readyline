@@ -1096,6 +1096,76 @@
           "explanation": "N.J.S.A. 17:22A-41 lets an insurer or producer pay persons who do not sell, solicit or negotiate insurance, unless the payment would violate another law, such as the rebating rules."
         }
       ]
+    },
+    {
+      "id": "V3-50",
+      "statement": "A surplus lines producer is authorized to sell, solicit or negotiate coverage with unauthorized insurers under the surplus lines law.",
+      "source": "njsa-17-22a-28",
+      "quote": "“Surplus lines insurance producer” means a person who is authorized to sell, solicit or negotiate contracts or policies of insurance coverage on behalf of unauthorized insurers",
+      "items": [
+        {
+          "id": "V3-50a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A New Jersey producer places a hard-to-cover risk with an insurer that is not authorized in the state. Which license type does this activity require?",
+          "options": [
+            "Surplus lines producer",
+            "Limited lines producer",
+            "Reinsurance intermediary",
+            "Managing general agent"
+          ],
+          "answer": 0,
+          "explanation": "Selling, soliciting or negotiating coverage with unauthorized insurers under the surplus lines law is the surplus lines producer's role.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "V3-51",
+      "statement": "An insurer appoints a licensed producer as its agent by written contract, and files a notice of appointment with the commissioner.",
+      "source": "njsa-17-22a-42",
+      "quote": "Any insurer authorized to transact business in this State may, by written contract, appoint as its agent, a person that holds a valid insurance producer license",
+      "items": [
+        {
+          "id": "V3-51a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How does an insurer make a licensed producer its agent in New Jersey?",
+          "options": [
+            "By verbal agreement, with a notice of appointment filed",
+            "By a written contract, with a notice of appointment filed",
+            "By the producer's own filing, with the insurer's consent",
+            "By the producer selling its policy, with a sale reported"
+          ],
+          "answer": 1,
+          "explanation": "An insurer appoints a licensed producer by written contract and files a notice of appointment with the commissioner."
+        }
+      ]
+    },
+    {
+      "id": "V3-52",
+      "statement": "When an agency contract is canceled, the insurer files notice of cancellation within 15 days, and the appointment doesn't end until the notice is filed.",
+      "source": "njsa-17-22a-42",
+      "quote": "the insurer shall within 15 days file written notice of cancellation with the commissioner",
+      "items": [
+        {
+          "id": "V3-52a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insurer cancels a producer's agency contract on June 1. It must file written notice of cancellation with the commissioner by:",
+          "options": [
+            "June 6",
+            "July 1",
+            "June 16",
+            "August 30"
+          ],
+          "answer": 2,
+          "explanation": "Notice of cancellation is due within 15 days, and the appointment continues until it's filed."
+        }
+      ]
     }
   ]
 }

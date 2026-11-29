@@ -120,6 +120,52 @@
           "explanation": "26 U.S.C. § 79 excepts from income the cost of group-term coverage for which a qualified charity is the sole beneficiary for the entire period of the tax year."
         }
       ]
+    },
+    {
+      "id": "IV2-20",
+      "statement": "Group life premiums may come from the employer, from the insured employees, or both; if employees contribute nothing, the policy must cover all eligible employees except those who reject it in writing.",
+      "source": "njsa-17b-27-68",
+      "quote": "a policy on which no part of the premium is to be derived from funds contributed by the insured employees shall insure all eligible employees, except those who reject the coverage in writing",
+      "items": [
+        {
+          "id": "IV2-20a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An employer pays the entire premium for its group life plan. Under New Jersey law, the policy must cover:",
+          "options": [
+            "Every eligible employee unless the employee declines it in writing",
+            "Every employee who signs up for it in writing",
+            "At least half of the eligible employees",
+            "Each employee who first passes a medical exam"
+          ],
+          "answer": 0,
+          "explanation": "When employees contribute nothing (noncontributory), all eligible employees are covered unless they reject the coverage in writing. The insurer may still limit coverage on people whose insurability isn't satisfactory."
+        }
+      ]
+    },
+    {
+      "id": "IV2-21",
+      "statement": "Group life premiums may be paid from the employer's funds, from funds contributed by insured employees, or from both.",
+      "source": "njsa-17b-27-68",
+      "quote": "The premium for the policy shall be remitted by the policyholder either from the employer's funds or from funds contributed by the insured employees, or from both.",
+      "items": [
+        {
+          "id": "IV2-21a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Employees pay part of their group life premium through payroll deduction, and the employer pays the rest. Is that allowed in New Jersey?",
+          "options": [
+            "No, the employer has to pay it all",
+            "Yes, the employer and employees can share it",
+            "No, employees have to pay it all",
+            "Yes, but just for union groups"
+          ],
+          "answer": 1,
+          "explanation": "Group life premiums may come from the employer, from the insured employees, or from both. Shared premiums are a contributory plan."
+        }
+      ]
     }
   ]
 }

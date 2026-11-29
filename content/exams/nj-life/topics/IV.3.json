@@ -122,6 +122,29 @@
           "optionStyle": "ordered"
         }
       ]
+    },
+    {
+      "id": "IV3-20",
+      "statement": "A nonqualified deferred compensation plan is a plan that defers compensation; the term doesn't include qualified employer plans like 401(a) plans.",
+      "source": "cfr-26-1-409a-1",
+      "quote": "The term nonqualified deferred compensation plan does not include a qualified employer plan.",
+      "items": [
+        {
+          "id": "IV3-20a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "For purposes of the nonqualified deferred compensation rules, a company's 401(a) retirement plan is:",
+          "options": [
+            "Covered, as a deferred compensation plan",
+            "Covered, as an elective deferral plan",
+            "Not covered, since qualified employer plans are excluded",
+            "Not covered, since it pays no compensation"
+          ],
+          "answer": 2,
+          "explanation": "Nonqualified deferred compensation plans exclude qualified employer plans, such as plans described in section 401(a)."
+        }
+      ]
     }
   ]
 }

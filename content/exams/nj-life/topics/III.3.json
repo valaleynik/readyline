@@ -228,6 +228,29 @@
           "optionStyle": "ordered"
         }
       ]
+    },
+    {
+      "id": "III3-20",
+      "statement": "Under the standard application agreement, the insurer has no liability until the policy is issued, delivered and accepted, and the first premium is paid in full while each proposed insured is alive.",
+      "source": "iiprc-life-application",
+      "quote": "the company will have no liability until: (i) A policy is issued on this application and delivered to and accepted by the owner; and (ii) The first premium due is paid in full while each proposed insured is alive",
+      "items": [
+        {
+          "id": "III3-20a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "No premium was paid with the application. The policy is issued, but the insured dies before it is delivered or any premium is paid. Under the standard agreement, the insurer:",
+          "options": [
+            "Owes the full death benefit",
+            "Has no liability",
+            "Owes the benefit minus one premium",
+            "Owes half the benefit"
+          ],
+          "answer": 1,
+          "explanation": "Liability begins only after the policy is delivered and accepted and the first premium is paid in full while the insured is alive."
+        }
+      ]
     }
   ]
 }

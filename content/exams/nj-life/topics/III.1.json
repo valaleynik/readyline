@@ -414,6 +414,75 @@
           "explanation": "N.J.A.C. 11:4-2.6 requires the existing insurer to notify the owner in writing, within five business days of receiving the replacement notice, of the right to receive information on the existing policy's values, such as an in force illustration."
         }
       ]
+    },
+    {
+      "id": "III1-40",
+      "statement": "The application is signed by each adult proposed insured, and by the owner if the owner is someone else.",
+      "source": "iiprc-life-application",
+      "quote": "signature of each proposed insured of the age of majority required by the state where the policy is issued for delivery, or the applicant’s legal residence; signature of spouse for spouse benefits; signature of parent, guardian or person liable for any proposed insured’s support; signature of owner if other than the proposed insured",
+      "items": [
+        {
+          "id": "III1-40a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Dana applies to own a policy on her adult husband's life. Who signs the application?",
+          "options": [
+            "Dana only, as the owner",
+            "Her husband only, as the insured",
+            "Both Dana and her husband",
+            "Only the producer, as witness"
+          ],
+          "answer": 2,
+          "explanation": "Each adult proposed insured signs, and so does the owner if the owner is someone else."
+        }
+      ]
+    },
+    {
+      "id": "III1-41",
+      "statement": "Home office changes to the plan, amount, age, gender, class or benefits on an application need the written consent of the owner and the proposed insured.",
+      "source": "iiprc-life-application",
+      "quote": "Any change in plan of insurance, amount, age at issue, gender, class or benefits shall require the written consent of the owner and the proposed insured.",
+      "items": [
+        {
+          "id": "III1-41a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "The home office wants to change the risk class on a submitted application. What does it need?",
+          "options": [
+            "Approval from the producer who took it",
+            "Nothing, if the change lowers the premium",
+            "The commissioner's approval of the change",
+            "Signed approval from both the owner and the insured"
+          ],
+          "answer": 3,
+          "explanation": "Changes to plan, amount, age, gender, class or benefits need written consent from both the owner and the proposed insured."
+        }
+      ]
+    },
+    {
+      "id": "III1-42",
+      "statement": "A sales representative has no authority to accept a risk, pass on insurability, or change the application, policy or receipt.",
+      "source": "iiprc-life-application",
+      "quote": "a sales representative does not have the company’s authorization to accept risk, pass on insurability, or make, void, waive or change any conditions or provisions of the application, policy or receipt",
+      "items": [
+        {
+          "id": "III1-42a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "At the kitchen table, a producer tells an applicant, \"You're approved, you're covered as of today.\" Under the standard application agreements:",
+          "options": [
+            "The producer has no authority to accept the risk",
+            "Coverage starts today because the producer said so",
+            "The insurer must honor it for 30 days",
+            "It binds the insurer if written on the receipt"
+          ],
+          "answer": 0,
+          "explanation": "A sales representative can't accept risk, pass on insurability, or change the application, policy or receipt."
+        }
+      ]
     }
   ]
 }
