@@ -4,7 +4,7 @@
   "topic": "I.1",
   "order": 1,
   "title": "Coverage that never runs out",
-  "length": "short",
+  "length": "long",
   "facts": [
     "I1-01",
     "I1-02",
@@ -23,6 +23,34 @@
         "Priya is 34, a nurse in Newark with two kids. She wants life insurance that never expires, no matter how long she lives.",
         "Her agent puts two quotes on the table for the same amount of coverage: term and whole life. The whole life premium is much bigger."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Priya's first question",
+      "lines": [
+        {
+          "who": "Priya",
+          "text": "'Never runs out' sounds great. Is there any way I could lose it?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "One. Let's be clear about it up front."
+        }
+      ],
+      "ask": {
+        "question": "Priya stops paying her whole life premiums. Is she still guaranteed coverage for life?",
+        "options": [
+          "No, lifetime coverage depends on paying the premiums",
+          "Yes, whole life never ends"
+        ],
+        "answer": 0,
+        "right": "Right. Whole life covers you for life if premiums are paid.",
+        "wrong": "Not quite. The lifetime promise is conditioned on paying the premiums.",
+        "facts": [
+          "I1-03"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -84,6 +112,59 @@
           "answer": 1,
           "right": "Right. Universal life, variable universal life and whole life are all permanent.",
           "wrong": "Not quite. Universal life is permanent, like whole life and variable universal life. Term isn't.",
+          "facts": [
+            "I1-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I1-01a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Backwards",
+          "why": "Paying for a set number of years describes term, the cheaper one."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "Taxes aren't the reason. The cash value is."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Whole life doesn't require yearly exams. The savings element is what costs more."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Priya's coworker says universal life 'isn't real permanent insurance' because its premiums can change. Is universal life permanent?",
+          "options": [
+            "Yes, it's in the permanent family",
+            "No, only whole life is permanent"
+          ],
+          "answer": 0,
+          "right": "Right. Whole life, universal life and variable universal life are all permanent.",
+          "wrong": "Not quite. Universal life is a form of permanent insurance.",
+          "facts": [
+            "I1-02"
+          ]
+        },
+        {
+          "question": "Which family does variable universal life belong to?",
+          "options": [
+            "Permanent",
+            "Term"
+          ],
+          "answer": 0,
+          "right": "Right. It's permanent, like whole life and universal life.",
+          "wrong": "Not quite. Variable universal life is permanent insurance.",
           "facts": [
             "I1-02"
           ]

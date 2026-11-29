@@ -155,6 +155,40 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Tom skips a year of premiums, but his account value still covers the charges. His coverage:",
+          "options": [
+            "Continues, paid from the account value",
+            "Ends immediately",
+            "Converts to term"
+          ],
+          "answer": 0,
+          "right": "Right. The account value drops, but the policy stays in force while it covers the charges.",
+          "wrong": "Not quite. Coverage ends only if the account value keeps dropping until it can't cover the charges.",
+          "facts": [
+            "I2-11"
+          ]
+        },
+        {
+          "question": "Tom's sister has flexible-premium variable life. Her cash value can no longer cover fees and expenses. Her policy:",
+          "options": [
+            "May lapse without value",
+            "Stays in force for life",
+            "Becomes paid up"
+          ],
+          "answer": 0,
+          "right": "Right. Premiums can flex, but they have to cover the fees.",
+          "wrong": "Not quite. It may lapse without value.",
+          "facts": [
+            "I2-20"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "I2-20a"
     },

@@ -127,6 +127,39 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Compared with two separate individual policies, a first-to-die policy generally costs:",
+          "options": [
+            "Less",
+            "More",
+            "The same"
+          ],
+          "answer": 0,
+          "right": "Right. It costs less than two individual policies.",
+          "wrong": "Not quite. It costs less than two individual policies.",
+          "facts": [
+            "I5-01"
+          ]
+        },
+        {
+          "question": "Ken dies first under the couple's survivorship policy, of natural causes. The policy pays:",
+          "options": [
+            "Nothing yet: it pays at the last death",
+            "The full benefit to Mei now"
+          ],
+          "answer": 0,
+          "right": "Right. Second-to-die pays when the last insured dies.",
+          "wrong": "Not quite. A survivorship policy pays when the last insured dies.",
+          "facts": [
+            "I5-02"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "I5-01a"
     },

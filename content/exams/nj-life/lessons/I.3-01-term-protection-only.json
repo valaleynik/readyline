@@ -4,7 +4,7 @@
   "topic": "I.3",
   "order": 1,
   "title": "The most coverage per dollar",
-  "length": "short",
+  "length": "long",
   "facts": [
     "I3-01",
     "I3-02",
@@ -14,7 +14,8 @@
     "29",
     "20 years",
     "49",
-    "20-year"
+    "20-year",
+    "12"
   ],
   "blocks": [
     {
@@ -24,6 +25,35 @@
         "Aisha is 29 with two young kids and a tight budget. She needs as much coverage as possible for the next 20 years, until the kids are grown.",
         "Cash value and lifelong coverage don't matter to her. Protection does."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Aisha's budget",
+      "lines": [
+        {
+          "who": "Aisha",
+          "text": "I can spend about the same each month either way. Which gets my kids the most protection?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "For pure protection, one type wins."
+        }
+      ],
+      "ask": {
+        "question": "Which generally gives the largest coverage per premium dollar?",
+        "options": [
+          "Term",
+          "Whole life",
+          "Universal life"
+        ],
+        "answer": 0,
+        "right": "Right. Term gives the most protection for the money.",
+        "wrong": "Not quite. Term generally offers the largest protection per premium dollar.",
+        "facts": [
+          "I3-05"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -55,6 +85,74 @@
       "facts": [
         "I3-01",
         "I3-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "I3-01a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "The face amount is a death benefit. No death during the term, no payout."
+        },
+        {
+          "option": 1,
+          "tag": "Doesn't exist",
+          "why": "Term builds no cash value, so there's nothing to pay."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong product",
+          "why": "A standard term policy doesn't refund premiums."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Aisha dies in year 12 of her 20-year term. The policy:",
+          "options": [
+            "Pays the death benefit",
+            "Pays nothing",
+            "Refunds her premiums"
+          ],
+          "answer": 0,
+          "right": "Right. Death during the term means it pays.",
+          "wrong": "Not quite. She died during the term, so it pays the death benefit.",
+          "facts": [
+            "I3-01"
+          ]
+        },
+        {
+          "question": "Aisha's sister wants coverage that also builds savings. Is term the right fit?",
+          "options": [
+            "No, term builds no cash value",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Savings means a cash value policy.",
+          "wrong": "Not quite. Term builds no cash value.",
+          "facts": [
+            "I3-02"
+          ]
+        },
+        {
+          "question": "In the early years, term premiums compared with whole life for the same coverage are generally:",
+          "options": [
+            "Lower",
+            "Higher",
+            "The same"
+          ],
+          "answer": 0,
+          "right": "Right. Lower early, no cash value.",
+          "wrong": "Not quite. Term generally has lower premiums in the early years.",
+          "facts": [
+            "I3-02"
+          ]
+        }
       ]
     },
     {

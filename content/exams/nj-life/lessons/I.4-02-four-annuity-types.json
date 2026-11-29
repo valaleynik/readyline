@@ -15,7 +15,8 @@
     "I4-09"
   ],
   "storyNumbers": [
-    "58"
+    "58",
+    "4.5%"
   ],
   "blocks": [
     {
@@ -147,6 +148,66 @@
           "wrong": "Not quite. Credited interest in a fixed indexed annuity never goes below zero.",
           "facts": [
             "I4-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A client says, 'My fixed annuity guarantees today's 4.5% rate forever.' What's actually guaranteed?",
+          "options": [
+            "Only the minimum rate",
+            "The current rate for life"
+          ],
+          "answer": 0,
+          "right": "Right. Only the minimum is guaranteed.",
+          "wrong": "Not quite. Only the minimum interest rate is guaranteed.",
+          "facts": [
+            "I4-03"
+          ]
+        },
+        {
+          "question": "Which annuity has no limits on gains or losses?",
+          "options": [
+            "A variable annuity",
+            "A RILA",
+            "A fixed indexed annuity"
+          ],
+          "answer": 0,
+          "right": "Right. The owner directs money among funds, uncapped either way.",
+          "wrong": "Not quite. A variable annuity has no limits on gains or losses.",
+          "facts": [
+            "I4-06"
+          ]
+        },
+        {
+          "question": "Who sets the parameters that limit a RILA's gains and losses?",
+          "options": [
+            "The insurer",
+            "The owner",
+            "The SEC"
+          ],
+          "answer": 0,
+          "right": "Right. The insurer generally sets them.",
+          "wrong": "Not quite. The insurer generally sets parameters limiting both.",
+          "facts": [
+            "I4-12"
+          ]
+        },
+        {
+          "question": "Which two must register with the SEC?",
+          "options": [
+            "RILAs and variable annuities",
+            "Fixed and fixed indexed annuities"
+          ],
+          "answer": 0,
+          "right": "Right. Those two are securities.",
+          "wrong": "Not quite. RILAs and variable annuities are the securities.",
+          "facts": [
+            "I4-07"
           ]
         }
       ]

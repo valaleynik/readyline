@@ -4,7 +4,7 @@
   "topic": "I.1",
   "order": 2,
   "title": "Pay more now, or a lot more later",
-  "length": "short",
+  "length": "long",
   "facts": [
     "I1-04",
     "I1-05"
@@ -14,7 +14,9 @@
     "$250,000",
     "85",
     "30",
-    "70s"
+    "70s",
+    "45",
+    "10 years"
   ],
   "blocks": [
     {
@@ -24,6 +26,35 @@
         "Marcus is 35 and wants $250,000 of coverage until he's 85. His cousin tells him to skip whole life and just keep renewing cheap term every year.",
         "On today's prices, his cousin looks right. Term is a fraction of the cost."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "The family argument",
+      "lines": [
+        {
+          "who": "Marcus's cousin",
+          "text": "Term is a fraction of the price. Whole life is a ripoff."
+        },
+        {
+          "who": "You, Marcus's producer",
+          "me": true,
+          "text": "It's cheaper today. The question is how long he needs coverage."
+        }
+      ],
+      "ask": {
+        "question": "Today, for the same coverage, whole life premiums compared with term are:",
+        "options": [
+          "Several times higher",
+          "About the same",
+          "Lower"
+        ],
+        "answer": 0,
+        "right": "Right. Whole life starts several times higher than term.",
+        "wrong": "Not quite. Whole life premiums start several times higher than term.",
+        "facts": [
+          "I1-05"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -73,8 +104,58 @@
       ]
     },
     {
-      "type": "check",
-      "item": "I1-05a"
+      "type": "traps",
+      "item": "I1-05a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Backwards",
+          "why": "Term is the cheap one early. It's later years where it gets expensive."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds fair",
+          "why": "The totals aren't the same. Renewing term into later years eventually costs more."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "Term never builds cash value, and it isn't cheaper throughout."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Two 45-year-olds buy the same whole life coverage. One picks 20-pay, the other ordinary whole life. Who pays more each year?",
+          "options": [
+            "The 20-pay buyer",
+            "The ordinary whole life buyer",
+            "They pay the same"
+          ],
+          "answer": 0,
+          "right": "Right. Same coverage, fewer years of payments.",
+          "wrong": "Not quite. 20-pay squeezes the premiums into 20 years, so each payment is higher.",
+          "facts": [
+            "I1-04"
+          ]
+        },
+        {
+          "question": "Marcus only needs coverage for 10 years, until his mortgage is paid. Which argument for whole life still applies?",
+          "options": [
+            "The long-run savings argument no longer applies",
+            "Whole life is cheaper in year one"
+          ],
+          "answer": 0,
+          "right": "Right. The long-run advantage only shows up if you'd renew term into later years.",
+          "wrong": "Not quite. Whole life is smaller than renewing term into later years. If he won't need those years, that argument fades.",
+          "facts": [
+            "I1-05"
+          ]
+        }
+      ]
     },
     {
       "type": "check",

@@ -127,6 +127,40 @@
       "aid": "Memory aid: re-entry means re-qualifying, so it's a new policy, with the rules for a replacement."
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Luis converts to whole life during the conversion period. Compared with his term premium, his new premium:",
+          "options": [
+            "Will be higher",
+            "Stays the same",
+            "Depends on a new medical exam"
+          ],
+          "answer": 0,
+          "right": "Right. No good health needed, but the new premium is higher.",
+          "wrong": "Not quite. The new premium will be higher.",
+          "facts": [
+            "I3-04"
+          ]
+        },
+        {
+          "question": "Each time Luis renews his term, his premium:",
+          "options": [
+            "May rise",
+            "Is locked at the original rate",
+            "Drops"
+          ],
+          "answer": 0,
+          "right": "Right. Renewal is guaranteed; the price isn't.",
+          "wrong": "Not quite. Premiums may rise at each renewal.",
+          "facts": [
+            "I3-03"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "I3-04a"
     },

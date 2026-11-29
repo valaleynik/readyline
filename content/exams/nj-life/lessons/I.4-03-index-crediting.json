@@ -24,7 +24,13 @@
     "1%",
     "12%",
     "5.5%",
-    "11%"
+    "11%",
+    "4%",
+    "10%",
+    "3%",
+    "7%",
+    "13%",
+    "80%"
   ],
   "blocks": [
     {
@@ -189,6 +195,42 @@
           "value": "Point-to-point",
           "label": "Index compared at two dates",
           "fact": "I4-27"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Cap 5%. The index rises 9%, with no participation rate or spread. Credited:",
+          "options": [
+            "5%",
+            "9%",
+            "4%"
+          ],
+          "answer": 0,
+          "right": "Right. The cap is the maximum.",
+          "wrong": "Not quite. The cap limits it to 5%.",
+          "facts": [
+            "I4-21"
+          ]
+        },
+        {
+          "question": "Participation rate 80% and a 1% spread. The index rises 10%. Credited:",
+          "options": [
+            "7%",
+            "8%",
+            "9%"
+          ],
+          "answer": 0,
+          "right": "Right. 80% of 10% is 8%, then subtract the 1% spread.",
+          "wrong": "Not quite. Apply the participation rate first (8%), then subtract the spread: 7%.",
+          "facts": [
+            "I4-20",
+            "I4-22",
+            "I4-23"
+          ]
         }
       ]
     },

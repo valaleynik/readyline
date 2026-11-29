@@ -18,7 +18,11 @@
     "$50,000",
     "$350,000",
     "$250,000",
-    "2 years"
+    "2 years",
+    "$40,000",
+    "$340,000",
+    "$260,000",
+    "15%"
   ],
   "blocks": [
     {
@@ -151,6 +155,53 @@
           "wrong": "Not quite. Face minus cash value: $250,000.",
           "facts": [
             "I2-22"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Ellen's policy has a $300,000 face amount, and she chose the option of face amount plus premiums paid. She's paid $40,000 in premiums. The death benefit is:",
+          "options": [
+            "$340,000",
+            "$300,000",
+            "$260,000"
+          ],
+          "answer": 0,
+          "right": "Right. Face amount plus premiums paid.",
+          "wrong": "Not quite. Under that option it's the face amount plus premiums paid: $340,000.",
+          "facts": [
+            "I2-21"
+          ]
+        },
+        {
+          "question": "Over the next decade Ellen's cash value grows, with a level death benefit. Her net amount at risk:",
+          "options": [
+            "Falls",
+            "Rises",
+            "Stays the same"
+          ],
+          "answer": 0,
+          "right": "Right. More cash value, less of the insurer's money at risk.",
+          "wrong": "Not quite. It falls as the cash value grows.",
+          "facts": [
+            "I2-22"
+          ]
+        },
+        {
+          "question": "Ellen's cash value drops 15% in a bad year. Who picked the investments behind it?",
+          "options": [
+            "Ellen did, from the options offered",
+            "The insurer, from its general account"
+          ],
+          "answer": 0,
+          "right": "Right. Variable life's cash value follows investments the owner chooses.",
+          "wrong": "Not quite. In variable life, the owner chooses the investments, typically mutual funds.",
+          "facts": [
+            "I2-01"
           ]
         }
       ]

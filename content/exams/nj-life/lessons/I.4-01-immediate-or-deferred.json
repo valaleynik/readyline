@@ -147,6 +147,52 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Two years into income payments, Rosa wants to withdraw extra money from the account. Generally:",
+          "options": [
+            "She can't",
+            "She can, with a surrender charge"
+          ],
+          "answer": 0,
+          "right": "Right. Once income payments begin, withdrawals generally aren't available.",
+          "wrong": "Not quite. Once income begins, she generally can't withdraw from the account.",
+          "facts": [
+            "I4-29"
+          ]
+        },
+        {
+          "question": "An insurer wants to sell one contract form as both an immediate and a deferred annuity. Allowed?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. One form can't be issued as both.",
+          "wrong": "Not quite. The same form may not be issued as both an immediate and a deferred annuity.",
+          "facts": [
+            "I4-41"
+          ]
+        },
+        {
+          "question": "The years Sam's money grows before any income starts are called:",
+          "options": [
+            "The accumulation phase",
+            "The annuitization phase",
+            "The free look"
+          ],
+          "answer": 0,
+          "right": "Right. Accumulation comes first.",
+          "wrong": "Not quite. That's the accumulation phase.",
+          "facts": [
+            "I4-02"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "I4-01a"
     },

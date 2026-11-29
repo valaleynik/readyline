@@ -19,7 +19,11 @@
     "5%",
     "0%",
     "$120,000",
-    "$95,000"
+    "$95,000",
+    "$100,000",
+    "$20,000",
+    "$70,000",
+    "$80,000"
   ],
   "blocks": [
     {
@@ -152,6 +156,41 @@
           "answer": 0,
           "right": "Right. The greater of the account value or a guaranteed minimum like payments minus withdrawals.",
           "wrong": "Not quite. It pays the greater of the account or the guaranteed minimum: $120,000.",
+          "facts": [
+            "I4-30"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Nora's friend has a 10% floor instead of a buffer. The index falls 25%. Her loss:",
+          "options": [
+            "10%",
+            "15%",
+            "25%"
+          ],
+          "answer": 0,
+          "right": "Right. A floor stops the loss at 10%. Compare: a 10% buffer would have left 15%.",
+          "wrong": "Not quite. With a floor, the loss stops at the floor: 10%.",
+          "facts": [
+            "I4-26",
+            "I4-25"
+          ]
+        },
+        {
+          "question": "A variable annuity owner paid $100,000, withdrew $20,000, and dies when the account is worth $70,000. With the common death benefit, the beneficiary gets:",
+          "options": [
+            "$80,000",
+            "$70,000",
+            "$100,000"
+          ],
+          "answer": 0,
+          "right": "Right. The greater of $70,000 or payments minus withdrawals ($80,000).",
+          "wrong": "Not quite. It's the greater of the account value or payments minus withdrawals: $80,000.",
           "facts": [
             "I4-30"
           ]
