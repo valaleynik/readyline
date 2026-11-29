@@ -25,7 +25,9 @@
     "$150,000",
     "18 months",
     "8 months",
-    "Five years"
+    "Five years",
+    "January 1",
+    "February 15"
   ],
   "blocks": [
     {
@@ -171,6 +173,38 @@
           "wrong": "Not quite. The incontestable clause doesn't stop the insurer from relying on exclusions.",
           "facts": [
             "II3-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insured dies by suicide three years after issue, under a two-year clause. The policy pays:",
+          "options": [
+            "The full death benefit",
+            "Premiums only"
+          ],
+          "answer": 0,
+          "right": "Right. After the period, suicide is covered like any other death.",
+          "wrong": "Not quite. After the exclusion period, it's covered like any other death.",
+          "facts": [
+            "II3-11"
+          ]
+        },
+        {
+          "question": "A policy was backdated to January 1 to save age, and issued February 15. The suicide and contestable periods start:",
+          "options": [
+            "February 15",
+            "January 1"
+          ],
+          "answer": 0,
+          "right": "Right. Backdating to save age doesn't move the clock earlier.",
+          "wrong": "Not quite. The earliest-date rule excludes backdating to save age.",
+          "facts": [
+            "II3-20"
           ]
         }
       ]

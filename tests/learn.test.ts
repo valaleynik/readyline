@@ -42,7 +42,7 @@ describe("lesson template checks", () => {
   });
 
   it("a check question from another topic fails", () => {
-    expect(withChange((l) => (l.blocks[8].item = "V4-07a")).join()).toMatch(/not in the lesson/);
+    expect(withChange((l) => (l.blocks.find((b: { type: string }) => b.type === "check").item = "V4-07a")).join()).toMatch(/not in the lesson/);
   });
 
   it("a fact nobody teaches fails, and so does a missing wrapup", () => {
@@ -56,6 +56,6 @@ describe("lesson template checks", () => {
   });
 
   it("an unknown widget fails", () => {
-    expect(withChange((l) => (l.blocks[4].widget = "spinner")).join()).toMatch(/unknown widget/);
+    expect(withChange((l) => (l.blocks.find((b: { type: string }) => b.type === "tryit").widget = "spinner")).join()).toMatch(/unknown widget/);
   });
 });

@@ -20,7 +20,8 @@
     "15 pounds",
     "1 year",
     "3 years",
-    "30 days"
+    "30 days",
+    "6 years"
   ],
   "blocks": [
     {
@@ -156,6 +157,38 @@
           "wrong": "Not quite. He may refuse, unless noncompliance would void the contract or break New Jersey or federal law.",
           "facts": [
             "II2-72"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "To deny Kevin's claim, the insurer points to notes from his producer that were never attached to the policy. Are they part of the contract?",
+          "options": [
+            "No, only the policy and the attached application",
+            "Yes, anything in the insurer's file counts"
+          ],
+          "answer": 0,
+          "right": "Right. The policy plus the application, if a copy is attached, is the entire contract.",
+          "wrong": "Not quite. The entire contract is the policy plus the attached application.",
+          "facts": [
+            "II2-05"
+          ]
+        },
+        {
+          "question": "A policy gives owners 6 years to bring a lawsuit. Allowed?",
+          "options": [
+            "Yes, it's at least 5",
+            "No, it must be exactly 5"
+          ],
+          "answer": 0,
+          "right": "Right. The limit can't be less than 5 years. More is fine.",
+          "wrong": "Not quite. The rule is a minimum: no less than 5 years.",
+          "facts": [
+            "II2-24"
           ]
         }
       ]

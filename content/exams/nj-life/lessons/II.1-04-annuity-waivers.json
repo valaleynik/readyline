@@ -23,6 +23,34 @@
       ]
     },
     {
+      "type": "chat",
+      "part": "The family's question",
+      "lines": [
+        {
+          "who": "Walter's wife",
+          "text": "If I'm the one who ends up in a nursing home, does Walter's waiver help us?"
+        },
+        {
+          "who": "You, Walter's producer",
+          "me": true,
+          "text": "Yes. Spouses are on the list."
+        }
+      ],
+      "ask": {
+        "question": "Walter's wife, his spouse, is confined to a nursing home. Can the nursing home waiver apply?",
+        "options": [
+          "Yes",
+          "No, only Walter"
+        ],
+        "answer": 0,
+        "right": "Right. The owner's or annuitant's spouse or civil union partner is covered.",
+        "wrong": "Not quite. It includes the owner's or annuitant's spouse or civil union partner.",
+        "facts": [
+          "II1-40"
+        ]
+      }
+    },
+    {
       "type": "rule",
       "big": "Who qualifies",
       "paragraphs": [
@@ -94,6 +122,38 @@
           "wrong": "Not quite. The annuity can't later recover a charge it waived.",
           "facts": [
             "II1-43"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Walter's neighbor owns an annuity that names her civil union partner as annuitant. The partner enters a nursing home. Can the waiver apply?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. The annuitant is on the list.",
+          "wrong": "Not quite. Confinement of the annuitant qualifies.",
+          "facts": [
+            "II1-40"
+          ]
+        },
+        {
+          "question": "Walter's brother moves into a nursing home. Can the waiver apply?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. A brother isn't on the list.",
+          "wrong": "Not quite. It's limited to the owner, the annuitant, and their spouses or civil union partners.",
+          "facts": [
+            "II1-40"
           ]
         }
       ]

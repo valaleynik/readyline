@@ -155,8 +155,53 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Derek's cousin surrendered his lapsed policy for cash last year. Can he reinstate it?",
+          "options": [
+            "No, a surrendered policy can't be reinstated",
+            "Yes, within 3 years"
+          ],
+          "answer": 0,
+          "right": "Right. Surrender for cash is one of the exceptions.",
+          "wrong": "Not quite. A policy surrendered for cash can't be reinstated.",
+          "facts": [
+            "II2-14"
+          ]
+        },
+        {
+          "question": "Derek's friend let his policy run on extended term, which has now expired. Can he reinstate?",
+          "options": [
+            "No",
+            "Yes, within 3 years"
+          ],
+          "answer": 0,
+          "right": "Right. Expired extended term is another exception.",
+          "wrong": "Not quite. Once extended term has expired, reinstatement isn't available.",
+          "facts": [
+            "II2-14"
+          ]
+        },
+        {
+          "question": "Derek owes a policy loan from before the lapse. To reinstate, he must:",
+          "options": [
+            "Repay or reinstate it, with interest",
+            "Nothing, the lapse cancels it"
+          ],
+          "answer": 0,
+          "right": "Right. Policy debt is repaid or reinstated, with interest.",
+          "wrong": "Not quite. Any policy debt must be repaid or reinstated, with interest.",
+          "facts": [
+            "II2-15"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
-      "item": "II2-14a"
+      "item": "II2-15a"
     },
     {
       "type": "check",

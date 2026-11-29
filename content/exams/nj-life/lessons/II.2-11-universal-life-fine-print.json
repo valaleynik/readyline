@@ -10,7 +10,11 @@
     "II2-64",
     "II2-65"
   ],
-  "storyNumbers": [],
+  "storyNumbers": [
+    "May 1",
+    "May 31",
+    "May 10"
+  ],
   "blocks": [
     {
       "type": "story",
@@ -61,6 +65,26 @@
           "wrong": "Not quite. It counts as paid when the card is billed.",
           "facts": [
             "II2-65"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A universal life policy's value hits zero on May 1. The grace period lasts at least until:",
+          "options": [
+            "May 31",
+            "May 1",
+            "May 10"
+          ],
+          "answer": 0,
+          "right": "Right. At least 30 days after the value hits zero.",
+          "wrong": "Not quite. At least 30 days after the policy value hits zero.",
+          "facts": [
+            "II2-51"
           ]
         }
       ]

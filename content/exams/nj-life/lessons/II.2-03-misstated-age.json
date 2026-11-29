@@ -4,7 +4,7 @@
   "topic": "II.2",
   "order": 3,
   "title": "The wrong age on the application",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II2-07",
     "II2-53"
@@ -13,7 +13,9 @@
     "52",
     "55",
     "$100,000",
-    "$88,000"
+    "$88,000",
+    "60",
+    "57"
   ],
   "blocks": [
     {
@@ -22,6 +24,35 @@
       "paragraphs": [
         "Carol wrote 52 on her application. She was actually 55. No one caught it until her claim."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "The beneficiary's question",
+      "lines": [
+        {
+          "who": "Carol's son",
+          "text": "She wrote the wrong age. Does that cancel everything?"
+        },
+        {
+          "who": "You, Carol's producer",
+          "me": true,
+          "text": "No. New Jersey adjusts the benefit instead."
+        }
+      ],
+      "ask": {
+        "question": "The usual result of a misstated age is:",
+        "options": [
+          "The benefit is adjusted to the correct age",
+          "The policy is voided",
+          "Premiums are refunded"
+        ],
+        "answer": 0,
+        "right": "Right. Benefits become what the premium would have bought at the correct age.",
+        "wrong": "Not quite. The benefit is adjusted to what the premium would have bought at the true age.",
+        "facts": [
+          "II2-07"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -68,6 +99,47 @@
           "wrong": "Not quite. It extrapolates a premium and benefit; rescinding is not allowed.",
           "facts": [
             "II2-53"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-07a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "A misstated age isn't treated as grounds to deny. The benefit is adjusted."
+        },
+        {
+          "option": 2,
+          "tag": "Too generous",
+          "why": "The face amount isn't paid as written. It's recalculated at the true age."
+        },
+        {
+          "option": 3,
+          "tag": "Not allowed",
+          "why": "New Jersey forbids rescind-and-refund for misstated age."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Frank said he was 60, but he was really 57. Compared with his face amount, the adjusted benefit is:",
+          "options": [
+            "Higher, since his premium buys more at 57",
+            "Lower",
+            "The same"
+          ],
+          "answer": 0,
+          "right": "Right. A younger true age means the premium buys more coverage.",
+          "wrong": "Not quite. At the correct, younger age, the premium buys more.",
+          "facts": [
+            "II2-07"
           ]
         }
       ]

@@ -4,14 +4,19 @@
   "topic": "II.2",
   "order": 8,
   "title": "Dividends: what you're owed",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II2-08",
     "II2-09",
     "II2-23",
     "II2-54"
   ],
-  "storyNumbers": [],
+  "storyNumbers": [
+    "June 1",
+    "July 1",
+    "June 15",
+    "2026"
+  ],
   "blocks": [
     {
       "type": "story",
@@ -19,6 +24,35 @@
       "paragraphs": [
         "Participating policies can pay dividends. New Jersey sets a few rules about when and how."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "My policy pays dividends, but all the options confuse me. Can I just take the money?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Always. Cash is required to be one of the options."
+        }
+      ],
+      "ask": {
+        "question": "Every participating policy must let the owner take dividends:",
+        "options": [
+          "In cash",
+          "Only as paid-up additions",
+          "Only to reduce premiums"
+        ],
+        "answer": 0,
+        "right": "Right. Cash is always an option.",
+        "wrong": "Not quite. Every participating policy must offer cash.",
+        "facts": [
+          "II2-08"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -62,6 +96,60 @@
           ],
           "answer": 0,
           "right": "Right. The third policy year.",
+          "wrong": "Not quite. No later than the end of the third policy year.",
+          "facts": [
+            "II2-09"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-23a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too harsh",
+          "why": "The dividend isn't forfeited. The policy names a default option."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds safe",
+          "why": "It doesn't sit waiting for a request. A default option applies."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "The insurer doesn't pick each year. The policy states the default."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A dividend is due June 1. The owner has until at least when to elect an option?",
+          "options": [
+            "July 1",
+            "June 1",
+            "June 15"
+          ],
+          "answer": 0,
+          "right": "Right. At least 30 days after it's due.",
+          "wrong": "Not quite. At least 30 days after the dividend is due: July 1.",
+          "facts": [
+            "II2-54"
+          ]
+        },
+        {
+          "question": "A participating ordinary policy is issued in 2026. Annual surplus apportionment can start as late as:",
+          "options": [
+            "The end of the third policy year",
+            "The tenth year"
+          ],
+          "answer": 0,
+          "right": "Right. No later than the end of year three.",
           "wrong": "Not quite. No later than the end of the third policy year.",
           "facts": [
             "II2-09"

@@ -4,7 +4,7 @@
   "topic": "II.1",
   "order": 3,
   "title": "Using the death benefit while you're alive",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II1-13",
     "II1-14"
@@ -19,6 +19,35 @@
       "paragraphs": [
         "Harold is 71. His policy has two riders his late wife insisted on. Now he's ill and his daughter is asking what they're for."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "His daughter's question",
+      "lines": [
+        {
+          "who": "Harold's daughter",
+          "text": "If the long-term care rider pays for Dad's care, where does that money come from?"
+        },
+        {
+          "who": "You, Harold's producer",
+          "me": true,
+          "text": "From the policy itself."
+        }
+      ],
+      "ask": {
+        "question": "A long-term care rider pays for care using:",
+        "options": [
+          "Part of the death benefit",
+          "A separate health policy",
+          "The insurer's own funds, on top of the death benefit"
+        ],
+        "answer": 0,
+        "right": "Right. It lets the insured use part of the death benefit.",
+        "wrong": "Not quite. It uses part of the death benefit.",
+        "facts": [
+          "II1-13"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -67,12 +96,61 @@
       ]
     },
     {
-      "type": "check",
-      "item": "II1-13a"
+      "type": "traps",
+      "item": "II1-14a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "It isn't reserved for medical bills. It doesn't have to go toward care."
+        },
+        {
+          "option": 1,
+          "tag": "Too narrow",
+          "why": "No nursing home limit. The money can be used for anything."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "The beneficiary's consent isn't needed."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Harold is terminally ill. Which rider's money can he spend on anything, not just care?",
+          "options": [
+            "The accelerated death benefit",
+            "The long-term care rider"
+          ],
+          "answer": 0,
+          "right": "Right. Terminal-illness accelerated benefits don't have to go toward care.",
+          "wrong": "Not quite. Accelerated death benefit money for terminal illness doesn't have to be used for care.",
+          "facts": [
+            "II1-14"
+          ]
+        },
+        {
+          "question": "Harold can still dress and bathe himself, but he wants the long-term care rider to start paying. Usually:",
+          "options": [
+            "It hasn't been triggered yet",
+            "It pays on request"
+          ],
+          "answer": 0,
+          "right": "Right. The usual trigger is being unable to perform activities of daily living.",
+          "wrong": "Not quite. It's usually triggered by inability to perform certain activities of daily living.",
+          "facts": [
+            "II1-13"
+          ]
+        }
+      ]
     },
     {
       "type": "check",
-      "item": "II1-14a"
+      "item": "II1-13a"
     },
     {
       "type": "wrapup",

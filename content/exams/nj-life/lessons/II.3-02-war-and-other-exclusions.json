@@ -4,7 +4,7 @@
   "topic": "II.3",
   "order": 2,
   "title": "War, aviation and other exclusions",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II3-30",
     "II3-31",
@@ -18,7 +18,8 @@
     "$9,000",
     "$12,500",
     "eight months",
-    "$0"
+    "$0",
+    "three years"
   ],
   "blocks": [
     {
@@ -27,6 +28,34 @@
       "paragraphs": [
         "New Jersey allows a few exclusions in individual life policies, and puts limits on each."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "I go skydiving most weekends. Can a policy refuse to cover that?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "It can exclude it, and you must be told."
+        }
+      ],
+      "ask": {
+        "question": "Are avocation exclusions, like for skydiving, permitted in New Jersey individual life policies?",
+        "options": [
+          "Yes",
+          "No"
+        ],
+        "answer": 0,
+        "right": "Right. Aviation, avocation and war risk exclusions are permitted.",
+        "wrong": "Not quite. Avocation exclusions are permitted.",
+        "facts": [
+          "II3-30"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -87,6 +116,59 @@
           "wrong": "Not quite. They're permitted only for disability benefits.",
           "facts": [
             "II3-35"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II3-32a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "Six months is the military rule after service ends. Civilian is two years from issue."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "One year is too short. It's two years from the issue date."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "Five years isn't allowed. Two years is the limit."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A civilian is killed by war while abroad, three years after issue. Can a civilian war exclusion apply?",
+          "options": [
+            "No, only within two years of issue",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Two years, and only outside the home area.",
+          "wrong": "Not quite. It may apply only within two years from issue.",
+          "facts": [
+            "II3-32"
+          ]
+        },
+        {
+          "question": "A war risk exclusion must be shown how?",
+          "options": [
+            "Stamped across the face of the policy",
+            "Mentioned in a cover letter"
+          ],
+          "answer": 0,
+          "right": "Right. Stamped across the face, and the owner must be notified.",
+          "wrong": "Not quite. It must be stamped across the face of the policy.",
+          "facts": [
+            "II3-34"
           ]
         }
       ]

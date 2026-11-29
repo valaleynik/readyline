@@ -20,7 +20,13 @@
     "3",
     "90 days",
     "6 months",
-    "1 year"
+    "1 year",
+    "40",
+    "70",
+    "2 full years",
+    "June 1",
+    "July 1",
+    "December 1"
   ],
   "blocks": [
     {
@@ -157,6 +163,52 @@
           "wrong": "Not quite. Only an actuarially equivalent one with a greater amount or longer period of coverage.",
           "facts": [
             "II2-28"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Two people choose extended term with the same cash value. One is 40, the other 70. Whose coverage lasts longer?",
+          "options": [
+            "Likely the 40-year-old's: length depends on cash value and age",
+            "The same for both"
+          ],
+          "answer": 0,
+          "right": "Right. Age is part of the formula; term costs more at 70.",
+          "wrong": "Not quite. How long it lasts depends on the cash value and the insured's age.",
+          "facts": [
+            "II2-40"
+          ]
+        },
+        {
+          "question": "A client has paid premiums for 2 full years and stops. Must a cash surrender value be available?",
+          "options": [
+            "Not yet: 3 full years are required",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. 3 full years of premiums first.",
+          "wrong": "Not quite. For ordinary insurance, it's required after at least 3 full years.",
+          "facts": [
+            "II2-22"
+          ]
+        },
+        {
+          "question": "Gloria's reduced paid-up policy has an anniversary on June 1. She surrenders. The insurer must pay by:",
+          "options": [
+            "July 1",
+            "June 1",
+            "December 1"
+          ],
+          "answer": 0,
+          "right": "Right. Within 30 days after the anniversary.",
+          "wrong": "Not quite. Within 30 days after a policy anniversary: July 1.",
+          "facts": [
+            "II2-27"
           ]
         }
       ]

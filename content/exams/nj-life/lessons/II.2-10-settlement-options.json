@@ -4,7 +4,7 @@
   "topic": "II.2",
   "order": 10,
   "title": "$200,000 doesn't have to come as one check",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II2-43",
     "II2-44",
@@ -17,7 +17,8 @@
   "storyNumbers": [
     "$200,000",
     "70",
-    "10 years"
+    "10 years",
+    "$2,000"
   ],
   "blocks": [
     {
@@ -26,6 +27,35 @@
       "paragraphs": [
         "When an insured dies, the beneficiary can take a lump sum or have the insurer pay it out over time. Those choices are called settlement options."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "The beneficiary's question",
+      "lines": [
+        {
+          "who": "Nina",
+          "text": "My husband left $200,000. I don't want to blow it. What are my choices?"
+        },
+        {
+          "who": "You, the family's producer",
+          "me": true,
+          "text": "You'll get a written explanation of every option with the claim form."
+        }
+      ],
+      "ask": {
+        "question": "When must the insurer describe all settlement options to Nina?",
+        "options": [
+          "With the claim form",
+          "Only if she asks",
+          "After she's paid"
+        ],
+        "answer": 0,
+        "right": "Right. Every beneficiary gets it with the claim form.",
+        "wrong": "Not quite. With the claim form, in easy-to-understand language.",
+        "facts": [
+          "II2-75"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -99,6 +129,47 @@
       ],
       "facts": [
         "II2-74"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-44a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Fixed amount sets the payment size. Here the time is set, 10 years."
+        },
+        {
+          "option": 1,
+          "tag": "Never ends",
+          "why": "Interest only keeps the principal and pays interest. It doesn't pay out over 10 years."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong length",
+          "why": "Life income lasts her lifetime, not exactly 10 years."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Nina wants $2,000 a month for as long as the money lasts.",
+          "options": [
+            "Fixed amount",
+            "Fixed period",
+            "Life income"
+          ],
+          "answer": 0,
+          "right": "Right. The amount is set; the length follows.",
+          "wrong": "Not quite. A set amount each period is the fixed amount option.",
+          "facts": [
+            "II2-44"
+          ]
+        }
       ]
     },
     {

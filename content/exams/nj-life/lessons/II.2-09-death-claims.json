@@ -18,7 +18,12 @@
     "May 31",
     "July 30",
     "30",
-    "90"
+    "90",
+    "June 10",
+    "July 25",
+    "August 9",
+    "June 25",
+    "75"
   ],
   "blocks": [
     {
@@ -128,6 +133,53 @@
         }
       ],
       "aid": "Memory aid: 45 to explain, 60 to pay."
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Proof of death arrives June 10, and the claim needs more investigation. The insurer must send written notice, with the reason, by:",
+          "options": [
+            "July 25, the 45th day",
+            "August 9",
+            "June 25"
+          ],
+          "answer": 0,
+          "right": "Right. Written notice by the 45th day.",
+          "wrong": "Not quite. By the 45th day: July 25.",
+          "facts": [
+            "II2-18"
+          ]
+        },
+        {
+          "question": "An insurer pays a death claim on day 75 with no investigation needed. Besides the benefit, it owes:",
+          "options": [
+            "Interest for the overdue period",
+            "Nothing extra"
+          ],
+          "answer": 0,
+          "right": "Right. Overdue claims bear interest at the Cash Management Fund's average return.",
+          "wrong": "Not quite. Overdue payments bear interest.",
+          "facts": [
+            "II2-19",
+            "II2-17"
+          ]
+        },
+        {
+          "question": "The 60-day clock starts when the insurer receives:",
+          "options": [
+            "Due proof of death and any required documents",
+            "The phone call reporting the death"
+          ],
+          "answer": 0,
+          "right": "Right. Proof and required documents.",
+          "wrong": "Not quite. It starts at receipt of due proof of death and any required documents.",
+          "facts": [
+            "II2-70"
+          ]
+        }
+      ]
     },
     {
       "type": "check",

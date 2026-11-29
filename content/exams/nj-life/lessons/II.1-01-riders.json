@@ -4,7 +4,7 @@
   "topic": "II.1",
   "order": 1,
   "title": "Riders: add-ons that change the deal",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II1-20",
     "II1-10",
@@ -23,6 +23,35 @@
         "Sofia is 38, married, with a son. She's buying a life policy and her agent keeps saying 'you could add a rider for that.'",
         "She wants to know what a rider actually is, and which ones matter for her family."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Sofia's first question",
+      "lines": [
+        {
+          "who": "Sofia",
+          "text": "My policy says one thing and this rider says another. Which one counts?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "The rider. That's the point of it."
+        }
+      ],
+      "ask": {
+        "question": "When a rider and the original policy conflict, which controls?",
+        "options": [
+          "The rider",
+          "The original policy",
+          "Whichever favors the insurer"
+        ],
+        "answer": 0,
+        "right": "Right. A rider takes precedence over the policy's original provisions.",
+        "wrong": "Not quite. The rider takes precedence.",
+        "facts": [
+          "II1-20"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -84,6 +113,60 @@
           "wrong": "Not quite. It can be continued after the primary insured's death by waiver of premium.",
           "facts": [
             "II1-31"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II1-21a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Family riders are term coverage, not whole life."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "Family riders don't invest anything. They're term."
+        },
+        {
+          "option": 3,
+          "tag": "Sounds flexible",
+          "why": "Not universal life either. A family rider provides term insurance."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Sofia develops a disability named in her waiver of premium rider. What happens to her premiums?",
+          "options": [
+            "She can stop paying and the policy stays in force",
+            "They're refunded",
+            "They double"
+          ],
+          "answer": 0,
+          "right": "Right. That's exactly what waiver of premium does.",
+          "wrong": "Not quite. She can stop paying premiums and keep the coverage.",
+          "facts": [
+            "II1-10"
+          ]
+        },
+        {
+          "question": "Can a rider take coverage away instead of adding it?",
+          "options": [
+            "Yes, riders can add, subtract or modify coverage",
+            "No, riders only add"
+          ],
+          "answer": 0,
+          "right": "Right. Add, subtract or modify.",
+          "wrong": "Not quite. A rider can add, subtract or modify coverage.",
+          "facts": [
+            "II1-20"
           ]
         }
       ]

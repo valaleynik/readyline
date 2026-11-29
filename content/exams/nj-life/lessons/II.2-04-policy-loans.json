@@ -16,7 +16,8 @@
   ],
   "storyNumbers": [
     "2 full years",
-    "5"
+    "5",
+    "20-year"
   ],
   "blocks": [
     {
@@ -147,6 +148,52 @@
           "value": "30 days after grace",
           "label": "To mail the automatic premium loan notice",
           "fact": "II2-46"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Mia's brother has a 20-year term policy. Must it offer a policy loan?",
+          "options": [
+            "No, the loan provision doesn't apply to term",
+            "Yes, after 3 years"
+          ],
+          "answer": 0,
+          "right": "Right. Term insurance is excluded.",
+          "wrong": "Not quite. The required loan provision doesn't apply to term insurance.",
+          "facts": [
+            "II2-13"
+          ]
+        },
+        {
+          "question": "Mia's loan balance reaches her loan value. The policy ends:",
+          "options": [
+            "Only after at least 30 days' mailed notice",
+            "Immediately",
+            "At the next anniversary"
+          ],
+          "answer": 0,
+          "right": "Right. 30 days' mailed notice first.",
+          "wrong": "Not quite. It terminates only after at least 30 days' mailed notice.",
+          "facts": [
+            "II2-12"
+          ]
+        },
+        {
+          "question": "Mia misses a premium while her loans are large. Can the insurer skip the grace period and end the policy for excessive loans?",
+          "options": [
+            "No, the grace period still applies",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The grace period can't be cut short for excessive loans.",
+          "wrong": "Not quite. The grace period is in addition to the loan protections.",
+          "facts": [
+            "II2-52"
+          ]
         }
       ]
     },

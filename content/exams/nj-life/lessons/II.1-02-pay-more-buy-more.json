@@ -20,7 +20,8 @@
     "$100,000",
     "$300,000",
     "$150,000",
-    "two or three"
+    "two or three",
+    "$450,000"
   ],
   "blocks": [
     {
@@ -152,6 +153,40 @@
           "wrong": "Not quite. Disability and accidental death or dismemberment provisions are excluded from the 2-year rule.",
           "facts": [
             "II1-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A $150,000 policy has a triple indemnity rider. The insured dies in a covered accident. The payout:",
+          "options": [
+            "$450,000",
+            "$300,000",
+            "$150,000"
+          ],
+          "answer": 0,
+          "right": "Right. Three times the death benefit.",
+          "wrong": "Not quite. Triple indemnity pays three times: $450,000.",
+          "facts": [
+            "II1-11"
+          ]
+        },
+        {
+          "question": "Same policy. The insured dies of a heart attack instead. The payout:",
+          "options": [
+            "$150,000",
+            "$450,000",
+            "$300,000"
+          ],
+          "answer": 0,
+          "right": "Right. The accidental death rider only pays more if death is accidental.",
+          "wrong": "Not quite. Illness isn't accidental death; the base $150,000 is paid.",
+          "facts": [
+            "II1-11"
           ]
         }
       ]

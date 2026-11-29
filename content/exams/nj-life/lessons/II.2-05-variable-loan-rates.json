@@ -4,14 +4,21 @@
   "topic": "II.2",
   "order": 5,
   "title": "When the loan rate can change",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II2-55",
     "II2-60",
     "II2-61",
     "II2-62"
   ],
-  "storyNumbers": [],
+  "storyNumbers": [
+    "2 months",
+    "18 months",
+    "June 1",
+    "July 1",
+    "June 11",
+    "24 months"
+  ],
   "blocks": [
     {
       "type": "story",
@@ -19,6 +26,35 @@
       "paragraphs": [
         "Some policies charge a variable interest rate on loans. New Jersey puts guardrails on how often it moves and how you hear about it."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "My loan rate is variable. Can they change it every week?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. There's a schedule, and you'll be told."
+        }
+      ],
+      "ask": {
+        "question": "How often must a variable loan rate be redetermined?",
+        "options": [
+          "At least every 12 months, at most every 3 months",
+          "Whenever the insurer wants",
+          "Only once, at issue"
+        ],
+        "answer": 0,
+        "right": "Right. No less often than 12 months, no more often than 3.",
+        "wrong": "Not quite. At least every 12 months and no more often than every 3 months.",
+        "facts": [
+          "II2-55"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -58,6 +94,73 @@
           "value": "30 days",
           "label": "To give notice of the initial rate after a cash loan",
           "fact": "II2-61"
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "II2-55a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too slow",
+          "why": "24 months is too long. The rate must be redetermined at least every 12."
+        },
+        {
+          "option": 2,
+          "tag": "Too often",
+          "why": "Monthly is too often. The shortest gap is 3 months."
+        },
+        {
+          "option": 3,
+          "tag": "Way off",
+          "why": "Five years isn't close. It's 3 to 12 months."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer wants to reset its variable loan rate every 2 months. Allowed?",
+          "options": [
+            "No, no more often than every 3 months",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Too often.",
+          "wrong": "Not quite. No more often than every 3 months.",
+          "facts": [
+            "II2-55"
+          ]
+        },
+        {
+          "question": "Another wants to reset it every 18 months. Allowed?",
+          "options": [
+            "No, at least every 12 months",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Too rarely.",
+          "wrong": "Not quite. It must be redetermined at least every 12 months.",
+          "facts": [
+            "II2-55"
+          ]
+        },
+        {
+          "question": "A client takes a cash loan on June 1. The insurer must tell her the initial rate in writing by:",
+          "options": [
+            "July 1, within 30 days",
+            "June 11",
+            "Her next anniversary"
+          ],
+          "answer": 0,
+          "right": "Right. No later than 30 days after a cash loan.",
+          "wrong": "Not quite. Within 30 days after the loan.",
+          "facts": [
+            "II2-61"
+          ]
         }
       ]
     },

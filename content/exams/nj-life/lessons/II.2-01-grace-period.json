@@ -30,7 +30,10 @@
     "1 month",
     "March 2",
     "4%",
-    "8%"
+    "8%",
+    "February 1",
+    "28-day",
+    "February 28"
   ],
   "blocks": [
     {
@@ -43,7 +46,7 @@
     },
     {
       "type": "chat",
-      "part": "Part 1 \u00b7 March 18",
+      "part": "Part 1 · March 18",
       "lines": [
         {
           "who": "Dana",
@@ -79,8 +82,8 @@
         "During those days the policy stays in full force. Nothing has been paid, and nothing has been lost."
       ],
       "timeline": {
-        "start": "March 1 \u00b7 due",
-        "mark": "March 18 \u00b7 Dana calls",
+        "start": "March 1 · due",
+        "mark": "March 18 · Dana calls",
         "end": "Day 30",
         "fill": 0.57,
         "caption": "13 days of grace left"
@@ -91,7 +94,7 @@
     },
     {
       "type": "predict",
-      "part": "Part 2 \u00b7 March 20",
+      "part": "Part 2 · March 20",
       "title": "Two days after the call, James is killed in a car accident.",
       "setup": [
         "The premium is still unpaid. Dana files the death claim."
@@ -147,7 +150,7 @@
     },
     {
       "type": "cases",
-      "part": "Part 3 \u00b7 Two more cases on your desk",
+      "part": "Part 3 · Two more cases on your desk",
       "cases": [
         {
           "setup": [
@@ -184,7 +187,7 @@
     },
     {
       "type": "numbers",
-      "part": "Part 4 \u00b7 Don't mix up the numbers",
+      "part": "Part 4 · Don't mix up the numbers",
       "title": "Four deadlines that sound alike",
       "rows": [
         {
@@ -209,6 +212,25 @@
         }
       ],
       "aid": "Memory aid: group gets one extra day, 31. Picking a nonforfeiture option gets double the grace time, 60."
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer uses the 'one month' grace period option. The premium is due February 1, a 28-day month. The grace period can end:",
+          "options": [
+            "No earlier than 30 days after the due date",
+            "February 28"
+          ],
+          "answer": 0,
+          "right": "Right. One month, but of at least 30 days.",
+          "wrong": "Not quite. The month option still needs at least 30 days.",
+          "facts": [
+            "II2-01"
+          ]
+        }
+      ]
     },
     {
       "type": "check",
