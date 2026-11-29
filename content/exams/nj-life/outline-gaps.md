@@ -36,5 +36,28 @@ its topic headings match ours exactly, but its sub-lines still need to be read d
 - IV.4 Business insurance: key person and buy-sell are only covered through insurable interest and the employer-owned tax rules.
 - II.2 Minor beneficiaries: only the $2,000-a-year receipt rule.
 
-## Not checkable from excerpts
-- Sub-lines of III, V and VI were cut off in the excerpts. Our facts there came straight from the NJ statutes and regulations the outline cites, so gaps are less likely, but read the bulletin to confirm.
+## Sections III, V, VI (read 2026-11-28 from the full 2010 PSI outline PDF)
+The current PSI bulletin (updated 9/8/2026) does not contain the outline text; it links to it from the JavaScript-only
+candidate site, which can't be read here. These lines come from the 2010 PSI outline, whose headings match the current blueprint.
+
+| Section | Outline line | Status |
+|---|---|---|
+| III.1 | Signatures (who must sign) | Missing |
+| III.1 | Incomplete applications | Missing |
+| III.1 | Warranties and representations | Covered (II2-06) |
+| III.1 | Initial premium (receipts, collecting at delivery) | Missing |
+| III.1 | Replacement; point-of-sale disclosures | Covered |
+| III.2 | Medical information sources | Thin |
+| III.2 | Risk classification (preferred, standard, substandard) | Missing |
+| III.3 | When coverage begins | Missing |
+| III.3 | Statement of good health at delivery | Missing |
+| V.1 | Commissioner's powers, notice and hearings, penalties (general) | Thin (life-specific penalties only) |
+| V.1 | Federal laws, court action | Missing |
+| V.2 | Reinsurance | Missing |
+| V.2 | Insurance consultant; "sell, solicit, negotiate" | Missing / thin |
+| V.3 | Surplus lines | Missing |
+| V.3 | Contracts between companies and producers (appointments) | Missing |
+| V.4 | Branch offices | Missing |
+| V.4 | Information privacy | Missing |
+| VI | Suitability of annuities and life products (N.J.S.A. 17B:25-34) | Missing |
+| VI | Advertising | Missing (life-specific rules) |
