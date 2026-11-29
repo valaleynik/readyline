@@ -4,7 +4,7 @@
   "topic": "V.3",
   "order": 6,
   "title": "Temporary licenses",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V3-28",
     "V3-29",
@@ -13,7 +13,10 @@
   ],
   "storyNumbers": [
     "April 1",
-    "September 28"
+    "September 28",
+    "30 days",
+    "90 days",
+    "12 months"
   ],
   "blocks": [
     {
@@ -22,6 +25,35 @@
       "paragraphs": [
         "When a producer dies, becomes disabled or is called to military service, clients still need service. A temporary license bridges the gap."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A family's question",
+      "lines": [
+        {
+          "who": "Producer's daughter",
+          "text": "Dad was just called to active duty. Who keeps his agency running?"
+        },
+        {
+          "who": "You, the agency's manager",
+          "me": true,
+          "text": "Someone he names can get a temporary license."
+        }
+      ],
+      "ask": {
+        "question": "When a producer enters active military service, a temporary license may go to:",
+        "options": [
+          "A designee the producer names",
+          "His appointing insurer",
+          "His clients jointly"
+        ],
+        "answer": 0,
+        "right": "Right. The producer's designee.",
+        "wrong": "Not quite. It goes to the designee of the producer entering service.",
+        "facts": [
+          "V3-30"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -69,6 +101,46 @@
           "wrong": "Not quite. A licensed producer or insurer.",
           "facts": [
             "V3-31"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-28a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "30 days isn't the limit. It's 180."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "90 days is half. The limit is 180 days."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "A temporary license can't last 12 months."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Does the designee have to pass the licensing exam first?",
+          "options": [
+            "No, a temporary license is issued without an exam",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. No exam.",
+          "wrong": "Not quite. A temporary license may be issued without an exam.",
+          "facts": [
+            "V3-28"
           ]
         }
       ]

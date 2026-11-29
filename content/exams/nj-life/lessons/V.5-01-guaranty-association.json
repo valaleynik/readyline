@@ -22,7 +22,9 @@
   "storyNumbers": [
     "$400,000",
     "$300,000",
-    "$700,000"
+    "$700,000",
+    "$150,000",
+    "three years"
   ],
   "blocks": [
     {
@@ -141,6 +143,66 @@
         "V5-10",
         "V5-11",
         "V5-12"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Helen's sister has an annuity with $300,000 of cash surrender value when the insurer fails. The association's limit for it:",
+          "options": [
+            "$250,000",
+            "$300,000",
+            "$100,000"
+          ],
+          "answer": 0,
+          "right": "Right. $250,000 for annuity cash values.",
+          "wrong": "Not quite. Annuity cash surrender and withdrawal values are limited to $250,000.",
+          "facts": [
+            "V5-06"
+          ]
+        },
+        {
+          "question": "Her brother's life policy has $150,000 of cash value. The limit on that cash value:",
+          "options": [
+            "$100,000",
+            "$150,000",
+            "$250,000"
+          ],
+          "answer": 0,
+          "right": "Right. $100,000 for life cash values.",
+          "wrong": "Not quite. Life cash surrender and withdrawal values are limited to $100,000.",
+          "facts": [
+            "V5-05"
+          ]
+        },
+        {
+          "question": "An insurer stopped holding its New Jersey certificate three years ago. Is it still a member?",
+          "options": [
+            "Yes, for four years after",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. Membership continues four years.",
+          "wrong": "Not quite. It stays a member for four years.",
+          "facts": [
+            "V5-02"
+          ]
+        },
+        {
+          "question": "When must Helen receive the association's summary document?",
+          "options": [
+            "Before or when the policy is delivered",
+            "Only if her insurer fails"
+          ],
+          "answer": 0,
+          "right": "Right. Prior to or at delivery.",
+          "wrong": "Not quite. Prior to or at the time the policy is delivered.",
+          "facts": [
+            "V5-11"
+          ]
+        }
       ]
     },
     {

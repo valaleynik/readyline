@@ -4,14 +4,15 @@
   "topic": "V.3",
   "order": 8,
   "title": "Who can be paid",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V3-39",
     "V3-40",
     "V3-43"
   ],
   "storyNumbers": [
-    "$50"
+    "$50",
+    "10%"
   ],
   "blocks": [
     {
@@ -20,6 +21,34 @@
       "paragraphs": [
         "Commissions go to licensed people. But not every payment is a commission."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A new producer's question",
+      "lines": [
+        {
+          "who": "New producer",
+          "text": "My friend found me the client and helped close it. Can I split the commission?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Only if he's licensed."
+        }
+      ],
+      "ask": {
+        "question": "Can a commission go to someone who needed a license for the work and doesn't have one?",
+        "options": [
+          "No",
+          "Yes, with disclosure"
+        ],
+        "answer": 0,
+        "right": "Right. Never to someone who must be licensed and isn't.",
+        "wrong": "Not quite. No commission may be paid to an unlicensed person who must be licensed.",
+        "facts": [
+          "V3-39"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -60,6 +89,46 @@
           "answer": 0,
           "right": "Right. A fee to someone who doesn't sell is allowed.",
           "wrong": "Not quite. Paying a fee to someone who doesn't sell, solicit or negotiate is allowed.",
+          "facts": [
+            "V3-43"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-39a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Sounds fair",
+          "why": "Disclosure doesn't fix it."
+        },
+        {
+          "option": 2,
+          "tag": "Made up",
+          "why": "There's no 10% allowance."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong approver",
+          "why": "Insurer approval doesn't make it legal."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An agency pays the client herself $50 for buying a policy, calling it a 'referral fee.' Allowed?",
+          "options": [
+            "No, it violates the rebating rules",
+            "Yes, it's a fee"
+          ],
+          "answer": 0,
+          "right": "Right. Fees are allowed unless they'd violate another law, like rebating.",
+          "wrong": "Not quite. A payment to the buyer as an inducement is a rebate.",
           "facts": [
             "V3-43"
           ]

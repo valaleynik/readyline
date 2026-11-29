@@ -149,6 +149,25 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "To make a sale, a producer says a policy pays double for any illness. It doesn't. That's:",
+          "options": [
+            "Misrepresentation of policy terms",
+            "Defamation"
+          ],
+          "answer": 0,
+          "right": "Right. Misrepresenting benefits, even without a replacement.",
+          "wrong": "Not quite. Misrepresenting policy terms or benefits.",
+          "facts": [
+            "V4-01"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "V4-01a"
     },

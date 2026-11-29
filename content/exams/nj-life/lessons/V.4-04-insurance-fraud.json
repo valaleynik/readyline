@@ -120,12 +120,40 @@
       ]
     },
     {
-      "type": "check",
-      "item": "V4-63a"
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A man collecting disability benefits goes back to work and hides it from the insurer. Under the Fraud Prevention Act, that's:",
+          "options": [
+            "A violation: concealing an event that affects a benefit",
+            "Fine, he wasn't asked"
+          ],
+          "answer": 0,
+          "right": "Right. Concealing an event affecting the right to a benefit.",
+          "wrong": "Not quite. Knowingly failing to disclose an event that affects a benefit is a violation.",
+          "facts": [
+            "V4-62"
+          ]
+        },
+        {
+          "question": "Maya reports suspected fraud in good faith. The client sues her for libel. She's:",
+          "options": [
+            "Protected from civil liability",
+            "Liable if she's wrong"
+          ],
+          "answer": 0,
+          "right": "Right. Good faith and no malice protect her.",
+          "wrong": "Not quite. Good-faith reports without malice are protected.",
+          "facts": [
+            "V4-65"
+          ]
+        }
+      ]
     },
     {
       "type": "check",
-      "item": "V4-64a"
+      "item": "V4-63a"
     },
     {
       "type": "wrapup",

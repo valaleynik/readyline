@@ -4,7 +4,7 @@
   "topic": "V.4",
   "order": 3,
   "title": "Claims handling and complaint records",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V4-10",
     "V4-11",
@@ -21,6 +21,35 @@
       "paragraphs": [
         "Insurers are judged on patterns, and they have to keep a paper trail of complaints."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "I want my complaint on record. Is a phone call enough?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Put it in writing."
+        }
+      ],
+      "ask": {
+        "question": "For an insurer's complaint record, a complaint is:",
+        "options": [
+          "Any written communication primarily expressing a grievance",
+          "Any phone call",
+          "Only a complaint filed with the state"
+        ],
+        "answer": 0,
+        "right": "Right. It must be written.",
+        "wrong": "Not quite. A written communication primarily expressing a grievance.",
+        "facts": [
+          "V4-14"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -68,6 +97,59 @@
           "wrong": "Not quite. The producer's name isn't required.",
           "facts": [
             "V4-15"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V4-14a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Oral complaints don't count for this record. It must be written."
+        },
+        {
+          "option": 1,
+          "tag": "Too narrow",
+          "why": "It doesn't have to be filed with the Department."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong thing",
+          "why": "A request for information isn't a grievance."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer makes one claim-handling mistake. Is that, by itself, an unfair claim settlement practice?",
+          "options": [
+            "No, it must be frequent enough to show a general business practice",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Frequency matters.",
+          "wrong": "Not quite. It must happen often enough to indicate a general business practice.",
+          "facts": [
+            "V4-10"
+          ]
+        },
+        {
+          "question": "An insurer routinely denies claims without looking into them. That's:",
+          "options": [
+            "An unfair claim settlement practice",
+            "Allowed if the denial is in writing"
+          ],
+          "answer": 0,
+          "right": "Right. Refusing without a reasonable investigation.",
+          "wrong": "Not quite. Refusing claims without a reasonable investigation is unfair.",
+          "facts": [
+            "V4-11"
           ]
         }
       ]

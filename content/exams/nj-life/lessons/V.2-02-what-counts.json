@@ -4,7 +4,7 @@
   "topic": "V.2",
   "order": 2,
   "title": "What counts as life insurance, or an annuity",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V2-04",
     "V2-05"
@@ -17,6 +17,34 @@
       "paragraphs": [
         "Policies often bundle extras. New Jersey decides how to classify them by what the contract mainly is."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "My life policy has a disability waiver. Is that a health policy hiding inside?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "No. New Jersey counts it as part of the life insurance."
+        }
+      ],
+      "ask": {
+        "question": "A disability waiver-type provision added to a life policy is:",
+        "options": [
+          "Part of the life insurance",
+          "Separate health insurance"
+        ],
+        "answer": 0,
+        "right": "Right. Life insurance includes disability waiver-type provisions.",
+        "wrong": "Not quite. It's included in the definition of life insurance.",
+        "facts": [
+          "V2-04"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -63,12 +91,29 @@
       ]
     },
     {
-      "type": "check",
-      "item": "V2-04a"
+      "type": "traps",
+      "item": "V2-05a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "A small, incidental death benefit doesn't turn it into life insurance."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong line",
+          "why": "Lifetime payments aren't health insurance."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "No double filing. Incidental extras don't change what it is."
+        }
+      ]
     },
     {
       "type": "check",
-      "item": "V2-05a"
+      "item": "V2-04a"
     },
     {
       "type": "wrapup",

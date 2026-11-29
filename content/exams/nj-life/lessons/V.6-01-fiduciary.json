@@ -18,7 +18,8 @@
     "$400",
     "Monday",
     "two",
-    "15"
+    "15",
+    "30 days"
   ],
   "blocks": [
     {
@@ -133,6 +134,39 @@
           "value": "10 days",
           "label": "Confirm a change in writing",
           "fact": "V6-07"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Andre receives the $400 return premium on a Monday, with no holidays. He must pay or credit it by:",
+          "options": [
+            "The following Monday",
+            "Within 30 days",
+            "At renewal"
+          ],
+          "answer": 0,
+          "right": "Right. Five business days.",
+          "wrong": "Not quite. Within five business days: the following Monday.",
+          "facts": [
+            "V6-04"
+          ]
+        },
+        {
+          "question": "A client asks Andre in writing to hold her new policy at his office for a month while she travels. Allowed?",
+          "options": [
+            "Yes, with her written agreement",
+            "No, 10 days is absolute"
+          ],
+          "answer": 0,
+          "right": "Right. A longer retention is fine if the insured agrees in writing.",
+          "wrong": "Not quite. The 10 days can be extended if the insured agrees in writing.",
+          "facts": [
+            "V6-05"
+          ]
         }
       ]
     },

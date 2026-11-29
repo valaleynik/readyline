@@ -145,6 +145,38 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A candidate is caught using hidden notes during the licensing exam. Besides failing, it's:",
+          "options": [
+            "A ground for action against the license",
+            "Only a testing-center matter"
+          ],
+          "answer": 0,
+          "right": "Right. Improper use of notes is a listed ground.",
+          "wrong": "Not quite. It's a ground for license action.",
+          "facts": [
+            "V3-32"
+          ]
+        },
+        {
+          "question": "Greg is fined by another state's insurance department. He must report it to New Jersey:",
+          "options": [
+            "Within 30 days of final disposition",
+            "At his next renewal"
+          ],
+          "answer": 0,
+          "right": "Right. 30 days from final disposition.",
+          "wrong": "Not quite. Within 30 days of final disposition.",
+          "facts": [
+            "V3-41"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "V3-34a"
     },

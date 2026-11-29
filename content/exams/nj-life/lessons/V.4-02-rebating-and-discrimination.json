@@ -155,6 +155,38 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Two applicants share a class and life expectancy. One is charged more for no actuarial reason. That's:",
+          "options": [
+            "Unfair discrimination",
+            "Underwriting judgment"
+          ],
+          "answer": 0,
+          "right": "Right. Same class, equal life expectancy, different rates.",
+          "wrong": "Not quite. That's unfair discrimination.",
+          "facts": [
+            "V4-05"
+          ]
+        },
+        {
+          "question": "Theo offers a prospect a gift card if she promises not to buy from a competitor. That's:",
+          "options": [
+            "Prohibited",
+            "Allowed if she doesn't buy anything"
+          ],
+          "answer": 0,
+          "right": "Right. Nothing of value for agreeing not to buy elsewhere.",
+          "wrong": "Not quite. A producer may not give anything of value for that agreement.",
+          "facts": [
+            "V4-41"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "V4-06a"
     },

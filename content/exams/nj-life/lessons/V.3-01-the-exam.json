@@ -4,7 +4,7 @@
   "topic": "V.3",
   "order": 1,
   "title": "The exam you're studying for",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V3-02",
     "V3-03",
@@ -20,6 +20,35 @@
       "paragraphs": [
         "Yes, the exam asks about itself. Here's what New Jersey law says about it."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A student's question",
+      "lines": [
+        {
+          "who": "Student",
+          "text": "My cousin is licensed in Pennsylvania. Does she have to take this exam too?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "This requirement is for resident individuals, unless exempt."
+        }
+      ],
+      "ask": {
+        "question": "Who must pass New Jersey's written exam?",
+        "options": [
+          "Resident individual applicants, unless exempt",
+          "Every applicant, everywhere",
+          "Only business entities"
+        ],
+        "answer": 0,
+        "right": "Right. Resident individuals who aren't exempt.",
+        "wrong": "Not quite. It's resident individual applicants, unless exempt.",
+        "facts": [
+          "V3-02"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -67,6 +96,46 @@
           "wrong": "Not quite. Securities rules aren't on the list.",
           "facts": [
             "V3-03"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too broad",
+          "why": "Not every applicant. It's resident individuals who aren't exempt."
+        },
+        {
+          "option": 2,
+          "tag": "Too narrow",
+          "why": "It's not just one line."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong applicant",
+          "why": "Business entities aren't the ones who sit the exam."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "You cancel your exam appointment and ask for your fee back. It's:",
+          "options": [
+            "Not refunded",
+            "Refunded minus a charge"
+          ],
+          "answer": 0,
+          "right": "Right. The exam fee is nonrefundable.",
+          "wrong": "Not quite. The fee is nonrefundable.",
+          "facts": [
+            "V3-04"
           ]
         }
       ]

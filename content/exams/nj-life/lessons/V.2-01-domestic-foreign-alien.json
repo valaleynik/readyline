@@ -4,7 +4,7 @@
   "topic": "V.2",
   "order": 1,
   "title": "Domestic, foreign, alien",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V2-01",
     "V2-02",
@@ -18,6 +18,36 @@
       "paragraphs": [
         "An insurer's label depends on where it was formed, not where its office is or where it sells."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "My insurer's big office is right here in Newark. So it's a New Jersey company, right?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Not necessarily. It depends where it was formed."
+        }
+      ],
+      "ask": {
+        "question": "What decides whether an insurer is domestic, foreign or alien?",
+        "options": [
+          "Where it was formed",
+          "Where its biggest office is",
+          "Where it sells most"
+        ],
+        "answer": 0,
+        "right": "Right. The law it was formed under.",
+        "wrong": "Not quite. It's the law the insurer was formed under.",
+        "facts": [
+          "V2-01",
+          "V2-02"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -77,6 +107,59 @@
           "wrong": "Not quite. Formed under New Jersey law means domestic.",
           "facts": [
             "V2-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V2-01a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Selling in another state doesn't make it foreign here. It was formed in New Jersey."
+        },
+        {
+          "option": 1,
+          "tag": "Wrong word",
+          "why": "Alien means formed outside the U.S."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong idea",
+          "why": "Domestic, foreign and alien are about formation, not authorization."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer formed in Texas moves its home office to Newark. In New Jersey it is:",
+          "options": [
+            "Foreign: it was formed in Texas",
+            "Domestic: its office is here"
+          ],
+          "answer": 0,
+          "right": "Right. Formation, not office location.",
+          "wrong": "Not quite. It was formed under Texas law, so it's foreign.",
+          "facts": [
+            "V2-02"
+          ]
+        },
+        {
+          "question": "An insurer formed in Bermuda sells in New Jersey. It is:",
+          "options": [
+            "Alien",
+            "Foreign"
+          ],
+          "answer": 0,
+          "right": "Right. Formed outside the United States.",
+          "wrong": "Not quite. Formed outside the U.S. means alien.",
+          "facts": [
+            "V2-03"
           ]
         }
       ]

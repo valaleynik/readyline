@@ -4,14 +4,18 @@
   "topic": "V.1",
   "order": 1,
   "title": "Who's allowed to do business here",
-  "length": "short",
+  "length": "long",
   "facts": [
     "V1-01",
     "V1-02",
     "V1-03",
     "V2-06"
   ],
-  "storyNumbers": [],
+  "storyNumbers": [
+    "March 31",
+    "May 15",
+    "30 days"
+  ],
   "blocks": [
     {
       "type": "story",
@@ -19,6 +23,35 @@
       "paragraphs": [
         "Before an insurer or a producer can do anything in New Jersey, the commissioner has to say yes. Two documents prove it."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "An insurer I found online isn't approved in New Jersey, but it's legit in its home state. Can it insure me here?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Not unless New Jersey authorizes it."
+        }
+      ],
+      "ask": {
+        "question": "An insurer without a current New Jersey certificate of authority is:",
+        "options": [
+          "Unauthorized",
+          "Authorized if licensed in its home state",
+          "Domestic"
+        ],
+        "answer": 0,
+        "right": "Right. No certificate of authority, unauthorized.",
+        "wrong": "Not quite. Without a current certificate of authority from the commissioner, it's unauthorized.",
+        "facts": [
+          "V1-01"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -63,6 +96,60 @@
           "wrong": "Not quite. Insurers get a certificate of authority; people get licenses.",
           "facts": [
             "V2-06"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V1-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Collecting premiums is transacting insurance, even without selling."
+        },
+        {
+          "option": 1,
+          "tag": "Wrong state",
+          "why": "Home-state licensing doesn't authorize business in New Jersey."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "The rule covers all insurance, not just life."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer's first quarter ends March 31. Its quarterly statement is due within:",
+          "options": [
+            "45 days, by May 15",
+            "30 days",
+            "By March 1 next year"
+          ],
+          "answer": 0,
+          "right": "Right. Within 45 days after each quarter.",
+          "wrong": "Not quite. Quarterly statements are due within 45 days after the quarter.",
+          "facts": [
+            "V1-03"
+          ]
+        },
+        {
+          "question": "An unlicensed courier only hands policies to New Jersey buyers for an insurer. Is delivering a policy transacting insurance?",
+          "options": [
+            "Yes, delivering a policy requires authorization",
+            "No, he doesn't sell"
+          ],
+          "answer": 0,
+          "right": "Right. Delivering a policy is on the list.",
+          "wrong": "Not quite. Delivering a policy is transacting insurance.",
+          "facts": [
+            "V1-02"
           ]
         }
       ]

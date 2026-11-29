@@ -142,6 +142,39 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "The aunt's unlicensed assistant starts negotiating policy terms with clients. Allowed?",
+          "options": [
+            "No, negotiating requires a license for that line",
+            "Yes, if supervised"
+          ],
+          "answer": 0,
+          "right": "Right. Selling, soliciting or negotiating all require a license.",
+          "wrong": "Not quite. No one may negotiate insurance without a license for that line.",
+          "facts": [
+            "V3-01"
+          ]
+        },
+        {
+          "question": "Along with his application, Jordan must submit:",
+          "options": [
+            "Fingerprints and written consent to a background check",
+            "A credit report",
+            "A character affidavit"
+          ],
+          "answer": 0,
+          "right": "Right. Fingerprints and consent.",
+          "wrong": "Not quite. Fingerprints and written consent to a criminal history background check.",
+          "facts": [
+            "V3-11"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "V3-07b"
     },

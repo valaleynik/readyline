@@ -19,7 +19,8 @@
     "$100",
     "$200",
     "90",
-    "$300"
+    "$300",
+    "13 months"
   ],
   "blocks": [
     {
@@ -149,6 +150,38 @@
           ],
           "answer": 0,
           "right": "Right. Military service or another extenuating circumstance qualifies.",
+          "wrong": "Not quite. He may request a waiver of renewal procedures.",
+          "facts": [
+            "V3-18"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Rachel's colleague missed his renewal 13 months ago. Can he use the 12-month reinstatement without the exam?",
+          "options": [
+            "No, he's past 12 months",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The window is 12 months from the due date.",
+          "wrong": "Not quite. Reinstatement without the exam is within 12 months of the due date.",
+          "facts": [
+            "V3-16"
+          ]
+        },
+        {
+          "question": "A producer on long-term medical disability can't complete renewal. He can:",
+          "options": [
+            "Request a waiver of renewal procedures",
+            "Only let it lapse"
+          ],
+          "answer": 0,
+          "right": "Right. Extenuating circumstances like long-term medical disability qualify.",
           "wrong": "Not quite. He may request a waiver of renewal procedures.",
           "facts": [
             "V3-18"

@@ -16,7 +16,8 @@
   ],
   "storyNumbers": [
     "60",
-    "120"
+    "120",
+    "100 days"
   ],
   "blocks": [
     {
@@ -124,6 +125,64 @@
           "value": "30 days",
           "label": "Moving out: file address change and certification",
           "fact": "V3-23"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Kim's home state won't license New Jersey residents on the same basis. Can New Jersey grant her a nonresident license?",
+          "options": [
+            "No",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. New Jersey requires reciprocity.",
+          "wrong": "Not quite. It's granted only if her home state licenses New Jersey residents on the same basis.",
+          "facts": [
+            "V3-21"
+          ]
+        },
+        {
+          "question": "A client sues Kim in New Jersey. Who receives the legal papers for her?",
+          "options": [
+            "The New Jersey commissioner",
+            "Her home-state regulator"
+          ],
+          "answer": 0,
+          "right": "Right. A licensed nonresident is deemed to appoint the commissioner.",
+          "wrong": "Not quite. The commissioner is deemed her agent to receive service of process.",
+          "facts": [
+            "V3-22"
+          ]
+        },
+        {
+          "question": "Kim's Ohio license was cancelled 100 days ago, in good standing. Is she exempt from New Jersey's exam for those lines?",
+          "options": [
+            "No, the window is 90 days after cancellation",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. 100 days is too late.",
+          "wrong": "Not quite. She'd need to apply within 90 days of cancellation.",
+          "facts": [
+            "V3-24"
+          ]
+        },
+        {
+          "question": "A New Jersey producer moving to Delaware files the change of address and certification. What fee does he pay?",
+          "options": [
+            "None",
+            "A new license fee"
+          ],
+          "answer": 0,
+          "right": "Right. No fee or application.",
+          "wrong": "Not quite. No fee or application is required.",
+          "facts": [
+            "V3-23"
+          ]
         }
       ]
     },
