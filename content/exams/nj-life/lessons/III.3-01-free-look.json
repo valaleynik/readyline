@@ -25,7 +25,8 @@
     "June 20",
     "$900",
     "$40",
-    "$940"
+    "$940",
+    "day 5"
   ],
   "blocks": [
     {
@@ -187,6 +188,51 @@
           "value": "$10",
           "label": "Most an insurer may charge for policy data",
           "fact": "III3-12"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Jamal's employer also gives him group life coverage. Does the 10-day individual free look apply to it?",
+          "options": [
+            "No, group life is excluded",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Group life is excluded.",
+          "wrong": "Not quite. Group life insurance is excluded from the individual free look requirement.",
+          "facts": [
+            "III3-05"
+          ]
+        },
+        {
+          "question": "Jamal calls his producer on day 5 and says 'cancel it.' Is that enough?",
+          "options": [
+            "No, he must return the policy with a written request",
+            "Yes, a call is enough"
+          ],
+          "answer": 0,
+          "right": "Right. Mail or surrender the policy with a written request.",
+          "wrong": "Not quite. He returns the policy to the insurer with a written cancellation request.",
+          "facts": [
+            "III3-04"
+          ]
+        },
+        {
+          "question": "Jamal's mother bought a directly solicited annuity and cancels in the free look. She gets back:",
+          "options": [
+            "The account value, including fees and charges",
+            "Her premium minus fees"
+          ],
+          "answer": 0,
+          "right": "Right. Account value, fees and charges included.",
+          "wrong": "Not quite. A refund of the account value, including fees and charges.",
+          "facts": [
+            "III3-06"
+          ]
         }
       ]
     },

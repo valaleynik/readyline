@@ -156,6 +156,38 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Why might replacing Frank's 22-year-old policy cost him more than it looks?",
+          "options": [
+            "He may pay the selling and issuing costs all over again",
+            "His old death benefit shrinks when he applies"
+          ],
+          "answer": 0,
+          "right": "Right. Early premiums went to those costs once already.",
+          "wrong": "Not quite. Selling and issuing costs paid on the old policy may be paid again on a new one.",
+          "facts": [
+            "III1-21"
+          ]
+        },
+        {
+          "question": "Frank's new policy arrives and he's happy with it. Can he cancel the old one now?",
+          "options": [
+            "Yes, the new policy has been received",
+            "No, never"
+          ],
+          "answer": 0,
+          "right": "Right. Received is the trigger.",
+          "wrong": "Not quite. Once the new policy has been received, it's safe to cancel.",
+          "facts": [
+            "III1-20"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "III1-30a"
     },

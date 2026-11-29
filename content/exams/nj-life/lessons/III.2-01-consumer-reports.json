@@ -19,7 +19,10 @@
     "10",
     "30",
     "45",
-    "90"
+    "90",
+    "Monday",
+    "Thursday",
+    "75 days"
   ],
   "blocks": [
     {
@@ -142,6 +145,52 @@
           "value": "60 days",
           "label": "To request a free copy after adverse action",
           "fact": "III2-06"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "The insurer first requests Elena's investigative report on a Monday. The written disclosure must go out by:",
+          "options": [
+            "Thursday, within 3 days",
+            "The following Monday",
+            "Within 30 days"
+          ],
+          "answer": 0,
+          "right": "Right. No later than 3 days after it's first requested.",
+          "wrong": "Not quite. Within 3 days: Thursday.",
+          "facts": [
+            "III2-01"
+          ]
+        },
+        {
+          "question": "The insurer declines Elena partly because of the report. Must it notify her of the adverse action?",
+          "options": [
+            "Yes, even if the report was only part of the reason",
+            "Only if it was the sole reason"
+          ],
+          "answer": 0,
+          "right": "Right. In whole or in part.",
+          "wrong": "Not quite. Adverse action based in whole or part on a report requires notice.",
+          "facts": [
+            "III2-04"
+          ]
+        },
+        {
+          "question": "Elena asks for her free copy 75 days after the notice. Is she inside the free-copy window?",
+          "options": [
+            "No, it's 60 days",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The notice describes a 60-day period.",
+          "wrong": "Not quite. The free-copy request period is 60 days.",
+          "facts": [
+            "III2-06"
+          ]
         }
       ]
     },

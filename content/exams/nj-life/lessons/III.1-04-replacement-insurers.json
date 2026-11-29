@@ -4,7 +4,7 @@
   "topic": "III.1",
   "order": 4,
   "title": "Replacing a policy: what the insurers owe you",
-  "length": "short",
+  "length": "long",
   "facts": [
     "III1-34",
     "III1-35",
@@ -21,6 +21,35 @@
       "paragraphs": [
         "Once a replacement application is in, both insurers have jobs, and the new owner gets extra protection."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "My old insurer just sent me a letter about my policy's values. Why?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Because you're replacing it. They're required to tell you."
+        }
+      ],
+      "ask": {
+        "question": "After getting replacement notice, the existing insurer must tell the owner in writing, within five business days, about:",
+        "options": [
+          "The right to information on the existing policy's values",
+          "Keeping up premiums",
+          "The new policy's free look"
+        ],
+        "answer": 0,
+        "right": "Right. The right to see the old policy's values.",
+        "wrong": "Not quite. The right to receive information on the existing policy's values.",
+        "facts": [
+          "III1-37"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -72,6 +101,60 @@
           "answer": 0,
           "right": "Right. Same or affiliated insurer: time already served counts.",
           "wrong": "Not quite. The same or an affiliated insurer must credit the time already elapsed.",
+          "facts": [
+            "III1-36"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "III1-37a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Wrong recipient",
+          "why": "The duty is to the owner, not the replacing insurer."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds helpful",
+          "why": "It's not about premiums. It's the right to see the old policy's values."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "Wrong deadline and wrong topic. Five business days, about the existing values."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "The new insurer receives a completed replacement application on a Monday, with no holidays that week or the next. It must notify the existing insurer by:",
+          "options": [
+            "The following Monday",
+            "That Friday",
+            "30 days later"
+          ],
+          "answer": 0,
+          "right": "Right. Five business days.",
+          "wrong": "Not quite. Within five business days: the following Monday.",
+          "facts": [
+            "III1-34"
+          ]
+        },
+        {
+          "question": "Frank replaces his policy with one from an unrelated insurer. Does the rule crediting time already served apply?",
+          "options": [
+            "No, it's for the same or an affiliated insurer",
+            "Yes, always"
+          ],
+          "answer": 0,
+          "right": "Right. That rule covers the same or affiliated insurers.",
+          "wrong": "Not quite. It applies when the replacing insurer is the same as or affiliated with the existing one.",
           "facts": [
             "III1-36"
           ]

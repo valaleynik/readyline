@@ -141,6 +141,51 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Nadia notices Marcus misspelled his employer's name in an answer. Can she correct it herself?",
+          "options": [
+            "No, not without his written consent",
+            "Yes, spelling isn't a real change"
+          ],
+          "answer": 0,
+          "right": "Right. Any alteration by someone else needs his written consent.",
+          "wrong": "Not quite. No one but the applicant may alter it without written consent, spelling included.",
+          "facts": [
+            "III1-01"
+          ]
+        },
+        {
+          "question": "A different applicant said he'd never smoked. He had, and the insurer would have declined him. He dies in the contestable period. Can the false answer bar recovery?",
+          "options": [
+            "Yes, it materially affected acceptance of the risk",
+            "No, never"
+          ],
+          "answer": 0,
+          "right": "Right. Material misstatements can bar recovery.",
+          "wrong": "Not quite. A false statement bars recovery if it materially affected acceptance of the risk.",
+          "facts": [
+            "III1-03"
+          ]
+        },
+        {
+          "question": "The insurer kept Marcus's original application in its files but never attached a copy to the policy. In a lawsuit, it's:",
+          "options": [
+            "Not admissible as evidence",
+            "Admissible, since the insurer has the original"
+          ],
+          "answer": 0,
+          "right": "Right. Only an application attached to or endorsed on the policy at issue counts.",
+          "wrong": "Not quite. It's admissible only if a copy was attached or endorsed when issued.",
+          "facts": [
+            "III1-04"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "III1-03a"
     },

@@ -4,7 +4,7 @@
   "topic": "III.2",
   "order": 2,
   "title": "What can and can't change your rate",
-  "length": "short",
+  "length": "long",
   "facts": [
     "III2-20",
     "III2-21",
@@ -20,6 +20,35 @@
       "paragraphs": [
         "Underwriting sorts people into risk classes. New Jersey says which differences are fair game and which aren't."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "I'm blind. Can an insurer charge me more just for that?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Not just for that. It needs a real basis."
+        }
+      ],
+      "ask": {
+        "question": "Rating someone higher solely because of blindness is unfair discrimination unless:",
+        "options": [
+          "It's based on sound actuarial principles or actual or reasonably expected experience",
+          "The insurer discloses it",
+          "The applicant agrees"
+        ],
+        "answer": 0,
+        "right": "Right. It needs an actuarial or experience basis.",
+        "wrong": "Not quite. Unless based on sound actuarial principles or actual or reasonably anticipated experience.",
+        "facts": [
+          "III2-30"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -94,12 +123,61 @@
       ]
     },
     {
-      "type": "check",
-      "item": "III2-20a"
+      "type": "traps",
+      "item": "III2-21a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Myth",
+          "why": "Agents can't negotiate a different rate within the same class."
+        },
+        {
+          "option": 1,
+          "tag": "Too strict",
+          "why": "Not everyone pays the same: different risk classes can be rated differently."
+        },
+        {
+          "option": 2,
+          "tag": "Sounds fair",
+          "why": "Disclosure doesn't fix unfair discrimination within a class."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "An insurer charges smokers more than nonsmokers of the same age. Is that unfair discrimination?",
+          "options": [
+            "No, they're different risk classes",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Rating different risk classes differently is allowed.",
+          "wrong": "Not quite. Different risk classes may be rated differently.",
+          "facts": [
+            "III2-21"
+          ]
+        },
+        {
+          "question": "A smoker is reclassified as a nonsmoker. Which underwriting rules apply?",
+          "options": [
+            "The insurer's rules at the time of reclassification",
+            "The rules from the original issue date"
+          ],
+          "answer": 0,
+          "right": "Right. The rules in effect at that time.",
+          "wrong": "Not quite. It's based on the insurer's underwriting rules at the time.",
+          "facts": [
+            "III2-40"
+          ]
+        }
+      ]
     },
     {
       "type": "check",
-      "item": "III2-21a"
+      "item": "III2-20a"
     },
     {
       "type": "wrapup",

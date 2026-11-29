@@ -4,7 +4,7 @@
   "topic": "III.1",
   "order": 2,
   "title": "When a teenager can sign",
-  "length": "short",
+  "length": "long",
   "facts": [
     "III1-06",
     "III1-07"
@@ -15,7 +15,10 @@
     "$1,500",
     "$3,000",
     "14",
-    "18"
+    "18",
+    "15",
+    "$500",
+    "$5,000"
   ],
   "blocks": [
     {
@@ -24,6 +27,35 @@
       "paragraphs": [
         "Minors usually can't sign binding contracts. New Jersey makes an exception for insurance, starting at a specific age."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Leo's question",
+      "lines": [
+        {
+          "who": "Leo",
+          "text": "I'm 15. Can I buy a policy on my little sister?"
+        },
+        {
+          "who": "You, the family's producer",
+          "me": true,
+          "text": "Maybe. It depends on one thing besides your age."
+        }
+      ],
+      "ask": {
+        "question": "At 15, Leo may contract for insurance on his own life, or on:",
+        "options": [
+          "Someone he has an insurable interest in",
+          "Anyone he chooses",
+          "Only his parents"
+        ],
+        "answer": 0,
+        "right": "Right. Same insurable interest rule as anyone.",
+        "wrong": "Not quite. On his own life or someone in whom he has an insurable interest.",
+        "facts": [
+          "III1-06"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -84,12 +116,61 @@
       ]
     },
     {
-      "type": "check",
-      "item": "III1-06a"
+      "type": "traps",
+      "item": "III1-07a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too low",
+          "why": "$500 is too low. The limit is $2,000 a year."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Half the real number. It's $2,000 a year."
+        },
+        {
+          "option": 3,
+          "tag": "Too high",
+          "why": "$5,000 is too much. The limit is $2,000."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "At 15, can Leo buy an annuity on his own life?",
+          "options": [
+            "Yes, annuities are included",
+            "No, only life insurance"
+          ],
+          "answer": 0,
+          "right": "Right. Insurance or annuities.",
+          "wrong": "Not quite. A minor 15 or older may contract for insurance or annuities.",
+          "facts": [
+            "III1-06"
+          ]
+        },
+        {
+          "question": "Ava, 17, has a court-appointed guardian. Does her $2,000-a-year receipt rule apply?",
+          "options": [
+            "No, it applies only when no guardian has been appointed",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The rule assumes no guardian.",
+          "wrong": "Not quite. It applies if no guardian has been appointed.",
+          "facts": [
+            "III1-07"
+          ]
+        }
+      ]
     },
     {
       "type": "check",
-      "item": "III1-07a"
+      "item": "III1-06a"
     },
     {
       "type": "wrapup",

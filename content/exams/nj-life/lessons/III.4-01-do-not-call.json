@@ -29,7 +29,10 @@
     "20 months",
     "six years",
     "4 months",
-    "11 a.m."
+    "11 a.m.",
+    "9:15 p.m.",
+    "8:15 p.m.",
+    "30 days"
   ],
   "blocks": [
     {
@@ -177,6 +180,65 @@
           "value": "10 business days",
           "label": "Longest time to honor a do-not-call request",
           "fact": "III4-16"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A client says 'stop calling me.' The agency's latest deadline to honor it is:",
+          "options": [
+            "10 business days",
+            "30 days",
+            "Next quarter"
+          ],
+          "answer": 0,
+          "right": "Right. A reasonable time, not more than 10 business days.",
+          "wrong": "Not quite. Not more than 10 business days.",
+          "facts": [
+            "III4-16"
+          ]
+        },
+        {
+          "question": "A registered prospect signed a form agreeing to receive Jess's calls. Can she call?",
+          "options": [
+            "Yes, express written agreement allows it",
+            "No, the registry wins"
+          ],
+          "answer": 0,
+          "right": "Right. Express written agreement.",
+          "wrong": "Not quite. Express written agreement permits the call.",
+          "facts": [
+            "III4-03"
+          ]
+        },
+        {
+          "question": "A prospect emails Jess: 'Please call me tomorrow about a policy.' Is that call a telephone solicitation under the rules?",
+          "options": [
+            "No, it's by prior express invitation",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. A call with prior express invitation or permission isn't a solicitation.",
+          "wrong": "Not quite. Calls with prior express invitation or permission aren't telephone solicitations.",
+          "facts": [
+            "III4-13"
+          ]
+        },
+        {
+          "question": "Jess wants to call a Chicago prospect at 9:15 p.m. her time in Newark, which is 8:15 p.m. in Chicago. Allowed?",
+          "options": [
+            "Yes, it's before 9 p.m. where the prospect is",
+            "No, it's after 9 p.m. for Jess"
+          ],
+          "answer": 0,
+          "right": "Right. The called person's clock counts.",
+          "wrong": "Not quite. It's 8:15 p.m. where the prospect is, so it's inside the window.",
+          "facts": [
+            "III4-11"
+          ]
         }
       ]
     },
