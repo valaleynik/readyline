@@ -1,0 +1,165 @@
+{
+  "id": "V.3-07-losing-a-license",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 7,
+  "title": "How a license gets taken away",
+  "length": "long",
+  "facts": [
+    "V3-32",
+    "V3-33",
+    "V3-34",
+    "V3-35",
+    "V3-36",
+    "V3-37",
+    "V3-38",
+    "V3-41",
+    "V3-42"
+  ],
+  "storyNumbers": [
+    "10",
+    "60",
+    "90"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "How a license gets taken away",
+      "paragraphs": [
+        "Greg, a producer, was indicted last week on a charge unrelated to insurance. He figures it's personal and none of the commissioner's business."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Greg's plan",
+      "lines": [
+        {
+          "who": "Greg",
+          "text": "I'll tell them if I'm convicted. No point before that."
+        },
+        {
+          "who": "You, his agency's compliance lead",
+          "me": true,
+          "text": "The clock already started."
+        }
+      ],
+      "ask": {
+        "question": "Greg must notify the commissioner of the indictment within:",
+        "options": [
+          "30 days",
+          "Only if convicted",
+          "90 days"
+        ],
+        "answer": 0,
+        "right": "Right. Failing to notify within 30 days of a conviction, indictment or formal charges is itself a ground for action.",
+        "wrong": "Not quite. 30 days from the indictment.",
+        "facts": [
+          "V3-35"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Grounds for action",
+      "paragraphs": [
+        "Grounds for license action include:",
+        "Improperly using notes or reference material on the licensing exam.",
+        "Conviction of a felony or a crime of the fourth degree or higher.",
+        "Failing to comply with a court or administrative order for child support.",
+        "Failing to notify the commissioner within 30 days of a conviction, indictment or formal criminal charges."
+      ],
+      "facts": [
+        "V3-32",
+        "V3-33",
+        "V3-34",
+        "V3-35"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-33a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too narrow",
+          "why": "It's not only first-degree crimes. Fourth degree or higher counts."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Still too narrow. Any felony or crime of the fourth degree or higher."
+        },
+        {
+          "option": 2,
+          "tag": "Too broad",
+          "why": "A disorderly persons offense isn't on the list."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "What reports must include, and what you can't escape",
+      "paragraphs": [
+        "A report of a criminal prosecution includes the initial complaint, the order from the hearing and other relevant legal documents.",
+        "Administrative action in another state, or by another New Jersey agency, is reported within 30 days of final disposition.",
+        "Surrendering or letting a license lapse doesn't stop the commissioner's enforcement over someone under investigation.",
+        "When a license is denied or not renewed, the commissioner gives the reason in writing, and the applicant may demand a hearing."
+      ],
+      "facts": [
+        "V3-42",
+        "V3-41",
+        "V3-38",
+        "V3-36"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · The agency's exposure",
+      "cases": [
+        {
+          "question": "Greg's managers knew he was misusing premiums and didn't report or fix it. The agency's license:",
+          "options": [
+            "May be suspended, revoked or refused",
+            "Is unaffected"
+          ],
+          "answer": 0,
+          "right": "Right. Partners, officers or managers who knew or should have known.",
+          "wrong": "Not quite. The entity's license is at risk when managers knew and didn't report or correct.",
+          "facts": [
+            "V3-37"
+          ]
+        },
+        {
+          "question": "Greg surrenders his license to end the investigation. It:",
+          "options": [
+            "Doesn't stop the commissioner",
+            "Ends the matter"
+          ],
+          "answer": 0,
+          "right": "Right. Enforcement authority continues.",
+          "wrong": "Not quite. The commissioner keeps enforcement authority.",
+          "facts": [
+            "V3-38"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-34a"
+    },
+    {
+      "type": "check",
+      "item": "V3-36a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Greg, report the indictment now, with the complaint. Missing the 30 days is its own violation."
+      },
+      "client": "New Jersey can discipline producers for crimes, unpaid child support, or cheating on the exam, and it requires them to report charges quickly."
+    }
+  ]
+}

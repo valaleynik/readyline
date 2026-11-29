@@ -1,0 +1,89 @@
+{
+  "id": "V.3-06-temporary-licenses",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 6,
+  "title": "Temporary licenses",
+  "length": "short",
+  "facts": [
+    "V3-28",
+    "V3-29",
+    "V3-30",
+    "V3-31"
+  ],
+  "storyNumbers": [
+    "April 1",
+    "September 28"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Temporary licenses",
+      "paragraphs": [
+        "When a producer dies, becomes disabled or is called to military service, clients still need service. A temporary license bridges the gap."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "180 days, no exam",
+      "paragraphs": [
+        "A temporary producer license can be issued without an exam, for no more than 180 days.",
+        "It can go to the surviving spouse or court-appointed personal representative of a producer who dies or becomes disabled, or to the designee of a producer entering active military service.",
+        "The commissioner may require a sponsor: a licensed producer or insurer who assumes responsibility for the temporary licensee's acts."
+      ],
+      "facts": [
+        "V3-28",
+        "V3-29",
+        "V3-30",
+        "V3-31"
+      ]
+    },
+    {
+      "type": "predict",
+      "title": "A temporary license is issued April 1.",
+      "question": "The latest it can last:",
+      "options": [
+        "September 28",
+        "April 1 next year",
+        "July 1"
+      ],
+      "answer": 0,
+      "right": "Right. 180 days from April 1.",
+      "wrong": "Not quite. 180 days from April 1 is September 28.",
+      "facts": [
+        "V3-28"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "Who can serve as a temporary licensee's sponsor?",
+          "options": [
+            "A licensed producer or insurer",
+            "A family member",
+            "An attorney"
+          ],
+          "answer": 0,
+          "right": "Right. And it assumes responsibility for the licensee's acts.",
+          "wrong": "Not quite. A licensed producer or insurer.",
+          "facts": [
+            "V3-31"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-28b"
+    },
+    {
+      "type": "check",
+      "item": "V3-29a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If something happens to your producer, a temporary license lets the business keep serving you for up to 180 days."
+    }
+  ]
+}

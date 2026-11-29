@@ -1,0 +1,148 @@
+{
+  "id": "V.3-05-nonresidents-and-moving",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 5,
+  "title": "Licenses across state lines",
+  "length": "long",
+  "facts": [
+    "V3-20",
+    "V3-21",
+    "V3-22",
+    "V3-23",
+    "V3-24",
+    "V3-25",
+    "V3-26"
+  ],
+  "storyNumbers": [
+    "60",
+    "120"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Licenses across state lines",
+      "paragraphs": [
+        "Kim is a licensed producer in Pennsylvania who wants New Jersey clients too. Later, she may move to New Jersey for good."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Selling across the river",
+      "lines": [
+        {
+          "who": "Kim",
+          "text": "Do I have to take New Jersey's exam to sell there?"
+        },
+        {
+          "who": "You, her mentor",
+          "me": true,
+          "text": "Not for a nonresident license."
+        }
+      ],
+      "ask": {
+        "question": "What does Kim need for a New Jersey nonresident license?",
+        "options": [
+          "A resident license in good standing at home",
+          "New Jersey's exam",
+          "Two years of experience"
+        ],
+        "answer": 0,
+        "right": "Right. Current resident license in good standing in her home state.",
+        "wrong": "Not quite. She needs to be currently licensed as a resident in good standing in her home state.",
+        "facts": [
+          "V3-20"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Home state first",
+      "paragraphs": [
+        "A nonresident license requires a current resident license in good standing in the home state.",
+        "New Jersey grants it only if the home state licenses New Jersey residents on the same basis.",
+        "A licensed nonresident is deemed to have appointed the commissioner as agent to receive service of legal process in New Jersey."
+      ],
+      "facts": [
+        "V3-20",
+        "V3-21",
+        "V3-22"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-25a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "30 days is the change-of-address rule. Applying as a new resident gets 90."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Not 60. It's 90 days from establishing legal residence."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "120 is too generous. It's 90."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Moving in or out",
+      "paragraphs": [
+        "A producer licensed elsewhere who moves to New Jersey must apply for a resident license within 90 days of establishing legal residence. No prelicensing education or exam for lines already held, unless a regulation says otherwise.",
+        "A producer licensed in another state is exempt from education and the exam if still licensed there, or if the application comes within 90 days of cancellation, with proof of good standing.",
+        "A New Jersey resident producer who moves away files a change of address and certification from the new state within 30 days, with no fee or application."
+      ],
+      "facts": [
+        "V3-25",
+        "V3-26",
+        "V3-24",
+        "V3-23"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 2 · Three deadlines",
+      "title": "Moving deadlines",
+      "rows": [
+        {
+          "value": "90 days",
+          "label": "Apply as a resident after moving to New Jersey",
+          "fact": "V3-25"
+        },
+        {
+          "value": "90 days",
+          "label": "After cancellation, still exempt from the exam",
+          "fact": "V3-24"
+        },
+        {
+          "value": "30 days",
+          "label": "Moving out: file address change and certification",
+          "fact": "V3-23"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-20a"
+    },
+    {
+      "type": "check",
+      "item": "V3-26a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Kim, keep your Pennsylvania license in good standing and you can get a New Jersey nonresident license without our exam. If you move here, apply within 90 days."
+      },
+      "client": "Producers can serve clients across state lines with a nonresident license, as long as their home license is in good standing."
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "id": "V.2-02-what-counts",
+  "exam": "nj-life",
+  "topic": "V.2",
+  "order": 2,
+  "title": "What counts as life insurance, or an annuity",
+  "length": "short",
+  "facts": [
+    "V2-04",
+    "V2-05"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "What counts as life insurance, or an annuity",
+      "paragraphs": [
+        "Policies often bundle extras. New Jersey decides how to classify them by what the contract mainly is."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "The main purpose wins",
+      "paragraphs": [
+        "Life insurance in New Jersey includes accidental death and dismemberment benefits and disability waiver-type provisions added to a life policy.",
+        "A contract with life or health extras is still an annuity if those extras are a subsidiary or incidental part of it."
+      ],
+      "facts": [
+        "V2-04",
+        "V2-05"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "An AD&D benefit attached to a life policy is treated as:",
+          "options": [
+            "Part of the life insurance",
+            "Health insurance",
+            "A separate policy"
+          ],
+          "answer": 0,
+          "right": "Right. It's included in life insurance.",
+          "wrong": "Not quite. It's part of the life insurance.",
+          "facts": [
+            "V2-04"
+          ]
+        },
+        {
+          "question": "A lifetime income contract with a small incidental death benefit is:",
+          "options": [
+            "An annuity",
+            "Life insurance"
+          ],
+          "answer": 0,
+          "right": "Right. Incidental extras don't change it.",
+          "wrong": "Not quite. It's still an annuity when the extras are incidental.",
+          "facts": [
+            "V2-05"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V2-04a"
+    },
+    {
+      "type": "check",
+      "item": "V2-05a"
+    },
+    {
+      "type": "wrapup",
+      "client": "The accidental death rider on your policy is part of your life insurance, not a separate health policy."
+    }
+  ]
+}

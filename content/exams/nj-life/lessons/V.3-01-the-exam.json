@@ -1,0 +1,87 @@
+{
+  "id": "V.3-01-the-exam",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 1,
+  "title": "The exam you're studying for",
+  "length": "short",
+  "facts": [
+    "V3-02",
+    "V3-03",
+    "V3-04",
+    "V3-05",
+    "V3-06"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "The exam you're studying for",
+      "paragraphs": [
+        "Yes, the exam asks about itself. Here's what New Jersey law says about it."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "About this exam",
+      "paragraphs": [
+        "Resident individuals applying for a producer license must pass a written exam unless exempt.",
+        "It tests the lines of authority applied for, a producer's duties and responsibilities, and New Jersey insurance laws and regulations.",
+        "It's offered in English and Spanish. The fee is nonrefundable.",
+        "Miss or fail it, and you can reapply, but you send all required fees and forms again before being rescheduled."
+      ],
+      "facts": [
+        "V3-02",
+        "V3-03",
+        "V3-06",
+        "V3-04",
+        "V3-05"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "You fail. What happens to your exam fee?",
+          "options": [
+            "Nothing comes back: it's nonrefundable",
+            "It's refunded",
+            "It covers a retake"
+          ],
+          "answer": 0,
+          "right": "Right. Nonrefundable.",
+          "wrong": "Not quite. The fee is nonrefundable.",
+          "facts": [
+            "V3-04"
+          ]
+        },
+        {
+          "question": "Which is NOT something the exam must test?",
+          "options": [
+            "Securities sales rules",
+            "New Jersey insurance law",
+            "A producer's duties"
+          ],
+          "answer": 0,
+          "right": "Right. It tests lines, duties and New Jersey law.",
+          "wrong": "Not quite. Securities rules aren't on the list.",
+          "facts": [
+            "V3-03"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-05a"
+    },
+    {
+      "type": "check",
+      "item": "V3-06a"
+    },
+    {
+      "type": "wrapup",
+      "client": "The exam fee is nonrefundable, and if you miss your date you'll pay the fees again. Book it when you're ready."
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "id": "V.2-01-domestic-foreign-alien",
+  "exam": "nj-life",
+  "topic": "V.2",
+  "order": 1,
+  "title": "Domestic, foreign, alien",
+  "length": "short",
+  "facts": [
+    "V2-01",
+    "V2-02",
+    "V2-03"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Domestic, foreign, alien",
+      "paragraphs": [
+        "An insurer's label depends on where it was formed, not where its office is or where it sells."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Where was it formed?",
+      "paragraphs": [
+        "Domestic: formed under New Jersey law.",
+        "Foreign: formed under the laws of another U.S. jurisdiction.",
+        "Alien: formed under the laws of a country other than the United States."
+      ],
+      "facts": [
+        "V2-01",
+        "V2-02",
+        "V2-03"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Label each one",
+      "cases": [
+        {
+          "question": "Formed in Delaware, sells in New Jersey.",
+          "options": [
+            "Foreign",
+            "Domestic",
+            "Alien"
+          ],
+          "answer": 0,
+          "right": "Right. Another state.",
+          "wrong": "Not quite. Another U.S. state makes it foreign.",
+          "facts": [
+            "V2-02"
+          ]
+        },
+        {
+          "question": "Formed in Germany, U.S. office in New York.",
+          "options": [
+            "Alien",
+            "Foreign",
+            "Domestic"
+          ],
+          "answer": 0,
+          "right": "Right. Another country, wherever its office is.",
+          "wrong": "Not quite. Formed outside the U.S. makes it alien.",
+          "facts": [
+            "V2-03"
+          ]
+        },
+        {
+          "question": "Formed under New Jersey law, also sells in Pennsylvania.",
+          "options": [
+            "Domestic",
+            "Foreign",
+            "Alien"
+          ],
+          "answer": 0,
+          "right": "Right. In New Jersey, it's domestic.",
+          "wrong": "Not quite. Formed under New Jersey law means domestic.",
+          "facts": [
+            "V2-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V2-02a"
+    },
+    {
+      "type": "check",
+      "item": "V2-03a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Your insurer was formed in another state, so New Jersey calls it a foreign insurer. It's still authorized here."
+    }
+  ]
+}

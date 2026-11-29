@@ -1,0 +1,177 @@
+{
+  "id": "V.3-04-keeping-the-license",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 4,
+  "title": "Keeping your license",
+  "length": "long",
+  "facts": [
+    "V3-15",
+    "V3-16",
+    "V3-17",
+    "V3-18",
+    "V3-19",
+    "V3-27"
+  ],
+  "storyNumbers": [
+    "June 30",
+    "April 15",
+    "$100",
+    "$200",
+    "90",
+    "$300"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Keeping your license",
+      "paragraphs": [
+        "Rachel forgot her renewal. The fee was due June 30. It's now April 15 of the next year, and a client wants a policy."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Rachel panics",
+      "lines": [
+        {
+          "who": "Rachel",
+          "text": "Do I have to take the exam again?"
+        },
+        {
+          "who": "You, her manager",
+          "me": true,
+          "text": "Check how long it's been."
+        }
+      ],
+      "ask": {
+        "question": "Can Rachel reinstate without retaking the exam?",
+        "options": [
+          "Yes, she's within 12 months of the due date",
+          "No, it lapsed",
+          "Only within 90 days"
+        ],
+        "answer": 0,
+        "right": "Right. Within 12 months of the renewal fee due date.",
+        "wrong": "Not quite. A lapsed license can be reinstated within 12 months without the exam.",
+        "facts": [
+          "V3-16"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "12 months",
+      "paragraphs": [
+        "A license stays in effect, unless revoked or suspended, as long as the fee is paid on time and, for resident individuals, education requirements are met.",
+        "A lapsed individual license can be reinstated within 12 months of the renewal fee due date without retaking the exam.",
+        "A late renewal fee carries a penalty of up to double the unpaid fee."
+      ],
+      "facts": [
+        "V3-15",
+        "V3-16",
+        "V3-17"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-16b",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too harsh",
+          "why": "She's within 12 months, so no exam."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Reinstating is allowed, but a late penalty can apply."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "There's no 90-day waiting period."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The bill",
+      "title": "Rachel's renewal fee was $100.",
+      "question": "The most her late penalty can be:",
+      "options": [
+        "$200",
+        "$100",
+        "$300"
+      ],
+      "answer": 0,
+      "right": "Right. Up to double the unpaid fee.",
+      "wrong": "Not quite. Up to double the unpaid renewal fee: $200.",
+      "facts": [
+        "V3-17"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Other housekeeping",
+      "cases": [
+        {
+          "question": "Rachel moves apartments. She must tell the commissioner within:",
+          "options": [
+            "30 days",
+            "At renewal",
+            "90 days"
+          ],
+          "answer": 0,
+          "right": "Right. 30 days.",
+          "wrong": "Not quite. Change of address within 30 days.",
+          "facts": [
+            "V3-19"
+          ]
+        },
+        {
+          "question": "She wants to do business as 'Shoreline Coverage.' When must she notify the commissioner?",
+          "options": [
+            "Before using the name",
+            "Within 30 days after"
+          ],
+          "answer": 0,
+          "right": "Right. Before she starts using it.",
+          "wrong": "Not quite. Before using an assumed name.",
+          "facts": [
+            "V3-27"
+          ]
+        },
+        {
+          "question": "A producer is deployed with the military when renewal is due. He can:",
+          "options": [
+            "Request a waiver of renewal procedures",
+            "Only retake the exam later"
+          ],
+          "answer": 0,
+          "right": "Right. Military service or another extenuating circumstance qualifies.",
+          "wrong": "Not quite. He may request a waiver of renewal procedures.",
+          "facts": [
+            "V3-18"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-15a"
+    },
+    {
+      "type": "check",
+      "item": "V3-19b"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Rachel, you're inside 12 months. Reinstate now, pay the renewal and any penalty, and you're back without an exam."
+      },
+      "client": "My license is current. New Jersey requires producers to keep up with renewals and continuing education."
+    }
+  ]
+}

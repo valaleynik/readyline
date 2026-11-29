@@ -1,0 +1,80 @@
+{
+  "id": "V.3-03-lines-of-authority",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 3,
+  "title": "Lines of authority",
+  "length": "short",
+  "facts": [
+    "V3-12",
+    "V3-13",
+    "V3-14"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Lines of authority",
+      "paragraphs": [
+        "A license lists lines of authority. Each one opens a different set of products."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Life isn't variable",
+      "paragraphs": [
+        "Life: insurance on human lives, including endowment and annuity benefits.",
+        "Variable life and variable annuity products, tied to a separate account's investment experience, are a separate line.",
+        "Personal lines: property and casualty for individuals and families, for mainly noncommercial purposes."
+      ],
+      "facts": [
+        "V3-12",
+        "V3-13",
+        "V3-14"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A life-only producer wants to sell a fixed annuity. Is it in her line?",
+          "options": [
+            "Yes, annuities are in the life line",
+            "No, she needs a separate line"
+          ],
+          "answer": 0,
+          "right": "Right. Life includes annuity benefits.",
+          "wrong": "Not quite. The life line includes annuity benefits.",
+          "facts": [
+            "V3-12"
+          ]
+        },
+        {
+          "question": "She wants to sell variable universal life. She needs:",
+          "options": [
+            "The variable life and variable annuity line",
+            "Nothing more"
+          ],
+          "answer": 0,
+          "right": "Right. Variable products are separate.",
+          "wrong": "Not quite. Variable life and annuities are a separate line.",
+          "facts": [
+            "V3-13"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-13a"
+    },
+    {
+      "type": "check",
+      "item": "V3-14a"
+    },
+    {
+      "type": "wrapup",
+      "client": "My license covers life and annuities. For variable products you'd need someone with that separate line."
+    }
+  ]
+}

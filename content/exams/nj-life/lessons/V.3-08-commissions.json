@@ -1,0 +1,82 @@
+{
+  "id": "V.3-08-commissions",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 8,
+  "title": "Who can be paid",
+  "length": "short",
+  "facts": [
+    "V3-39",
+    "V3-40",
+    "V3-43"
+  ],
+  "storyNumbers": [
+    "$50"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who can be paid",
+      "paragraphs": [
+        "Commissions go to licensed people. But not every payment is a commission."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Licensed at the sale",
+      "paragraphs": [
+        "No commission may be paid to someone who must be licensed and isn't.",
+        "Renewal or deferred commissions may go to someone who was licensed at the time of the sale.",
+        "A fee may be paid to people who don't sell, solicit or negotiate, unless it would violate another law, like the rebating rules."
+      ],
+      "facts": [
+        "V3-39",
+        "V3-40",
+        "V3-43"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "An unlicensed friend solicited the client and negotiated the policy. Splitting the commission with him is:",
+          "options": [
+            "Prohibited",
+            "Fine if disclosed"
+          ],
+          "answer": 0,
+          "right": "Right. He did work that requires a license.",
+          "wrong": "Not quite. You can't pay a commission to someone who needed a license and didn't have one.",
+          "facts": [
+            "V3-39"
+          ]
+        },
+        {
+          "question": "A real estate agent gets a flat $50 for passing along a name, sale or not. Allowed?",
+          "options": [
+            "Yes, she didn't sell, solicit or negotiate",
+            "No, she's unlicensed"
+          ],
+          "answer": 0,
+          "right": "Right. A fee to someone who doesn't sell is allowed.",
+          "wrong": "Not quite. Paying a fee to someone who doesn't sell, solicit or negotiate is allowed.",
+          "facts": [
+            "V3-43"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-40a"
+    },
+    {
+      "type": "check",
+      "item": "V3-43a"
+    },
+    {
+      "type": "wrapup",
+      "client": "Only licensed producers earn commissions on your policy."
+    }
+  ]
+}

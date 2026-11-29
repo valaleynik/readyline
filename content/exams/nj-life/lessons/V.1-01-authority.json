@@ -1,0 +1,83 @@
+{
+  "id": "V.1-01-authority",
+  "exam": "nj-life",
+  "topic": "V.1",
+  "order": 1,
+  "title": "Who's allowed to do business here",
+  "length": "short",
+  "facts": [
+    "V1-01",
+    "V1-02",
+    "V1-03",
+    "V2-06"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Who's allowed to do business here",
+      "paragraphs": [
+        "Before an insurer or a producer can do anything in New Jersey, the commissioner has to say yes. Two documents prove it."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Authorized or not",
+      "paragraphs": [
+        "An authorized insurer holds a current certificate of authority from the commissioner. An unauthorized insurer doesn't.",
+        "A certificate of authority is for insurers. A license is for people acting as agents, brokers or solicitors.",
+        "No one may solicit, negotiate or effect insurance, deliver a policy, collect premiums or otherwise transact insurance in New Jersey unless specifically authorized.",
+        "Every insurer files a sworn annual financial statement by March 1, and quarterly statements within 45 days after each quarter."
+      ],
+      "facts": [
+        "V1-01",
+        "V2-06",
+        "V1-02",
+        "V1-03"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "An unlicensed man only collects premiums from New Jersey residents for an out-of-state insurer. He never sells. Allowed?",
+          "options": [
+            "No, collecting premiums is transacting insurance",
+            "Yes, he doesn't sell"
+          ],
+          "answer": 0,
+          "right": "Right. Collecting premiums counts.",
+          "wrong": "Not quite. Collecting premiums is transacting insurance, so he needs authorization.",
+          "facts": [
+            "V1-02"
+          ]
+        },
+        {
+          "question": "What does the commissioner issue to an insurer, as opposed to a producer?",
+          "options": [
+            "A certificate of authority",
+            "A license"
+          ],
+          "answer": 0,
+          "right": "Right. Licenses are for people.",
+          "wrong": "Not quite. Insurers get a certificate of authority; people get licenses.",
+          "facts": [
+            "V2-06"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V1-03a"
+    },
+    {
+      "type": "check",
+      "item": "V2-06a"
+    },
+    {
+      "type": "wrapup",
+      "client": "We only place your coverage with insurers authorized by New Jersey's commissioner."
+    }
+  ]
+}

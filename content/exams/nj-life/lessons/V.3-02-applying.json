@@ -1,0 +1,162 @@
+{
+  "id": "V.3-02-applying",
+  "exam": "nj-life",
+  "topic": "V.3",
+  "order": 2,
+  "title": "What it takes to get licensed",
+  "length": "long",
+  "facts": [
+    "V3-01",
+    "V3-07",
+    "V3-08",
+    "V3-09",
+    "V3-10",
+    "V3-11"
+  ],
+  "storyNumbers": [
+    "17",
+    "two months",
+    "21"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "What it takes to get licensed",
+      "paragraphs": [
+        "Jordan is 17, passed the life exam, and is two months from his 18th birthday. His aunt runs an agency and wants him selling this summer."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Jordan asks",
+      "lines": [
+        {
+          "who": "Jordan",
+          "text": "I passed. Can I get my license now?"
+        },
+        {
+          "who": "You, his aunt's office manager",
+          "me": true,
+          "text": "Not quite yet."
+        }
+      ],
+      "ask": {
+        "question": "When can the commissioner approve Jordan's resident license?",
+        "options": [
+          "Once he turns 18",
+          "Now, he passed",
+          "At 21"
+        ],
+        "answer": 0,
+        "right": "Right. A resident individual applicant must be at least 18.",
+        "wrong": "Not quite. Resident applicants must be at least 18.",
+        "facts": [
+          "V3-07"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "18, a course, a check",
+      "paragraphs": [
+        "No one may sell, solicit or negotiate insurance in New Jersey without a license for that line of authority.",
+        "A resident individual must be at least 18 and complete a prelicensing course for the lines applied for.",
+        "Applicants submit fingerprints and written consent to a criminal history background check, and pay its cost themselves."
+      ],
+      "facts": [
+        "V3-01",
+        "V3-07",
+        "V3-08",
+        "V3-10",
+        "V3-11"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V3-09a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "The designated producer is responsible for compliance, not for signing every policy."
+        },
+        {
+          "option": 2,
+          "tag": "Too much",
+          "why": "Every officer doesn't need every line. One designated producer handles compliance."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "No compliance bond is required here. It's a designated responsible producer."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The agency itself",
+      "question": "The aunt's agency is a corporation applying for its own license. What must it name?",
+      "options": [
+        "A licensed producer responsible for its compliance",
+        "A lawyer",
+        "Its largest client"
+      ],
+      "answer": 0,
+      "right": "Right. A designated licensed producer responsible for compliance.",
+      "wrong": "Not quite. It must designate a licensed producer responsible for compliance with New Jersey law.",
+      "facts": [
+        "V3-09"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Quick checks",
+      "cases": [
+        {
+          "question": "A producer licensed only for property wants to sell a life policy. She needs:",
+          "options": [
+            "The life line of authority",
+            "Nothing more"
+          ],
+          "answer": 0,
+          "right": "Right. A license for that line.",
+          "wrong": "Not quite. She must be licensed for the life line.",
+          "facts": [
+            "V3-01"
+          ]
+        },
+        {
+          "question": "Who pays for the background check?",
+          "options": [
+            "The applicant",
+            "The Department",
+            "The insurer"
+          ],
+          "answer": 0,
+          "right": "Right. The applicant bears the cost.",
+          "wrong": "Not quite. The applicant pays.",
+          "facts": [
+            "V3-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V3-07b"
+    },
+    {
+      "type": "check",
+      "item": "V3-08a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Jordan, send in the application now, with fingerprints. It can be approved once you turn 18."
+      },
+      "client": "Anyone selling you insurance in New Jersey must be licensed for that line, and applicants go through a background check."
+    }
+  ]
+}

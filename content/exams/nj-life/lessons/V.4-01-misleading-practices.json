@@ -1,0 +1,169 @@
+{
+  "id": "V.4-01-misleading-practices",
+  "exam": "nj-life",
+  "topic": "V.4",
+  "order": 1,
+  "title": "Lies, twisting and smear campaigns",
+  "length": "long",
+  "facts": [
+    "V4-01",
+    "V4-02",
+    "V4-03",
+    "V4-04",
+    "V4-42"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Lies, twisting and smear campaigns",
+      "paragraphs": [
+        "A competitor is going after Ruth, one of your clients. He showed her a comparison that left out her whole life policy's cash value, and told her that her insurer 'is about to be taken over by regulators.' Neither is true."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Ruth calls you",
+      "lines": [
+        {
+          "who": "Ruth",
+          "text": "He made my policy look terrible next to his. Should I switch?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "His comparison left out your cash value. That has a name."
+        }
+      ],
+      "ask": {
+        "question": "A misleading or incomplete comparison to get someone to replace a policy is:",
+        "options": [
+          "Twisting",
+          "Rebating",
+          "Defamation"
+        ],
+        "answer": 0,
+        "right": "Right. Twisting.",
+        "wrong": "Not quite. That's twisting.",
+        "facts": [
+          "V4-42"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Four unfair practices",
+      "paragraphs": [
+        "Misrepresentation: misstating policy terms or benefits, or misrepresenting to get someone to lapse, forfeit or surrender.",
+        "Twisting: misleading representations or incomplete or fraudulent comparisons to induce someone to lapse, surrender or replace a policy.",
+        "Defamation: false or maliciously critical statements about an insurer's financial condition, meant to injure someone in the business.",
+        "Boycott, coercion or intimidation that restrains or monopolizes the business. And untrue, deceptive or misleading advertising is prohibited too."
+      ],
+      "facts": [
+        "V4-01",
+        "V4-42",
+        "V4-03",
+        "V4-04",
+        "V4-02"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V4-42a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Wrong word",
+          "why": "Rebating is giving something of value to induce a sale. This is a misleading comparison."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds right",
+          "why": "Not this. A comparison leaving out cash value to push a replacement is twisting."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "Close in spirit, but the exam's term for a misleading comparison to replace is twisting."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · Name each one",
+      "cases": [
+        {
+          "question": "'Your insurer is about to be taken over by regulators,' said falsely to steer business away.",
+          "options": [
+            "Defamation",
+            "Twisting",
+            "Boycott"
+          ],
+          "answer": 0,
+          "right": "Right. False statements about an insurer's finances.",
+          "wrong": "Not quite. That's defamation.",
+          "facts": [
+            "V4-03"
+          ]
+        },
+        {
+          "question": "Insurers agree to cut off any agency that works with a new competitor.",
+          "options": [
+            "Boycott, coercion and intimidation",
+            "Defamation",
+            "Rebating"
+          ],
+          "answer": 0,
+          "right": "Right. It restrains the business.",
+          "wrong": "Not quite. That's boycott, coercion and intimidation.",
+          "facts": [
+            "V4-04"
+          ]
+        },
+        {
+          "question": "An ad claims an award that doesn't exist.",
+          "options": [
+            "False advertising",
+            "Twisting"
+          ],
+          "answer": 0,
+          "right": "Right. Untrue or misleading statements to the public.",
+          "wrong": "Not quite. That's false information and advertising.",
+          "facts": [
+            "V4-02"
+          ]
+        },
+        {
+          "question": "'Your cash value disappears next year unless you surrender now,' said falsely.",
+          "options": [
+            "Misrepresentation",
+            "Defamation"
+          ],
+          "answer": 0,
+          "right": "Right. Misrepresenting to induce a surrender.",
+          "wrong": "Not quite. That's misrepresentation.",
+          "facts": [
+            "V4-01"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V4-01a"
+    },
+    {
+      "type": "check",
+      "item": "V4-03a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Ruth, his comparison left out your cash value, and your insurer isn't being taken over. Let's compare honestly, line by line."
+      },
+      "client": "If someone pressures you to replace a policy, ask for a full comparison, cash value included."
+    }
+  ]
+}

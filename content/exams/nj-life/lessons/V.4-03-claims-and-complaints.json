@@ -1,0 +1,88 @@
+{
+  "id": "V.4-03-claims-and-complaints",
+  "exam": "nj-life",
+  "topic": "V.4",
+  "order": 3,
+  "title": "Claims handling and complaint records",
+  "length": "short",
+  "facts": [
+    "V4-10",
+    "V4-11",
+    "V4-12",
+    "V4-13",
+    "V4-14",
+    "V4-15"
+  ],
+  "storyNumbers": [],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Claims handling and complaint records",
+      "paragraphs": [
+        "Insurers are judged on patterns, and they have to keep a paper trail of complaints."
+      ]
+    },
+    {
+      "type": "rule",
+      "big": "Patterns matter",
+      "paragraphs": [
+        "Improper claim handling is an unfair claim settlement practice when it happens often enough to indicate a general business practice.",
+        "Examples: refusing claims without a reasonable investigation based on all available information, and paying claims without saying which coverage the payment is under.",
+        "Insurers keep a complete record of all complaints since their last examination. A complaint is any written communication primarily expressing a grievance.",
+        "The record shows the total number, classification by line, nature and disposition of each, and time taken to process each."
+      ],
+      "facts": [
+        "V4-10",
+        "V4-11",
+        "V4-12",
+        "V4-13",
+        "V4-14",
+        "V4-15"
+      ]
+    },
+    {
+      "type": "cases",
+      "cases": [
+        {
+          "question": "A client calls angrily but never writes. For the complaint record, is it a complaint?",
+          "options": [
+            "No, it must be written",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. It's any written communication expressing a grievance.",
+          "wrong": "Not quite. A complaint is a written communication.",
+          "facts": [
+            "V4-14"
+          ]
+        },
+        {
+          "question": "Which is NOT required in the complaint record?",
+          "options": [
+            "The selling producer's name",
+            "Time to process each",
+            "How each was resolved"
+          ],
+          "answer": 0,
+          "right": "Right. Not on the list.",
+          "wrong": "Not quite. The producer's name isn't required.",
+          "facts": [
+            "V4-15"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V4-12a"
+    },
+    {
+      "type": "check",
+      "item": "V4-13a"
+    },
+    {
+      "type": "wrapup",
+      "client": "If you have a grievance, put it in writing. Insurers must log every written complaint."
+    }
+  ]
+}

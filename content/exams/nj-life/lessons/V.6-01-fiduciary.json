@@ -1,0 +1,157 @@
+{
+  "id": "V.6-01-fiduciary",
+  "exam": "nj-life",
+  "topic": "V.6",
+  "order": 1,
+  "title": "Handling the client's money",
+  "length": "long",
+  "facts": [
+    "V6-01",
+    "V6-02",
+    "V6-03",
+    "V6-04",
+    "V6-05",
+    "V6-06",
+    "V6-07"
+  ],
+  "storyNumbers": [
+    "$400",
+    "Monday",
+    "two",
+    "15"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Handling the client's money",
+      "paragraphs": [
+        "On Monday, Andre collects a premium check from a client. He also has a $400 return premium the insurer sent for another client, and a new policy waiting to be delivered.",
+        "His business account is a little low this month."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Andre's idea",
+      "lines": [
+        {
+          "who": "Andre",
+          "text": "I'll deposit the premium in my business account and send it on later."
+        },
+        {
+          "who": "You, his manager",
+          "me": true,
+          "text": "That money isn't yours. It never was."
+        }
+      ],
+      "ask": {
+        "question": "Premium funds a producer collects must be:",
+        "options": [
+          "Held as a fiduciary and kept separate",
+          "Deposited anywhere, if sent on time",
+          "Kept until month end"
+        ],
+        "answer": 0,
+        "right": "Right. Held in a fiduciary capacity, never commingled.",
+        "wrong": "Not quite. They're held in a fiduciary capacity and segregated from the producer's own funds.",
+        "facts": [
+          "V6-02"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "A fiduciary",
+      "paragraphs": [
+        "A New Jersey producer acts in a fiduciary capacity.",
+        "Premium funds are held as a fiduciary and kept segregated, not commingled with the producer's other money.",
+        "Premiums go to the insurer within five business days of receipt, unless a contract or controlling rule says otherwise.",
+        "Return premiums due the insured are paid or credited within five business days after the producer receives them."
+      ],
+      "facts": [
+        "V6-01",
+        "V6-02",
+        "V6-03",
+        "V6-04"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V6-06a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Not all signatures. Only applications completed face to face."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "Owning another policy has nothing to do with witnessing."
+        },
+        {
+          "option": 2,
+          "tag": "Backwards",
+          "why": "The rule isn't about annuities versus life. It's about face-to-face."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Paperwork deadlines",
+      "paragraphs": [
+        "Policies received for delivery go out within 10 calendar days, unless the insured agrees in writing to a longer retention.",
+        "A producer witnesses the applicant's signature only when the application was completed face to face. The insurer may waive this in writing in advance.",
+        "Within 10 days after a transaction modifying a contract or application, the producer confirms in writing what the client submitted and that it was sent to the insurer."
+      ],
+      "facts": [
+        "V6-05",
+        "V6-06",
+        "V6-07"
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 2 · Andre's to-do list",
+      "title": "Fiduciary deadlines",
+      "rows": [
+        {
+          "value": "Five business days",
+          "label": "Send premiums to the insurer",
+          "fact": "V6-03"
+        },
+        {
+          "value": "Five business days",
+          "label": "Pay or credit a return premium",
+          "fact": "V6-04"
+        },
+        {
+          "value": "10 calendar days",
+          "label": "Deliver a policy received for delivery",
+          "fact": "V6-05"
+        },
+        {
+          "value": "10 days",
+          "label": "Confirm a change in writing",
+          "fact": "V6-07"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V6-03a"
+    },
+    {
+      "type": "check",
+      "item": "V6-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Andre, separate account, premium out within five business days, return premium within five, and the policy delivered within 10."
+      },
+      "client": "Your premium never mixes with my own money. It goes to the insurer within five business days."
+    }
+  ]
+}

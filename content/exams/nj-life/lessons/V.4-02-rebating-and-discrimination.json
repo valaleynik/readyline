@@ -1,0 +1,175 @@
+{
+  "id": "V.4-02-rebating-and-discrimination",
+  "exam": "nj-life",
+  "topic": "V.4",
+  "order": 2,
+  "title": "Rebates and fair rates",
+  "length": "long",
+  "facts": [
+    "V4-05",
+    "V4-06",
+    "V4-07",
+    "V4-08",
+    "V4-09",
+    "V4-30",
+    "V4-40",
+    "V4-41",
+    "V4-50"
+  ],
+  "storyNumbers": [
+    "$100",
+    "$25"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Rebates and fair rates",
+      "paragraphs": [
+        "Theo is new and eager. To close a sale, he offers to pay a client's first month's premium himself, plus a $100 gift card."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Theo's pitch",
+      "lines": [
+        {
+          "who": "Theo",
+          "text": "It's my own money. How can that be a problem?"
+        },
+        {
+          "who": "You, his manager",
+          "me": true,
+          "text": "Because it's an inducement not in the contract."
+        }
+      ],
+      "ask": {
+        "question": "Paying part of a client's premium to make the sale is:",
+        "options": [
+          "Rebating",
+          "A marketing expense",
+          "Fine if disclosed"
+        ],
+        "answer": 0,
+        "right": "Right. Any valuable consideration not in the contract, given as an inducement.",
+        "wrong": "Not quite. That's a prohibited rebate.",
+        "facts": [
+          "V4-07"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "No inducements",
+      "paragraphs": [
+        "A rebate of premium, or anything of value not specified in the contract, given as an inducement to buy life, annuity or health insurance, is prohibited.",
+        "It doesn't matter whether a policy is ultimately issued.",
+        "A producer also can't give anything of value for someone's agreement not to buy from another producer or insurer."
+      ],
+      "facts": [
+        "V4-07",
+        "V4-40",
+        "V4-41"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V4-40a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "The offer itself is the violation, sale or not."
+        },
+        {
+          "option": 2,
+          "tag": "Half right",
+          "why": "She didn't need to apply. The offer breaks the rule."
+        },
+        {
+          "option": 3,
+          "tag": "Made up",
+          "why": "There's no $25 safe harbor in this rule."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "What's fair, and what isn't",
+      "paragraphs": [
+        "Unfair discrimination in life rates between people of the same class and equal life expectancy is prohibited, and so is discrimination because of race, creed, color, national origin or ancestry.",
+        "Allowed: fair bonuses or premium abatements paid out of surplus from nonparticipating insurance; lower rates for payroll deduction or bank draft plans, if reasonably related to the savings; and readjusting a group's premium rate at the end of a policy year, retroactive only for that year.",
+        "Not allowed: a policy that credits the client for a surrender charge on another contract."
+      ],
+      "facts": [
+        "V4-05",
+        "V4-06",
+        "V4-08",
+        "V4-30",
+        "V4-09",
+        "V4-50"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 2 · Allowed or not?",
+      "cases": [
+        {
+          "question": "Slightly lower premiums for payroll deduction, matching the savings.",
+          "options": [
+            "Allowed",
+            "Not allowed"
+          ],
+          "answer": 0,
+          "right": "Right. Reasonably related to the savings.",
+          "wrong": "Not quite. Allowed when related to the plan's savings.",
+          "facts": [
+            "V4-30"
+          ]
+        },
+        {
+          "question": "A new policy credits the surrender charge the client pays on her old one.",
+          "options": [
+            "Not allowed",
+            "Allowed"
+          ],
+          "answer": 0,
+          "right": "Right. It discriminates by source of funding.",
+          "wrong": "Not quite. Credits for another contract's surrender charge aren't allowed.",
+          "facts": [
+            "V4-50"
+          ]
+        },
+        {
+          "question": "A group's rate is readjusted at year end for loss experience, retroactive three years.",
+          "options": [
+            "Not allowed: only that policy year",
+            "Allowed"
+          ],
+          "answer": 0,
+          "right": "Right. Retroactive only for that policy year.",
+          "wrong": "Not quite. Only retroactive for that policy year.",
+          "facts": [
+            "V4-09"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V4-06a"
+    },
+    {
+      "type": "check",
+      "item": "V4-08a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Theo, no paying premiums and no gift cards, even if she says no. Win it on the product."
+      },
+      "client": "We can't offer you gifts or discounts that aren't in the policy. And your rate can't unfairly differ from others in your risk class."
+    }
+  ]
+}

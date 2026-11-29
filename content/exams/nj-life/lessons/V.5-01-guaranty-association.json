@@ -1,0 +1,164 @@
+{
+  "id": "V.5-01-guaranty-association",
+  "exam": "nj-life",
+  "topic": "V.5",
+  "order": 1,
+  "title": "If the insurer fails",
+  "length": "long",
+  "facts": [
+    "V5-01",
+    "V5-02",
+    "V5-03",
+    "V5-04",
+    "V5-05",
+    "V5-06",
+    "V5-07",
+    "V5-08",
+    "V5-09",
+    "V5-10",
+    "V5-11",
+    "V5-12"
+  ],
+  "storyNumbers": [
+    "$400,000",
+    "$300,000",
+    "$700,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "If the insurer fails",
+      "paragraphs": [
+        "Helen owns two policies on her life with the same insurer: $400,000 and $300,000. She read that her insurer is in trouble."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Helen asks",
+      "lines": [
+        {
+          "who": "Helen",
+          "text": "If it goes under, is my family's $700,000 gone?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Not all of it. There's a safety net, with limits."
+        }
+      ],
+      "ask": {
+        "question": "For one life, the guaranty association's limit on life insurance death benefits is:",
+        "options": [
+          "$500,000, however many policies",
+          "$500,000 per policy",
+          "$100,000"
+        ],
+        "answer": 0,
+        "right": "Right. Per life, regardless of how many policies.",
+        "wrong": "Not quite. $500,000 per life, regardless of the number of policies.",
+        "facts": [
+          "V5-04"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "$500,000 per life",
+      "paragraphs": [
+        "Every member insurer must belong to the association as a condition of doing business in New Jersey, and stays a member for four years after losing its authority.",
+        "It keeps two accounts: life insurance and annuity, and health.",
+        "For each life: $500,000 in death benefits; $100,000 in life cash surrender and withdrawal values; $250,000 in annuity cash surrender and withdrawal values; and no more than $500,000 in total for life and annuity benefits.",
+        "Any one unallocated annuity contract: $2,000,000. Accident or health policies: unlimited."
+      ],
+      "facts": [
+        "V5-01",
+        "V5-02",
+        "V5-03",
+        "V5-04",
+        "V5-05",
+        "V5-06",
+        "V5-07",
+        "V5-08",
+        "V5-09"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V5-04b",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too low",
+          "why": "It's not limited to the smaller policy. The cap is $500,000 per life."
+        },
+        {
+          "option": 1,
+          "tag": "Too low",
+          "why": "It's not the larger policy either. $500,000 per life."
+        },
+        {
+          "option": 3,
+          "tag": "Most picked",
+          "why": "Adding both ignores the cap. It's $500,000 per life."
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "part": "Part 2 · The limits",
+      "title": "Guaranty association limits",
+      "rows": [
+        {
+          "value": "$500,000",
+          "label": "Death benefits, one life",
+          "fact": "V5-04"
+        },
+        {
+          "value": "$100,000",
+          "label": "Life cash surrender and withdrawal values",
+          "fact": "V5-05"
+        },
+        {
+          "value": "$250,000",
+          "label": "Annuity cash surrender and withdrawal values",
+          "fact": "V5-06"
+        },
+        {
+          "value": "$2,000,000",
+          "label": "One unallocated annuity contract",
+          "fact": "V5-08"
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "How producers may talk about it",
+      "paragraphs": [
+        "No insurer, producer or agent may use the association's existence to sell or induce a purchase.",
+        "The insurer delivers the association's summary document before or when the policy is delivered. Its disclaimer warns the association may not cover the policy, and that any coverage has limits and depends on continued residence in New Jersey."
+      ],
+      "facts": [
+        "V5-10",
+        "V5-11",
+        "V5-12"
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V5-07a"
+    },
+    {
+      "type": "check",
+      "item": "V5-10a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Helen, the guaranty association would cover up to $500,000 in death benefits on your life, not the full $700,000."
+      },
+      "client": "There's a state safety net if an insurer fails, with limits. It's a backstop, never a reason to choose an insurer."
+    }
+  ]
+}

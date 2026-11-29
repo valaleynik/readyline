@@ -1,0 +1,140 @@
+{
+  "id": "V.4-04-insurance-fraud",
+  "exam": "nj-life",
+  "topic": "V.4",
+  "order": 4,
+  "title": "Insurance fraud",
+  "length": "long",
+  "facts": [
+    "V4-60",
+    "V4-61",
+    "V4-62",
+    "V4-63",
+    "V4-64",
+    "V4-65"
+  ],
+  "storyNumbers": [
+    "$30,000",
+    "three",
+    "$45,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Insurance fraud",
+      "paragraphs": [
+        "A client asks Maya to 'just leave off' his recent heart diagnosis on a new application. He says everyone does it."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The ask",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "Nobody checks. Just skip that question for me."
+        },
+        {
+          "who": "Maya",
+          "me": true,
+          "text": "I can't, and neither can you."
+        }
+      ],
+      "ask": {
+        "question": "If Maya knowingly helps him give false information, she:",
+        "options": [
+          "Violates the Insurance Fraud Prevention Act",
+          "Is fine, it's his application",
+          "Only risks the policy"
+        ],
+        "answer": 0,
+        "right": "Right. Knowingly urging or assisting a client to give false information is a violation.",
+        "wrong": "Not quite. A producer who knowingly assists violates the act.",
+        "facts": [
+          "V4-61"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Knowingly",
+      "paragraphs": [
+        "Knowingly making a false or misleading statement of a material fact to obtain a policy violates the Insurance Fraud Prevention Act.",
+        "So does a producer knowingly urging or assisting a client to give false information, and concealing or knowingly failing to disclose an event that affects the right to, or amount of, a benefit."
+      ],
+      "facts": [
+        "V4-60",
+        "V4-61",
+        "V4-62"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "V4-64a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "The insurer's investigators aren't enough. The bureau and the Fraud Prosecutor must hear."
+        },
+        {
+          "option": 2,
+          "tag": "Too late",
+          "why": "It's immediately after discovery, not at renewal."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong office",
+          "why": "It's the bureau and the Office of the Insurance Fraud Prosecutor."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Penalties and reporting",
+      "paragraphs": [
+        "Civil penalties: up to $5,000 for a first violation, $10,000 for a second, and $15,000 for each one after.",
+        "Anyone who believes the act was violated must notify the bureau and the Office of the Insurance Fraud Prosecutor immediately after discovery.",
+        "Reporting in good faith and without malice protects the reporter from civil liability for libel, privacy violation or similar claims."
+      ],
+      "facts": [
+        "V4-63",
+        "V4-64",
+        "V4-65"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the math",
+      "question": "Someone commits three violations. Maximum civil penalty:",
+      "options": [
+        "$30,000",
+        "$15,000",
+        "$45,000"
+      ],
+      "answer": 0,
+      "right": "Right. $5,000 + $10,000 + $15,000.",
+      "wrong": "Not quite. $5,000 + $10,000 + $15,000 = $30,000.",
+      "facts": [
+        "V4-63"
+      ]
+    },
+    {
+      "type": "check",
+      "item": "V4-63a"
+    },
+    {
+      "type": "check",
+      "item": "V4-64a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "I can't leave it off. Knowingly giving false information is fraud, for both of us."
+      },
+      "client": "Answer every question honestly. Knowingly giving false information is insurance fraud."
+    }
+  ]
+}
