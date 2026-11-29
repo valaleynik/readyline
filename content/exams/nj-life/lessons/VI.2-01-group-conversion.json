@@ -1,0 +1,248 @@
+{
+  "id": "VI.2-01-group-conversion",
+  "exam": "nj-life",
+  "topic": "VI.2",
+  "order": 1,
+  "title": "Leaving the job: converting group life",
+  "length": "long",
+  "facts": [
+    "VI2-01",
+    "VI2-02",
+    "VI2-03",
+    "VI2-04",
+    "VI2-05",
+    "VI2-06"
+  ],
+  "storyNumbers": [
+    "$200,000",
+    "$50,000",
+    "$150,000",
+    "April 1",
+    "May 2",
+    "10 days",
+    "52",
+    "38",
+    "three years",
+    "May 20",
+    "$100,000",
+    "$300,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Leaving the job: converting group life",
+      "paragraphs": [
+        "Teresa, 52, left her job on April 1. Her employer's group life gave her $200,000 of coverage, and she was diagnosed with diabetes last year.",
+        "She's worried no insurer will sell her a new policy now."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Teresa's worry",
+      "lines": [
+        {
+          "who": "Teresa",
+          "text": "With my health, am I just uninsured now?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "No. You can convert, with no health questions, if you move fast."
+        }
+      ],
+      "ask": {
+        "question": "To convert without evidence of insurability, Teresa must apply and pay the first premium within:",
+        "options": [
+          "31 days",
+          "60 days",
+          "15 days"
+        ],
+        "answer": 0,
+        "right": "Right. 31 days after the group coverage ends.",
+        "wrong": "Not quite. Within 31 days.",
+        "facts": [
+          "VI2-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "31 days, no health questions",
+      "paragraphs": [
+        "When group coverage ends because employment or eligible membership ends, the person may convert to an individual policy without evidence of insurability by applying and paying the first premium within 31 days.",
+        "The converted policy can't exceed the group coverage that ended, minus any new group coverage the person becomes eligible for within 31 days.",
+        "Its premium is the insurer's customary rate for the form, amount, risk class and the person's attained age when the individual policy takes effect."
+      ],
+      "facts": [
+        "VI2-03",
+        "VI2-05",
+        "VI2-04"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · A new job",
+      "title": "Within two weeks Teresa starts a new job that offers $50,000 of group life.",
+      "question": "The most she can convert without evidence of insurability:",
+      "options": [
+        "$150,000",
+        "$200,000",
+        "$50,000"
+      ],
+      "answer": 0,
+      "right": "Right. $200,000 minus the $50,000 of new group coverage.",
+      "wrong": "Not quite. The old amount minus new group coverage within 31 days: $150,000.",
+      "facts": [
+        "VI2-05"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI2-05a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too low",
+          "why": "Nothing limits him to $50,000. He can convert the full amount that ended."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "Nothing cuts it to $100,000. He can convert the full amount that ended."
+        },
+        {
+          "option": 3,
+          "tag": "Too high",
+          "why": "He can't convert more than the coverage that ended."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "If nobody told her",
+      "paragraphs": [
+        "If a person isn't told of the conversion right at least 15 days before the period ends, the period extends to 15 days after notice, but never more than 60 days past the original deadline."
+      ],
+      "facts": [
+        "VI2-06"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "Teresa's coverage ended April 1. To convert without health questions, she must apply and pay by:",
+          "options": [
+            "May 2",
+            "May 1",
+            "June 1"
+          ],
+          "answer": 0,
+          "right": "Right. 31 days after April 1.",
+          "wrong": "Not quite. Count 31 days from April 1: May 2.",
+          "facts": [
+            "VI2-03"
+          ]
+        },
+        {
+          "question": "Her converted premium is based on:",
+          "options": [
+            "Her age now, 52, when the policy takes effect",
+            "Her age when she joined the plan, 38",
+            "The group's average age"
+          ],
+          "answer": 0,
+          "right": "Right. Attained age when the individual policy takes effect.",
+          "wrong": "Not quite. It's her attained age when the individual policy takes effect.",
+          "facts": [
+            "VI2-04"
+          ]
+        },
+        {
+          "question": "Her employer only told her about conversion 10 days before the deadline. What happens?",
+          "options": [
+            "The period extends to 15 days after the notice",
+            "She loses the right",
+            "She gets a full new 31 days"
+          ],
+          "answer": 0,
+          "right": "Right. Less than 15 days' notice extends the period.",
+          "wrong": "Not quite. It extends to 15 days after notice, capped at 60 days past the original deadline.",
+          "facts": [
+            "VI2-06"
+          ]
+        },
+        {
+          "question": "Teresa's former employer misses a premium on the group policy. The group's coverage during the grace period:",
+          "options": [
+            "Continues for the 31-day grace period",
+            "Stops immediately"
+          ],
+          "answer": 0,
+          "right": "Right. A 31-day grace period, with death benefits continuing.",
+          "wrong": "Not quite. Group life gets a 31-day grace period with coverage continuing.",
+          "facts": [
+            "VI2-01"
+          ]
+        },
+        {
+          "question": "A group policy has been in force three years. Can its validity be contested, other than for nonpayment?",
+          "options": [
+            "No, it's incontestable after two years",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Two years from issue.",
+          "wrong": "Not quite. It becomes incontestable after two years in force.",
+          "facts": [
+            "VI2-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Group life numbers",
+      "rows": [
+        {
+          "value": "31 days",
+          "label": "Grace period for group premiums",
+          "fact": "VI2-01"
+        },
+        {
+          "value": "31 days",
+          "label": "To convert without evidence of insurability",
+          "fact": "VI2-03"
+        },
+        {
+          "value": "15 days",
+          "label": "Notice needed before the conversion period ends",
+          "fact": "VI2-06"
+        },
+        {
+          "value": "60 days",
+          "label": "Most the conversion period can extend past the deadline",
+          "fact": "VI2-06"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI2-03a"
+    },
+    {
+      "type": "check",
+      "item": "VI2-06a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Teresa, apply and pay the first premium by May 2. No health questions. You can convert up to $150,000 now that your new job gives you $50,000."
+      },
+      "client": "When you leave a job, you usually have 31 days to turn your group life into your own policy with no health questions."
+    }
+  ]
+}

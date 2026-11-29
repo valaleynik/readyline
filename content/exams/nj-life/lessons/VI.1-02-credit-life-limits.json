@@ -1,0 +1,220 @@
+{
+  "id": "VI.1-02-credit-life-limits",
+  "exam": "nj-life",
+  "topic": "VI.1",
+  "order": 2,
+  "title": "Credit life: the limits",
+  "length": "long",
+  "facts": [
+    "VI1-03",
+    "VI1-04",
+    "VI1-06",
+    "VI1-07"
+  ],
+  "storyNumbers": [
+    "$18,000",
+    "$11,000",
+    "$12,500",
+    "$240",
+    "$40",
+    "$280",
+    "June 30",
+    "July 15",
+    "July 30",
+    "two years",
+    "$25,000",
+    "60 days"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Credit life: the limits",
+      "paragraphs": [
+        "Darnell borrowed $18,000 for a truck, repayable in monthly installments, with credit life attached. He's behind on payments.",
+        "Today his scheduled unpaid balance is $11,000, but because he's behind, he actually owes $12,500."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Darnell asks",
+      "lines": [
+        {
+          "who": "Darnell",
+          "text": "If I died tomorrow, would the insurance cover what I really owe, or what I was supposed to owe?"
+        },
+        {
+          "who": "You, his producer",
+          "me": true,
+          "text": "Whichever is bigger."
+        }
+      ],
+      "ask": {
+        "question": "On installment debt, credit life coverage may not exceed:",
+        "options": [
+          "The greater of the scheduled or actual unpaid balance",
+          "The original loan amount always",
+          "The scheduled balance only"
+        ],
+        "answer": 0,
+        "right": "Right. The greater of the two.",
+        "wrong": "Not quite. It may not exceed the greater of the scheduled or actual unpaid balance.",
+        "facts": [
+          "VI1-03"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Never more than owed",
+      "paragraphs": [
+        "Credit life may not exceed the total amount repayable. On installment debt, it may not exceed the greater of the scheduled or actual unpaid balance.",
+        "It may not run more than 15 days past the debt's scheduled maturity, unless extended at no extra cost to the debtor."
+      ],
+      "facts": [
+        "VI1-03",
+        "VI1-04"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the math",
+      "question": "Scheduled balance $11,000, actual $12,500. Darnell's coverage can be as much as:",
+      "options": [
+        "$12,500",
+        "$11,000",
+        "$18,000"
+      ],
+      "answer": 0,
+      "right": "Right. The greater of the two balances.",
+      "wrong": "Not quite. The greater of scheduled ($11,000) or actual ($12,500): $12,500.",
+      "facts": [
+        "VI1-03"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI1-04a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "30 days is too long. It's 15 days past maturity."
+        },
+        {
+          "option": 2,
+          "tag": "Too long",
+          "why": "60 days isn't allowed."
+        },
+        {
+          "option": 3,
+          "tag": "Way off",
+          "why": "Six months is far past the limit."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Charges and refunds",
+      "paragraphs": [
+        "What the debtor is charged for credit insurance may not exceed the premium the insurer charges.",
+        "If credit insurance ends before the debt's scheduled maturity, any refund of what the debtor paid must be paid or credited promptly."
+      ],
+      "facts": [
+        "VI1-07",
+        "VI1-06"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "Darnell's loan is scheduled to mature June 30. Without a free extension, his coverage can last until:",
+          "options": [
+            "July 15",
+            "July 30",
+            "June 30 exactly"
+          ],
+          "answer": 0,
+          "right": "Right. No more than 15 days past maturity.",
+          "wrong": "Not quite. 15 days past June 30 is July 15.",
+          "facts": [
+            "VI1-04"
+          ]
+        },
+        {
+          "question": "The insurer's premium is $240. The lender charges Darnell $280, keeping $40 as a 'service fee.' Allowed?",
+          "options": [
+            "No, the charge can't exceed the insurer's premium",
+            "Yes, if disclosed"
+          ],
+          "answer": 0,
+          "right": "Right. The debtor's charge may not exceed the premium.",
+          "wrong": "Not quite. The amount charged may not exceed the insurer's premium.",
+          "facts": [
+            "VI1-07"
+          ]
+        },
+        {
+          "question": "Darnell pays off the truck two years early and his coverage ends. He'd prepaid for coverage through the full term. He's owed:",
+          "options": [
+            "A prompt refund or credit",
+            "Nothing, premiums are earned at signing"
+          ],
+          "answer": 0,
+          "right": "Right. Paid or credited promptly.",
+          "wrong": "Not quite. Any refund must be paid or credited promptly.",
+          "facts": [
+            "VI1-06"
+          ]
+        },
+        {
+          "question": "Could Darnell's lender give him $25,000 of credit life on this $18,000 loan?",
+          "options": [
+            "No, never more than the total repayable",
+            "Yes, extra is a bonus"
+          ],
+          "answer": 0,
+          "right": "Right. Credit life can't exceed what's repayable.",
+          "wrong": "Not quite. It may not exceed the total amount repayable.",
+          "facts": [
+            "VI1-03"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Credit life limits",
+      "rows": [
+        {
+          "value": "15 days",
+          "label": "Longest coverage may run past maturity, without a free extension",
+          "fact": "VI1-04"
+        },
+        {
+          "value": "The greater",
+          "label": "Of scheduled or actual unpaid balance, on installment debt",
+          "fact": "VI1-03"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI1-03a"
+    },
+    {
+      "type": "check",
+      "item": "VI1-07a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Darnell, your coverage follows the bigger of your two balances, so you're covered for the $12,500 you actually owe."
+      },
+      "client": "Credit life can never be more than what you owe, and you can't be charged more than the insurer's premium for it."
+    }
+  ]
+}

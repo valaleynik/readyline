@@ -1,0 +1,180 @@
+{
+  "id": "VI.3-03-penalties",
+  "exam": "nj-life",
+  "topic": "VI.3",
+  "order": 3,
+  "title": "When the commissioner steps in",
+  "length": "long",
+  "facts": [
+    "VI3-05",
+    "VI3-06",
+    "VI3-07"
+  ],
+  "storyNumbers": [
+    "$10,000",
+    "$4,000",
+    "$3,000",
+    "$20,000",
+    "$15,000",
+    "two",
+    "four",
+    "three",
+    "$500",
+    "$2,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When the commissioner steps in",
+      "paragraphs": [
+        "Complaints pile up about an agency's misleading comparisons. The commissioner decides to act. There's a set order to how that happens, and a cap on the fines."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The agency owner asks",
+      "lines": [
+        {
+          "who": "Agency owner",
+          "text": "Can they just shut us down tomorrow?"
+        },
+        {
+          "who": "You, the agency's compliance lead",
+          "me": true,
+          "text": "Not without charges and a hearing first."
+        }
+      ],
+      "ask": {
+        "question": "Before ordering someone to stop a prohibited practice, the commissioner serves:",
+        "options": [
+          "A statement of charges and notice of a hearing",
+          "A cease and desist order immediately",
+          "A court complaint"
+        ],
+        "answer": 0,
+        "right": "Right. Charges and a hearing notice first.",
+        "wrong": "Not quite. A statement of charges and notice of a hearing comes first.",
+        "facts": [
+          "VI3-07"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Charges, hearing, order",
+      "paragraphs": [
+        "First, the commissioner serves a statement of charges and notice of a hearing.",
+        "After finding a violation at the hearing, the commissioner issues an order to cease and desist.",
+        "Penalties: up to $1,000 per violation, or up to $5,000 per violation if the person knew or reasonably should have known it was a violation."
+      ],
+      "facts": [
+        "VI3-07",
+        "VI3-06",
+        "VI3-05"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI3-05a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too low",
+          "why": "$500 isn't the cap. It's $1,000 per violation."
+        },
+        {
+          "option": 2,
+          "tag": "Most picked",
+          "why": "$5,000 is for violations the person knew or should have known about."
+        },
+        {
+          "option": 3,
+          "tag": "Too high",
+          "why": "$10,000 isn't a per-violation cap here."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · Do the math",
+      "question": "A producer knowingly makes two misleading comparisons. The maximum penalty:",
+      "options": [
+        "$10,000",
+        "$2,000",
+        "$5,000"
+      ],
+      "answer": 0,
+      "right": "Right. $5,000 each for knowing violations.",
+      "wrong": "Not quite. Knowing violations: up to $5,000 each, so $10,000.",
+      "facts": [
+        "VI3-05"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "Another producer commits four violations without knowing, or having reason to know, they were violations. The maximum:",
+          "options": [
+            "$4,000",
+            "$20,000",
+            "$1,000"
+          ],
+          "answer": 0,
+          "right": "Right. $1,000 each.",
+          "wrong": "Not quite. Up to $1,000 per violation: $4,000.",
+          "facts": [
+            "VI3-05"
+          ]
+        },
+        {
+          "question": "After the hearing finds a violation, the commissioner issues:",
+          "options": [
+            "An order to cease and desist",
+            "An automatic license revocation"
+          ],
+          "answer": 0,
+          "right": "Right. A cease and desist order.",
+          "wrong": "Not quite. An order to cease and desist.",
+          "facts": [
+            "VI3-06"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "numbers",
+      "title": "Penalty caps",
+      "rows": [
+        {
+          "value": "$1,000",
+          "label": "Each violation, if the person didn't know",
+          "fact": "VI3-05"
+        },
+        {
+          "value": "$5,000",
+          "label": "Each violation, if the person knew or should have known",
+          "fact": "VI3-05"
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI3-05c"
+    },
+    {
+      "type": "check",
+      "item": "VI3-07a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "They'll serve charges and a hearing notice first. If they find a violation, expect a cease and desist order, and fines up to $5,000 for each knowing violation."
+      },
+      "client": "New Jersey can fine producers who mislead clients, and the fines are bigger when they knew better."
+    }
+  ]
+}

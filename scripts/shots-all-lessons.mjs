@@ -6,7 +6,8 @@ const data = JSON.parse(readFileSync("web/data/bank.json", "utf8"));
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"], headless: "new" });
 const problems = [];
-for (const l of data.lessons) {
+const only = process.argv[3]; // optional lesson id prefix, e.g. "VI."
+for (const l of data.lessons.filter((x) => !only || x.id.startsWith(only))) {
   const p = await b.newPage(); await p.setViewport({ width: 390, height: 844 });
   p.on("pageerror", (e) => problems.push(`${l.id}: page error ${e.message}`));
   p.on("console", (m) => { if (m.type() === "error") problems.push(`${l.id}: console ${m.text()}`); });

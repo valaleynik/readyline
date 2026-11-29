@@ -1,0 +1,201 @@
+{
+  "id": "VI.4-01-the-contract",
+  "exam": "nj-life",
+  "topic": "VI.4",
+  "order": 1,
+  "title": "When the policy breaks the rules",
+  "length": "long",
+  "facts": [
+    "VI4-01",
+    "VI4-02",
+    "VI4-03",
+    "VI4-04",
+    "VI4-05"
+  ],
+  "storyNumbers": [
+    "30 days",
+    "March 1",
+    "April 30",
+    "45 days",
+    "90 days",
+    "March 31"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "When the policy breaks the rules",
+      "paragraphs": [
+        "Hannah's policy gives her less than New Jersey law requires: its grace period is shorter than the law says. The insurer's form slipped through.",
+        "She wants to know whether she's stuck with what's printed."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Hannah asks",
+      "lines": [
+        {
+          "who": "Hannah",
+          "text": "It says what it says. Doesn't the contract win?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Not when it breaks New Jersey law."
+        }
+      ],
+      "ask": {
+        "question": "A New Jersey policy that doesn't comply with Title 17B is interpreted:",
+        "options": [
+          "As if it did comply",
+          "As written",
+          "As void"
+        ],
+        "answer": 0,
+        "right": "Right. The law reads into the contract.",
+        "wrong": "Not quite. It's interpreted as if it complied with Title 17B.",
+        "facts": [
+          "VI4-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Read as if it complied",
+      "paragraphs": [
+        "A policy, application, rider or endorsement delivered in New Jersey that doesn't comply with Title 17B is interpreted as if it did.",
+        "That doesn't let the insurer off: it can still be penalized for the violation.",
+        "A form filed with the commissioner is deemed approved 60 days after submission unless disapproved in writing within that time."
+      ],
+      "facts": [
+        "VI4-01",
+        "VI4-03",
+        "VI4-02"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The insurer's position",
+      "question": "Hannah's policy is read as if it complied. Is the insurer off the hook for the violation?",
+      "options": [
+        "No, it can still be penalized",
+        "Yes, the fix cures it",
+        "Only if it reissues the policy"
+      ],
+      "answer": 0,
+      "right": "Right. Reading it as compliant doesn't erase the penalty.",
+      "wrong": "Not quite. The insurer can still be penalized.",
+      "facts": [
+        "VI4-03"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI4-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too short",
+          "why": "30 days isn't the rule. It's 60."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "45 days is close but wrong. Deemed approved after 60."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "90 days is too long. It's 60."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Insurable interest in the contract",
+      "paragraphs": [
+        "A policy on another person's life must benefit the insured, the insured's personal representative, or someone with an insurable interest when the contract was made.",
+        "A close relative by blood or by law, with a substantial interest engendered by love and affection, has an insurable interest."
+      ],
+      "facts": [
+        "VI4-04",
+        "VI4-05"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "An insurer files a form on March 1 and hears nothing. When is it deemed approved?",
+          "options": [
+            "April 30, after 60 days",
+            "March 31",
+            "Never, without a letter"
+          ],
+          "answer": 0,
+          "right": "Right. 60 days after submission.",
+          "wrong": "Not quite. 60 days after March 1 is April 30.",
+          "facts": [
+            "VI4-02"
+          ]
+        },
+        {
+          "question": "Hannah wants to insure her adult sister, who has no financial ties to her. Insurable interest?",
+          "options": [
+            "Yes, a close relative with love and affection",
+            "No, she needs a financial interest"
+          ],
+          "answer": 0,
+          "right": "Right. Close relatives qualify through love and affection.",
+          "wrong": "Not quite. A close relative with a substantial interest of love and affection qualifies.",
+          "facts": [
+            "VI4-05"
+          ]
+        },
+        {
+          "question": "Hannah's husband bought a policy on her and named himself beneficiary. They later divorce. Was the policy valid when made?",
+          "options": [
+            "Yes, the interest existed when the contract was made",
+            "No, the interest must last until death"
+          ],
+          "answer": 0,
+          "right": "Right. Insurable interest is required when the contract is made.",
+          "wrong": "Not quite. It's measured when the contract was made.",
+          "facts": [
+            "VI4-04"
+          ]
+        },
+        {
+          "question": "Hannah's landlord wants to insure her life. On love and affection alone, does he qualify?",
+          "options": [
+            "No, that's for close relatives",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The love-and-affection rule is for close relatives by blood or law.",
+          "wrong": "Not quite. That rule covers close relatives, not a landlord.",
+          "facts": [
+            "VI4-05"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI4-01a"
+    },
+    {
+      "type": "check",
+      "item": "VI4-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Hannah, New Jersey reads your policy as if it complied, so you get the full grace period the law requires."
+      },
+      "client": "If a policy delivered here gives you less than New Jersey law requires, the law's terms apply anyway."
+    }
+  ]
+}

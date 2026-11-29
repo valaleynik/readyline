@@ -1,0 +1,202 @@
+{
+  "id": "VI.1-01-credit-life",
+  "exam": "nj-life",
+  "topic": "VI.1",
+  "order": 1,
+  "title": "Credit life: insuring the loan",
+  "length": "long",
+  "facts": [
+    "VI1-01",
+    "VI1-02",
+    "VI1-05",
+    "VI1-08",
+    "VI1-09"
+  ],
+  "storyNumbers": [
+    "$28,000",
+    "$12,000",
+    "$15,000",
+    "$3,000",
+    "$27,000"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Credit life: insuring the loan",
+      "paragraphs": [
+        "Marisol is buying a $28,000 car. At signing, the dealer's finance office offers credit life insurance that would pay off the loan if she dies.",
+        "The finance manager says the dealership's own insurance partner handles it. Marisol already owns a life policy and wonders whether she needs this at all."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Marisol asks",
+      "lines": [
+        {
+          "who": "Marisol",
+          "text": "Whose life does this even cover? Mine or the bank's?"
+        },
+        {
+          "who": "You, her producer",
+          "me": true,
+          "text": "Yours, tied to this one loan."
+        }
+      ],
+      "ask": {
+        "question": "Credit life insurance insures:",
+        "options": [
+          "The borrower's life, for a specific loan",
+          "The lender against default",
+          "The car itself"
+        ],
+        "answer": 0,
+        "right": "Right. It's insurance on the debtor's life in connection with a specific loan.",
+        "wrong": "Not quite. It insures the debtor's life, tied to a specific loan or credit transaction.",
+        "facts": [
+          "VI1-01"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Term, on the debtor",
+      "paragraphs": [
+        "Credit life is insurance on a debtor's life in connection with a specific loan or credit transaction.",
+        "It may be issued only on the term plan: as individual policies to debtors, or as group policies to creditors.",
+        "If credit insurance is required as security for a loan, the debtor may use existing policies or any insurer authorized in New Jersey."
+      ],
+      "facts": [
+        "VI1-01",
+        "VI1-02",
+        "VI1-09"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The lender's requirement",
+      "title": "Marisol's credit union requires life coverage as security for the loan.",
+      "question": "Must she buy it through the dealer's insurance partner?",
+      "options": [
+        "No, she can use her existing policy or any authorized insurer",
+        "Yes, the lender picks the insurer",
+        "Yes, unless she pays cash"
+      ],
+      "answer": 0,
+      "right": "Right. The debtor chooses: existing policies or any insurer authorized in New Jersey.",
+      "wrong": "Not quite. She may furnish it through existing policies or any insurer authorized in New Jersey.",
+      "facts": [
+        "VI1-09"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI1-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Whole life isn't allowed for credit life. Term only."
+        },
+        {
+          "option": 1,
+          "tag": "Sounds flexible",
+          "why": "Universal life isn't allowed either."
+        },
+        {
+          "option": 2,
+          "tag": "Old-fashioned",
+          "why": "Endowments aren't allowed. It's term."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Who gets paid",
+      "paragraphs": [
+        "Benefits go to the creditor to reduce or pay off the debt.",
+        "Any excess goes to a beneficiary named by the debtor, never the creditor, or to the debtor's estate.",
+        "And the creditor can't be the insurer's claim representative for adjusting credit insurance claims."
+      ],
+      "facts": [
+        "VI1-05",
+        "VI1-08"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Do the math",
+      "cases": [
+        {
+          "question": "Marisol dies owing $12,000. The credit life benefit is $15,000. Who gets what?",
+          "options": [
+            "$12,000 to the lender, $3,000 to her named beneficiary or estate",
+            "$15,000 to the lender",
+            "$15,000 to her beneficiary"
+          ],
+          "answer": 0,
+          "right": "Right. The debt is paid; the excess goes to her side.",
+          "wrong": "Not quite. The creditor gets the $12,000 debt; the $3,000 excess goes to her named beneficiary or estate.",
+          "facts": [
+            "VI1-05"
+          ]
+        },
+        {
+          "question": "Can the lender name itself as beneficiary of that excess?",
+          "options": [
+            "No, the debtor names the beneficiary",
+            "Yes, it's the lender's policy"
+          ],
+          "answer": 0,
+          "right": "Right. A beneficiary named by the debtor, not the creditor.",
+          "wrong": "Not quite. The excess goes to a beneficiary the debtor names, not the creditor.",
+          "facts": [
+            "VI1-05"
+          ]
+        },
+        {
+          "question": "The dealer wants its finance office to adjust credit life claims for the insurer. Allowed?",
+          "options": [
+            "No",
+            "Yes, if the insurer agrees"
+          ],
+          "answer": 0,
+          "right": "Right. The creditor may not be the insurer's claim representative.",
+          "wrong": "Not quite. The creditor may not be designated as claim representative.",
+          "facts": [
+            "VI1-08"
+          ]
+        },
+        {
+          "question": "A bank buys one policy covering all its borrowers' loans. Is that a permitted form of credit life?",
+          "options": [
+            "Yes, a group policy to the creditor",
+            "No, it must be individual"
+          ],
+          "answer": 0,
+          "right": "Right. Individual policies to debtors or group policies to creditors.",
+          "wrong": "Not quite. Group policies issued to creditors are permitted.",
+          "facts": [
+            "VI1-02"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI1-01a"
+    },
+    {
+      "type": "check",
+      "item": "VI1-05a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Marisol, the lender can require coverage, but you can use your own policy or any authorized insurer. If you do buy credit life, any money beyond the loan goes to your family."
+      },
+      "client": "Credit life pays off a specific loan if you die. Anything left over goes to the beneficiary you name, never the lender."
+    }
+  ]
+}

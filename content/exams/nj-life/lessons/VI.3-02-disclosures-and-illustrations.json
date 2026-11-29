@@ -1,0 +1,207 @@
+{
+  "id": "VI.3-02-disclosures-and-illustrations",
+  "exam": "nj-life",
+  "topic": "VI.3",
+  "order": 2,
+  "title": "Disclosures and illustrations",
+  "length": "long",
+  "facts": [
+    "VI3-30",
+    "VI3-40",
+    "VI3-50",
+    "VI3-51",
+    "VI3-52",
+    "VI3-53",
+    "VI3-54"
+  ],
+  "storyNumbers": [
+    "10 years",
+    "2030",
+    "one year",
+    "30-day",
+    "2031",
+    "2033",
+    "2035"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Disclosures and illustrations",
+      "paragraphs": [
+        "Priya sits down with a couple to present a universal life policy. She has an illustration ready, the Buyer's Guide in her bag, and a pitch: 'After 10 years, the policy's non-guaranteed values can pay the premiums.'"
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · Before she starts",
+      "lines": [
+        {
+          "who": "The husband",
+          "text": "So who exactly are you with?"
+        },
+        {
+          "who": "Priya",
+          "me": true,
+          "text": "I should have said that first."
+        }
+      ],
+      "ask": {
+        "question": "Before starting a life sales presentation, the agent must say:",
+        "options": [
+          "She's acting as a life insurance agent, and the full name of the insurer",
+          "Her commission rate",
+          "Her license number"
+        ],
+        "answer": 0,
+        "right": "Right. Her role and the insurer's full name, up front.",
+        "wrong": "Not quite. That she's a life insurance agent and the full name of the insurer she represents.",
+        "facts": [
+          "VI3-30"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Say who, show what",
+      "paragraphs": [
+        "Before the presentation: say you're acting as a life insurance agent and give the insurer's full name.",
+        "Failing to deliver a required Buyer's Guide, policy summary or illustration is an omission that misrepresents the policy and can bring Unfair Trade Practices Act penalties.",
+        "With an illustration, a producer may not describe using non-guaranteed elements to pay future premiums as a 'vanishing premium.'"
+      ],
+      "facts": [
+        "VI3-30",
+        "VI3-40",
+        "VI3-50"
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The pitch",
+      "question": "Priya's line, 'the non-guaranteed values will make your premium vanish after 10 years.' Allowed?",
+      "options": [
+        "No, 'vanishing premium' is prohibited",
+        "Yes, if the illustration shows it",
+        "Yes, if dividends have been strong"
+      ],
+      "answer": 0,
+      "right": "Right. That description isn't allowed.",
+      "wrong": "Not quite. A producer may not call that plan a 'vanishing premium.'",
+      "facts": [
+        "VI3-50"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI3-53a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "Skipping the illustration is allowed, but it must be certified in writing."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "There's no 30-day mailing rule."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong person",
+          "why": "The commissioner doesn't approve individual sales."
+        }
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "The illustration paper trail",
+      "paragraphs": [
+        "If a policy is applied for as illustrated, a signed copy of the illustration goes to the insurer with the application, and a copy to the applicant.",
+        "If the policy is issued other than as applied for, a 'Revised Illustration' goes with the policy, signed by the owner and producer no later than delivery.",
+        "If no illustration is used, the producer certifies that in writing on the insurer's form.",
+        "The insurer keeps signed illustrations and certifications until three years after the policy is no longer in force."
+      ],
+      "facts": [
+        "VI3-51",
+        "VI3-52",
+        "VI3-53",
+        "VI3-54"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "Priya forgets to give the couple the required Buyer's Guide. That's:",
+          "options": [
+            "An omission that misrepresents the policy",
+            "A clerical slip with no consequence"
+          ],
+          "answer": 0,
+          "right": "Right. It can bring Unfair Trade Practices Act penalties.",
+          "wrong": "Not quite. It's treated as an omission that misrepresents the policy.",
+          "facts": [
+            "VI3-40"
+          ]
+        },
+        {
+          "question": "The couple applies exactly as illustrated. Where does the signed illustration go?",
+          "options": [
+            "To the insurer with the application, with a copy to them",
+            "Kept in Priya's office"
+          ],
+          "answer": 0,
+          "right": "Right. With the application, and a copy to the applicant.",
+          "wrong": "Not quite. A signed copy goes to the insurer with the application, and a copy to the applicant.",
+          "facts": [
+            "VI3-51"
+          ]
+        },
+        {
+          "question": "Their policy lapses in 2030. The insurer must keep the signed illustration until at least:",
+          "options": [
+            "2033",
+            "2031",
+            "2035"
+          ],
+          "answer": 0,
+          "right": "Right. Three years after it's no longer in force.",
+          "wrong": "Not quite. Until three years after the policy is no longer in force: 2033.",
+          "facts": [
+            "VI3-54"
+          ]
+        },
+        {
+          "question": "The insurer issues the policy at a higher rating class than applied for. What must come with it?",
+          "options": [
+            "A Revised Illustration, signed by delivery",
+            "Nothing, the original illustration still works"
+          ],
+          "answer": 0,
+          "right": "Right. Signed by the owner and producer no later than delivery.",
+          "wrong": "Not quite. A Revised Illustration, signed no later than delivery.",
+          "facts": [
+            "VI3-52"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI3-51a"
+    },
+    {
+      "type": "check",
+      "item": "VI3-52a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "I'm with my insurer as a life insurance agent. Here's your Buyer's Guide. And to be clear: those values aren't guaranteed, so premiums may not stop."
+      },
+      "client": "You'll always know who your agent represents, get the Buyer's Guide, and sign any illustration you buy from."
+    }
+  ]
+}

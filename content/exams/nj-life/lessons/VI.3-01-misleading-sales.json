@@ -1,0 +1,174 @@
+{
+  "id": "VI.3-01-misleading-sales",
+  "exam": "nj-life",
+  "topic": "VI.3",
+  "order": 1,
+  "title": "Selling honestly: names, numbers and titles",
+  "length": "long",
+  "facts": [
+    "VI3-01",
+    "VI3-02",
+    "VI3-03",
+    "VI3-04",
+    "VI3-31",
+    "VI3-55"
+  ],
+  "storyNumbers": [
+    "10-year",
+    "8%",
+    "half"
+  ],
+  "blocks": [
+    {
+      "type": "story",
+      "title": "Selling honestly: names, numbers and titles",
+      "paragraphs": [
+        "Kyle is a new producer who wants to stand out. His business card says 'Financial Consultant,' though he's paid only by commission on policy sales.",
+        "His company sells a 10-year term policy branded 'Lifetime Wealth Builder,' and Kyle likes to say its policies 'have paid 8% dividends every year,' which isn't true."
+      ]
+    },
+    {
+      "type": "chat",
+      "part": "Part 1 · The business card",
+      "lines": [
+        {
+          "who": "Kyle",
+          "text": "Everyone calls themselves a consultant. What's the harm?"
+        },
+        {
+          "who": "You, his manager",
+          "me": true,
+          "text": "It tells clients something about how you're paid that isn't true."
+        }
+      ],
+      "ask": {
+        "question": "A commission-only producer using a title like 'Financial Consultant' to imply advisory work with pay unrelated to sales is:",
+        "options": [
+          "Prohibited",
+          "Permitted, it's just a title",
+          "Permitted with a securities license"
+        ],
+        "answer": 0,
+        "right": "Right. Not unless that's actually the case.",
+        "wrong": "Not quite. It's prohibited unless he really runs that kind of advisory business.",
+        "facts": [
+          "VI3-31"
+        ]
+      }
+    },
+    {
+      "type": "rule",
+      "big": "Say what it is",
+      "paragraphs": [
+        "Using a policy name or title that misrepresents the policy's true nature is prohibited.",
+        "False or misleading statements about dividends or surplus previously paid on similar policies are prohibited.",
+        "A producer can't use titles like financial planner or investment advisor to imply an advisory business with pay unrelated to sales, unless that's true. Nor a self-conferred, nonexistent or unearned senior-specific designation to imply special expertise with seniors."
+      ],
+      "facts": [
+        "VI3-03",
+        "VI3-02",
+        "VI3-31",
+        "VI3-55"
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "VI3-03a",
+      "traps": [
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "Marketing names still can't misrepresent what the policy is."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong word",
+          "why": "Twisting is about inducing a lapse or replacement. This is a misleading name."
+        },
+        {
+          "option": 3,
+          "tag": "Fine print myth",
+          "why": "Accurate fine print doesn't fix a misleading title."
+        }
+      ]
+    },
+    {
+      "type": "predict",
+      "part": "Part 2 · The dividend pitch",
+      "question": "Kyle tells a prospect the line of policies 'has paid 8% dividends every year.' It hasn't. That's:",
+      "options": [
+        "Prohibited: misleading statements about past dividends",
+        "Fine, dividends aren't guaranteed anyway",
+        "Fine with an illustration"
+      ],
+      "answer": 0,
+      "right": "Right. False statements about dividends previously paid are prohibited.",
+      "wrong": "Not quite. False or misleading statements about past dividends are prohibited.",
+      "facts": [
+        "VI3-02"
+      ]
+    },
+    {
+      "type": "rule",
+      "title": "Twisting and rebating",
+      "paragraphs": [
+        "Twisting: misleading representations or incomplete or fraudulent comparisons to induce someone to lapse, surrender, terminate, retain or convert a policy or annuity.",
+        "Rebating includes giving a client any part of the agent's, solicitor's or broker's commission as an inducement."
+      ],
+      "facts": [
+        "VI3-01",
+        "VI3-04"
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Part 3 · Harder cases",
+      "cases": [
+        {
+          "question": "To close a sale, Kyle offers the client half his commission. That's:",
+          "options": [
+            "An illegal rebate",
+            "Commission splitting",
+            "A marketing allowance"
+          ],
+          "answer": 0,
+          "right": "Right. Any part of the commission, given as an inducement.",
+          "wrong": "Not quite. Giving a client any part of the commission as an inducement is rebating.",
+          "facts": [
+            "VI3-04"
+          ]
+        },
+        {
+          "question": "Kyle prints 'Certified Senior Advisor' on his card. He made the title up. That's:",
+          "options": [
+            "Prohibited",
+            "Allowed if he works mostly with seniors"
+          ],
+          "answer": 0,
+          "right": "Right. Self-conferred senior designations can't imply special expertise.",
+          "wrong": "Not quite. A self-conferred or unearned senior designation is prohibited.",
+          "facts": [
+            "VI3-55"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "VI3-01b"
+    },
+    {
+      "type": "check",
+      "item": "VI3-04a"
+    },
+    {
+      "type": "wrapup",
+      "story": {
+        "who": "You",
+        "me": true,
+        "text": "Kyle, call the term policy term, quote only real dividend history, and put your actual title on the card."
+      },
+      "client": "A producer must describe the policy, its past dividends and their own role honestly."
+    }
+  ]
+}
