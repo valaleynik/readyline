@@ -21,7 +21,10 @@
     "$10,000",
     "$1,200",
     "$600",
-    "$0"
+    "$0",
+    "$200,000",
+    "$40,000",
+    "25%"
   ],
   "blocks": [
     {
@@ -143,6 +146,26 @@
           "wrong": "Not quite. It's reduced proportionately: $600.",
           "facts": [
             "IV7-26"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A $200,000 policy with $40,000 of cash value accelerates 25% under the surrender approach. The remaining cash value:",
+          "options": [
+            "$30,000",
+            "$10,000",
+            "$40,000"
+          ],
+          "answer": 0,
+          "right": "Right. Cash value drops by the same 25%.",
+          "wrong": "Not quite. It's reduced by the same percentage: $40,000 minus 25% is $30,000.",
+          "facts": [
+            "IV7-24"
           ]
         }
       ]

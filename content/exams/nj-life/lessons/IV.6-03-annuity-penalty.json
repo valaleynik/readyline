@@ -4,7 +4,7 @@
   "topic": "IV.6",
   "order": 3,
   "title": "The 10% penalty on annuity withdrawals",
-  "length": "short",
+  "length": "long",
   "facts": [
     "IV6-05",
     "IV6-06",
@@ -16,7 +16,11 @@
     "$6,000",
     "$600",
     "$1,500",
-    "$0"
+    "$0",
+    "52",
+    "$8,000",
+    "$800",
+    "60"
   ],
   "blocks": [
     {
@@ -25,6 +29,35 @@
       "paragraphs": [
         "Deferred annuities are built for retirement. Pull taxable money out too early and there's an extra 10% on top of income tax."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Nora's question",
+      "lines": [
+        {
+          "who": "Nora",
+          "text": "I'm 50. If I pull money out, is the 10% charged on everything I take?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Only on the part that's taxable."
+        }
+      ],
+      "ask": {
+        "question": "The 10% additional tax applies to:",
+        "options": [
+          "The portion included in gross income",
+          "The whole withdrawal",
+          "Only the principal"
+        ],
+        "answer": 0,
+        "right": "Right. Just the taxable portion.",
+        "wrong": "Not quite. It's 10% of the portion included in gross income.",
+        "facts": [
+          "IV6-05"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -68,6 +101,59 @@
           "wrong": "Not quite. Distributions on or after the holder's death are exempt.",
           "facts": [
             "IV6-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV6-10a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Not an exception",
+          "why": "Tuition isn't one of the exceptions: 59½, death or disability."
+        },
+        {
+          "option": 2,
+          "tag": "Not an exception",
+          "why": "A first-home purchase isn't one either."
+        },
+        {
+          "option": 3,
+          "tag": "Wrong idea",
+          "why": "Surrender charges are separate. They don't remove the 10%."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Nora becomes disabled at 52 and takes annuity distributions because of it. The 10% penalty:",
+          "options": [
+            "Doesn't apply",
+            "Applies until 59½"
+          ],
+          "answer": 0,
+          "right": "Right. Distributions attributable to disability are exempt.",
+          "wrong": "Not quite. The penalty doesn't apply to distributions attributable to becoming disabled.",
+          "facts": [
+            "IV6-10"
+          ]
+        },
+        {
+          "question": "Nora's husband withdraws $8,000 of taxable earnings at 60. His penalty:",
+          "options": [
+            "$0",
+            "$800"
+          ],
+          "answer": 0,
+          "right": "Right. On or after 59½, no penalty.",
+          "wrong": "Not quite. At 60 he's past 59½, so no penalty.",
+          "facts": [
+            "IV6-06"
           ]
         }
       ]

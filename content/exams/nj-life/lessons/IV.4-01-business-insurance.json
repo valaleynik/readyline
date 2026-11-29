@@ -17,7 +17,8 @@
     "$1 million",
     "two years",
     "8 months",
-    "30 days"
+    "30 days",
+    "14 months"
   ],
   "blocks": [
     {
@@ -139,6 +140,39 @@
           "wrong": "Not quite. Notice and consent must come before the contract is issued.",
           "facts": [
             "IV4-12"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Hartwell agrees to buy back a shareholder's stock if she dies. Does it have an insurable interest in her life?",
+          "options": [
+            "Yes, to carry out the buy-back agreement",
+            "No, she's an owner, not an employee"
+          ],
+          "answer": 0,
+          "right": "Right. A buy-back agreement creates insurable interest.",
+          "wrong": "Not quite. A corporation has an insurable interest in a shareholder's life to carry out a share buy-back.",
+          "facts": [
+            "IV4-02"
+          ]
+        },
+        {
+          "question": "Notice and consent were proper. Sam left Hartwell and died 14 months later, with no other exception. The tax-free amount:",
+          "options": [
+            "Only the premiums and other amounts Hartwell paid",
+            "All of it"
+          ],
+          "answer": 0,
+          "right": "Right. 14 months is outside the 12-month window.",
+          "wrong": "Not quite. He wasn't an employee within 12 months of death, so the exclusion is limited.",
+          "facts": [
+            "IV4-11",
+            "IV4-10"
           ]
         }
       ]

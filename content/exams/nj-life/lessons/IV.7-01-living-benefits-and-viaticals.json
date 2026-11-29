@@ -18,7 +18,8 @@
     "$100,000",
     "$200,000",
     "12 months",
-    "3"
+    "3",
+    "36 months"
   ],
   "blocks": [
     {
@@ -137,6 +138,51 @@
           "wrong": "Not quite. The provider becomes owner, pays premiums and collects the benefit.",
           "facts": [
             "IV7-10"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Grace's policy defines terminal illness as a life expectancy of 12 months or less. Allowed in New Jersey?",
+          "options": [
+            "Yes, it's within 6 to 24 months",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. The policy can set it between 6 and 24 months.",
+          "wrong": "Not quite. Anything from 6 to 24 months, as the policy specifies, is allowed.",
+          "facts": [
+            "IV7-20"
+          ]
+        },
+        {
+          "question": "Another policy defines it as 36 months or less. Allowed?",
+          "options": [
+            "No, the most is 24 months",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. 24 months is the outside limit.",
+          "wrong": "Not quite. It can't be more than 24 months.",
+          "facts": [
+            "IV7-20"
+          ]
+        },
+        {
+          "question": "Besides terminal illness, can a policy trigger acceleration for a major organ transplant?",
+          "options": [
+            "Yes, as extraordinary medical intervention",
+            "No, only terminal illness"
+          ],
+          "answer": 0,
+          "right": "Right. That's one of the other permitted triggers.",
+          "wrong": "Not quite. Extraordinary medical intervention, like a major organ transplant, can be a trigger.",
+          "facts": [
+            "IV7-22"
           ]
         }
       ]

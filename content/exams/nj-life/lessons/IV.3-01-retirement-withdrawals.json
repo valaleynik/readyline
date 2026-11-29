@@ -22,7 +22,13 @@
     "60",
     "401(k)",
     "62",
-    "65"
+    "65",
+    "$20,000",
+    "$2,000",
+    "$5,000",
+    "2026",
+    "70½",
+    "$0"
   ],
   "blocks": [
     {
@@ -149,6 +155,41 @@
           "value": "73",
           "label": "Applicable age for required minimum distributions",
           "fact": "IV3-05"
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Luis's coworker, 57 and still employed, takes a $20,000 taxable distribution with no exception. The additional tax:",
+          "options": [
+            "$2,000",
+            "$0",
+            "$5,000"
+          ],
+          "answer": 0,
+          "right": "Right. 10% of the taxable amount. Still working, the 55 exception doesn't apply.",
+          "wrong": "Not quite. 10% of $20,000 is $2,000; the age-55 exception needs leaving the job.",
+          "facts": [
+            "IV3-01",
+            "IV3-03"
+          ]
+        },
+        {
+          "question": "A retiree reaches 72 in 2026. The applicable age for his required minimum distributions:",
+          "options": [
+            "73",
+            "72",
+            "70½"
+          ],
+          "answer": 0,
+          "right": "Right. Reaching 72 after 2022 and 73 before 2033 means 73.",
+          "wrong": "Not quite. It's 73 for people who reach 72 after 2022 and 73 before 2033.",
+          "facts": [
+            "IV3-05"
+          ]
         }
       ]
     },

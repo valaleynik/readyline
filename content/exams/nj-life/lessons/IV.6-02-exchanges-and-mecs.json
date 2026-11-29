@@ -146,6 +146,38 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Walt's sister exchanges her annuity for a qualified long-term care contract. Tax-free?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. An annuity can go to another annuity or qualified long-term care.",
+          "wrong": "Not quite. Annuity to qualified long-term care is allowed.",
+          "facts": [
+            "IV6-04"
+          ]
+        },
+        {
+          "question": "Walt exchanges his life policy for an endowment. Tax-free?",
+          "options": [
+            "Yes",
+            "No"
+          ],
+          "answer": 0,
+          "right": "Right. Life can go to life, an endowment, an annuity or qualified long-term care.",
+          "wrong": "Not quite. Life to an endowment qualifies.",
+          "facts": [
+            "IV6-03"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "IV6-04a"
     },

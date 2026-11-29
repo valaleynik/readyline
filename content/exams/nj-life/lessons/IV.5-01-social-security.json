@@ -4,7 +4,7 @@
   "topic": "IV.5",
   "order": 1,
   "title": "Social Security: insured status and ages",
-  "length": "short",
+  "length": "long",
   "facts": [
     "IV5-01",
     "IV5-02",
@@ -14,7 +14,9 @@
   "storyNumbers": [
     "2027",
     "65",
-    "66"
+    "66",
+    "61",
+    "55"
   ],
   "blocks": [
     {
@@ -23,6 +25,35 @@
       "paragraphs": [
         "Social Security fills part of a family's need when a worker dies or retires. Producers plan around it, so the exam tests a few numbers."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "I'm 61. Can I start my Social Security now?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Not on your own record. One year to go."
+        }
+      ],
+      "ask": {
+        "question": "The earliest a worker can start benefits on her own record:",
+        "options": [
+          "62",
+          "60",
+          "65"
+        ],
+        "answer": 0,
+        "right": "Right. 62 for a worker's own old-age benefit.",
+        "wrong": "Not quite. 62 for a worker's own benefit.",
+        "facts": [
+          "IV5-04"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -92,6 +123,46 @@
           "answer": 0,
           "right": "Right. 60 for a widow's or widower's benefit.",
           "wrong": "Not quite. It's 60 for a widow's or widower's benefit.",
+          "facts": [
+            "IV5-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV5-04a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Too early",
+          "why": "55 isn't a Social Security age. A worker's own benefit starts at 62."
+        },
+        {
+          "option": 1,
+          "tag": "Most picked",
+          "why": "60 is the widow's or widower's age. A worker's own benefit starts at 62."
+        },
+        {
+          "option": 3,
+          "tag": "Too late",
+          "why": "65 isn't the earliest. Reduced benefits can start at 62."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A widower is 61. Can he start his widower's benefit now?",
+          "options": [
+            "Yes, it can start at 60",
+            "No, he must wait until 62"
+          ],
+          "answer": 0,
+          "right": "Right. 60 for a widow's or widower's benefit.",
+          "wrong": "Not quite. A widow's or widower's benefit can start at 60.",
           "facts": [
             "IV5-04"
           ]

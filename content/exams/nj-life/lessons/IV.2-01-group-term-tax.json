@@ -18,7 +18,9 @@
     "$200",
     "$40",
     "$160",
-    "$0"
+    "$0",
+    "$300",
+    "$180"
   ],
   "blocks": [
     {
@@ -141,6 +143,38 @@
           "wrong": "Not quite. Key employees lose the $50,000 exclusion.",
           "facts": [
             "IV2-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Priya's coworker has exactly $50,000 of group term coverage. Her taxable amount:",
+          "options": [
+            "$0",
+            "The full cost"
+          ],
+          "answer": 0,
+          "right": "Right. Only coverage above $50,000 creates taxable income.",
+          "wrong": "Not quite. Nothing is taxable until coverage exceeds $50,000.",
+          "facts": [
+            "IV2-01"
+          ]
+        },
+        {
+          "question": "The employer actually pays $300 a year for Priya's excess coverage, but the IRS table cost is $180. Her taxable amount starts from:",
+          "options": [
+            "$180, the table cost",
+            "$300, the actual premium"
+          ],
+          "answer": 0,
+          "right": "Right. The IRS uniform premium table, not the employer's real cost.",
+          "wrong": "Not quite. It's figured from the IRS table, not the employer's actual premium.",
+          "facts": [
+            "IV2-03"
           ]
         }
       ]

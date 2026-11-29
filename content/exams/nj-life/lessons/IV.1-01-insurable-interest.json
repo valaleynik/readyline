@@ -138,6 +138,38 @@
       ]
     },
     {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Renee's neighbor wants to insure Renee's life. He has no financial stake in her at all. Insurable interest?",
+          "options": [
+            "No, he wouldn't suffer a loss from her death",
+            "Yes, anyone can"
+          ],
+          "answer": 0,
+          "right": "Right. No expected financial advantage, no loss, no insurable interest.",
+          "wrong": "Not quite. Insurable interest needs a financial loss from the death.",
+          "facts": [
+            "IV1-10"
+          ]
+        },
+        {
+          "question": "Tom must pay support for his son. Can Tom buy a policy on his son?",
+          "options": [
+            "Yes, he's liable for the child's support",
+            "No, only on adults"
+          ],
+          "answer": 0,
+          "right": "Right. Someone liable for supporting a child may insure that child.",
+          "wrong": "Not quite. A person liable for supporting a child may buy a policy on the child.",
+          "facts": [
+            "IV1-11"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
       "item": "IV1-11a"
     },

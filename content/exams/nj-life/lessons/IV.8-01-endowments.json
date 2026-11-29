@@ -4,7 +4,7 @@
   "topic": "IV.8",
   "order": 1,
   "title": "Endowments and the tax definition of life insurance",
-  "length": "short",
+  "length": "long",
   "facts": [
     "IV8-01",
     "IV8-02",
@@ -14,7 +14,8 @@
   ],
   "storyNumbers": [
     "65",
-    "121"
+    "121",
+    "7-pay"
   ],
   "blocks": [
     {
@@ -23,6 +24,35 @@
       "paragraphs": [
         "An endowment pays out if the insured survives to a stated age. Federal tax law limits how much a contract can look like an investment and still count as life insurance."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "A client's question",
+      "lines": [
+        {
+          "who": "Client",
+          "text": "This policy grows like an investment. Is it really life insurance for taxes?"
+        },
+        {
+          "who": "You, the producer",
+          "me": true,
+          "text": "Only if it passes the federal tests."
+        }
+      ],
+      "ask": {
+        "question": "To be life insurance for tax purposes, a contract must meet:",
+        "options": [
+          "The cash value accumulation test, or guideline premiums plus the corridor",
+          "Any state's definition",
+          "The 7-pay test"
+        ],
+        "answer": 0,
+        "right": "Right. One of those two paths.",
+        "wrong": "Not quite. The cash value accumulation test, or the guideline premium requirements plus the cash value corridor.",
+        "facts": [
+          "IV8-03"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -70,6 +100,60 @@
           "wrong": "Not quite. Income is taxed to the policyholder each year as ordinary income.",
           "facts": [
             "IV8-04"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "traps",
+      "item": "IV8-02a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Sounds logical",
+          "why": "Not premiums paid. It's capped at the smallest death benefit."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "Cash value at 65 isn't the test."
+        },
+        {
+          "option": 2,
+          "tag": "Backwards",
+          "why": "It's capped low, at the smallest death benefit, not doubled."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A contract meets the guideline premium requirements but fails the cash value corridor. Is it life insurance for tax purposes?",
+          "options": [
+            "No, that path needs both",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. Guideline premiums plus the corridor, together.",
+          "wrong": "Not quite. The guideline path requires both the premium limits and the corridor.",
+          "facts": [
+            "IV8-03"
+          ]
+        },
+        {
+          "question": "For the tests, a contract's maturity date is deemed no later than age:",
+          "options": [
+            "100",
+            "121",
+            "95"
+          ],
+          "answer": 0,
+          "right": "Right. No earlier than 95, no later than 100.",
+          "wrong": "Not quite. Between 95 and 100.",
+          "facts": [
+            "IV8-01"
           ]
         }
       ]

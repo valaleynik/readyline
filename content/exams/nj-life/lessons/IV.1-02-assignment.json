@@ -4,7 +4,7 @@
   "topic": "IV.1",
   "order": 2,
   "title": "Using a policy as collateral",
-  "length": "short",
+  "length": "long",
   "facts": [
     "IV1-01",
     "IV1-02"
@@ -19,6 +19,35 @@
       "paragraphs": [
         "Owen needs an $80,000 business loan. His bank will lend it if he assigns his life policy to the bank as collateral."
       ]
+    },
+    {
+      "type": "chat",
+      "part": "Owen's question",
+      "lines": [
+        {
+          "who": "Owen",
+          "text": "If I sign the policy over to the bank, is it theirs forever?"
+        },
+        {
+          "who": "You, Owen's producer",
+          "me": true,
+          "text": "Only as long as the assignment lasts. Then it's on you to tell the insurer."
+        }
+      ],
+      "ask": {
+        "question": "After the loan is paid, the insurer may keep dealing with the bank until:",
+        "options": [
+          "It gets written notice at its home office",
+          "Owen calls his producer",
+          "The policy anniversary"
+        ],
+        "answer": 0,
+        "right": "Right. Written notice at the home office ends it.",
+        "wrong": "Not quite. Until it receives written notice at its home office that the assignment ended.",
+        "facts": [
+          "IV1-01"
+        ]
+      }
     },
     {
       "type": "rule",
@@ -65,8 +94,57 @@
       ]
     },
     {
-      "type": "check",
-      "item": "IV1-01a"
+      "type": "traps",
+      "item": "IV1-01a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Most picked",
+          "why": "The insurer doesn't ignore the assignment. It may deal with the bank until notified."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "No court approval is needed."
+        },
+        {
+          "option": 2,
+          "tag": "Wrong effect",
+          "why": "The beneficiary designation isn't suspended. The assignee's rights come first."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "Owen wants to give his policy outright to his brother, not just pledge it. Can an assignment do that?",
+          "options": [
+            "Yes, by transfer of title",
+            "No, assignments are only pledges"
+          ],
+          "answer": 0,
+          "right": "Right. Pledge or transfer of title.",
+          "wrong": "Not quite. A policy may be assigned by pledge or by transfer of title.",
+          "facts": [
+            "IV1-02"
+          ]
+        },
+        {
+          "question": "Owen emails his producer that the loan is paid off. Has the insurer received the notice it needs?",
+          "options": [
+            "No, it needs written notice at its home office",
+            "Yes"
+          ],
+          "answer": 0,
+          "right": "Right. The producer's inbox isn't the insurer's home office.",
+          "wrong": "Not quite. Written notice must reach the insurer's home office.",
+          "facts": [
+            "IV1-01"
+          ]
+        }
+      ]
     },
     {
       "type": "check",

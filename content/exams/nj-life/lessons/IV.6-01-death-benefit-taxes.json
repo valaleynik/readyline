@@ -19,7 +19,12 @@
     "$320,000",
     "$2,400",
     "$0",
-    "7.5%"
+    "7.5%",
+    "$20,000",
+    "$100,000",
+    "$5,000",
+    "$75,000",
+    "$25,000"
   ],
   "blocks": [
     {
@@ -125,6 +130,39 @@
           "answer": 0,
           "right": "Right. Not when she's directly or indirectly a beneficiary.",
           "wrong": "Not quite. No deduction when the taxpayer is directly or indirectly a beneficiary.",
+          "facts": [
+            "IV6-09"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A buyer pays $20,000 for a $100,000 policy and later pays $5,000 in premiums. At death, his taxable amount:",
+          "options": [
+            "$75,000",
+            "$0",
+            "$100,000"
+          ],
+          "answer": 0,
+          "right": "Right. $100,000 minus the $25,000 excluded.",
+          "wrong": "Not quite. He excludes $25,000 (price plus premiums); $75,000 is taxable.",
+          "facts": [
+            "IV6-02"
+          ]
+        },
+        {
+          "question": "A business pays premiums on a policy where the business is the beneficiary. Are the premiums deductible?",
+          "options": [
+            "No, the taxpayer is a beneficiary",
+            "Yes, as a business expense"
+          ],
+          "answer": 0,
+          "right": "Right. No deduction when the taxpayer is directly or indirectly a beneficiary.",
+          "wrong": "Not quite. No deduction is allowed when the taxpayer is a beneficiary.",
           "facts": [
             "IV6-09"
           ]
