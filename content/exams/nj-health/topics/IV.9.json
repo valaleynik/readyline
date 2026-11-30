@@ -1,0 +1,77 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.9",
+  "facts": [
+    {
+      "id": "HIV9-01",
+      "statement": "A health maintenance organization furnishes at least basic comprehensive health care services, directly or through contracted providers, on a prepaid basis to enrollees in a designated geographic area.",
+      "source": "njsa-26-2j-2",
+      "quote": "furnishes at least basic comprehensive health care services on a prepaid basis to enrollees in a designated geographical area",
+      "items": [
+        {
+          "id": "HIV9-01a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How does a New Jersey health maintenance organization (HMO) generally pay for its members' care?",
+          "options": [
+            "By paying a fixed daily amount for hospital stays",
+            "On a fee basis, for members anywhere in the country",
+            "On a prepaid basis, for members in a set service area",
+            "By reimbursing members after they pay any doctor"
+          ],
+          "answer": 2,
+          "explanation": "An HMO furnishes at least basic comprehensive health care services on a prepaid basis to enrollees in a designated geographical area."
+        }
+      ]
+    },
+    {
+      "id": "HIV9-02",
+      "statement": "Under New Jersey's HMO law, basic health care services include emergency care, inpatient hospital and physician care, and outpatient medical services.",
+      "source": "njsa-26-2j-2",
+      "quote": "including but not limited to emergency care, inpatient hospital and physician care, and outpatient medical services",
+      "items": [
+        {
+          "id": "HIV9-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which of these is listed in New Jersey's HMO law as a basic health care service?",
+          "options": [
+            "Cosmetic surgery",
+            "Custodial nursing care",
+            "Long-term disability income",
+            "Emergency care"
+          ],
+          "answer": 3,
+          "explanation": "Basic health care services include emergency care, inpatient hospital and physician care, and outpatient medical services.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIV9-03",
+      "statement": "An HMO's evidence of coverage is the booklet, certificate, agreement or contract given to an enrollee that sets out the services and benefits the enrollee is entitled to.",
+      "source": "njsa-26-2j-2",
+      "quote": "means any booklet, certificate, agreement, or contract issued to an enrollee setting out the services and other benefits",
+      "items": [
+        {
+          "id": "HIV9-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An HMO member wants the document that lists the services and benefits she is entitled to. What is it called under New Jersey's HMO law?",
+          "options": [
+            "Evidence of coverage",
+            "Certificate of authority",
+            "Explanation of benefits",
+            "Outline of coverage"
+          ],
+          "answer": 0,
+          "explanation": "The evidence of coverage is any booklet, certificate, agreement or contract issued to an enrollee setting out the services and benefits to which the enrollee is entitled.",
+          "optionStyle": "category"
+        }
+      ]
+    }
+  ]
+}

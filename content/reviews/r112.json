@@ -1,0 +1,272 @@
+[
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "picked \"180 days\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Source states prior authorization for a chronic or long-term care condition remains valid for 180 days; 'generally' appropriately covers the shorter-time-frame exception.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "All options are parallel numeric durations with no cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "picked \"60 days\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Source: new payer must honor prior authorization for at least the initial 60 days of coverage. Stem omits the conditions (documentation received, good-faith basis) but 'at minimum' still points uniquely to 60 days.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Parallel numeric options; no cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "picked \"24 hours\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Source: emergency department or currently-inpatient denials must be communicated no later than 24 hours.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Parallel time options; 24 hours is intuitive for an emergency but 9 and 12 days are real figures from the same statute, so not a giveaway.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "picked \"9 days after the request\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Scheduled inpatient surgery = person who will be receiving inpatient services; electronic portal submission = no later than nine days.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Parallel options; distractors 24 hours and 12 days are real statutory figures for other scenarios, requiring knowledge of the portal vs paper distinction.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "picked \"No, the payer missed its own deadline\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "Source bars denial of reimbursement absent fraud or misrepresentation where the provider requested authorization and the payer failed to respond within required time frames. Minor: source also conditions on provider compliance with the law and absence of misrepresentation, which the stem only partly states ('absent fraud'), but this does not change the answer.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-112",
+    "detail": "C (patient penalty) and D (half the contract rate) are implausible inventions, leaving a common-sense binary between A and B; A also restates the stem's scenario ('missed its own deadline' echoes 'never responds within the required time frame') and matches fairness intuition, so a naive test-taker would likely pick A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

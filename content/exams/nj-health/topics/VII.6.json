@@ -1,0 +1,125 @@
+{
+  "exam": "nj-health",
+  "topic": "VII.6",
+  "facts": [
+    {
+      "id": "HVII6-01",
+      "statement": "Under New Jersey law, a prior authorization for treating a chronic or long-term condition stays valid for 180 days, and the payer can't require it again within that period.",
+      "source": "njsa-17b-30-55-7",
+      "quote": "the prior authorization shall remain valid for 180 days",
+      "items": [
+        {
+          "id": "HVII6-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A patient's health plan grants prior authorization for ongoing treatment of a chronic condition. Under New Jersey law, how long does that authorization generally stay valid?",
+          "options": [
+            "60 days",
+            "90 days",
+            "180 days",
+            "365 days"
+          ],
+          "answer": 2,
+          "explanation": "Prior authorization for a chronic or long-term care condition generally remains valid for 180 days, and the payer can't require it again within that period.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII6-02",
+      "statement": "When a person changes health plans, the new payer must honor a prior authorization granted by the previous payer for at least the first 60 days of new coverage, if it was based on good-faith information.",
+      "source": "njsa-17b-30-55-10a",
+      "quote": "for at least the initial 60 days of coverage under a new health plan",
+      "items": [
+        {
+          "id": "HVII6-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A patient switches health plans mid-treatment. Her old plan had approved the treatment through prior authorization. How long must the new plan honor that approval, at minimum?",
+          "options": [
+            "30 days",
+            "60 days",
+            "90 days",
+            "180 days"
+          ],
+          "answer": 1,
+          "explanation": "The new payer must honor the previous payer's prior authorization for at least the initial 60 days of coverage, if it was based on good-faith information from the provider.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII6-03",
+      "statement": "For a patient currently receiving inpatient or emergency department care, a payer must communicate a prior authorization denial no later than 24 hours after the request.",
+      "source": "njsa-17b-30-55-11a",
+      "quote": "but no later than 24 hours",
+      "items": [
+        {
+          "id": "HVII6-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A patient is in a hospital's emergency department, and the hospital asks the payer for prior authorization. If the payer denies it, how soon must it communicate the denial, at the latest?",
+          "options": [
+            "24 hours",
+            "72 hours",
+            "9 days",
+            "12 days"
+          ],
+          "answer": 0,
+          "explanation": "For a person currently receiving inpatient or emergency department care, a denial must be communicated no later than 24 hours. Planned inpatient requests allow up to 9 days electronic or 12 days on paper.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII6-04",
+      "statement": "For planned inpatient hospital services, a payer must communicate a prior authorization denial within 9 days of an electronic request or 12 days of a paper request.",
+      "source": "njsa-17b-30-55-11a",
+      "quote": "no later than 12 days if the request is submitted in paper, or nine days if submitted through an electronic portal",
+      "items": [
+        {
+          "id": "HVII6-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A doctor requests prior authorization for a patient's scheduled inpatient surgery through the payer's electronic portal. If the payer denies it, what is the latest it may communicate the denial?",
+          "options": [
+            "24 hours after the request",
+            "9 days after the request",
+            "12 days after the request",
+            "30 days after the request"
+          ],
+          "answer": 1,
+          "explanation": "For planned inpatient services, the denial must come within 9 days of an electronic portal request, or 12 days of a paper request.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII6-05",
+      "statement": "A payer can't deny reimbursement for lack of prior authorization, absent fraud or misrepresentation, if the provider requested it in advance and the payer failed to respond within the required time frames.",
+      "source": "njsa-17b-30-55-13a",
+      "quote": "the payer failed to respond to the hospital or health care provider within the time frames established",
+      "items": [
+        {
+          "id": "HVII6-05a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A hospital requests prior authorization before a covered service, but the payer never responds within the required time frame. The hospital performs the service. Absent fraud, can the payer deny payment for lack of authorization?",
+          "options": [
+            "No, payment can't be refused on that ground",
+            "Yes, the provider should have waited for approval",
+            "Yes, unless the patient files an appeal first",
+            "No, but the hospital must refile after 90 days"
+          ],
+          "answer": 0,
+          "explanation": "If the provider requested authorization in advance and the payer failed to respond in time, the payer can't deny reimbursement for lack of authorization, absent fraud or misrepresentation."
+        }
+      ]
+    }
+  ]
+}

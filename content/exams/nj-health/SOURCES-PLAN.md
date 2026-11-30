@@ -41,3 +41,9 @@ Topics VI.1 to VI.6 reuse the Life bank (114 verified questions as of 2026-11-30
 
 Statute text is pulled verbatim through the built-in browser (FindLaw for NJ statutes, LII and eCFR for
 regulations and federal law). The cloud workspace can't reach those sites directly.
+
+## Outline note: HCAPPA (VII.6)
+
+N.J.S.A. 17B:30-48 to 17B:30-54 (the Health Claims Authorization, Processing and Payment Act, P.L.2005, c.352) were
+repealed by P.L.2023, c.296, the Ensuring Transparency in Prior Authorization Act (N.J.S.A. 17B:30-55.1 et seq.).
+The PSI outline still names HCAPPA. VII.6 teaches the law in force now. Confirm against PSI's current outline before launch.

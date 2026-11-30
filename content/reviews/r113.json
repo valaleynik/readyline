@@ -1,0 +1,218 @@
+[
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "picked \"On a prepaid basis, for members in a set service area\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Source defines an HMO as furnishing basic comprehensive health care services on a prepaid basis to enrollees in a designated geographical area; C matches. Minor wording note: the stem says the HMO 'pays for' care while the source says it 'furnishes' services (directly or through contracts with providers), but this does not create a competing answer.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Options are parallel in length and form; no stem word echo. Mild cues: 'anywhere in the country' and 'any doctor' are broad/absolute phrasing in B and D, but A has no such cue, so the answer cannot be isolated by cues alone.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "picked \"Emergency care\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Source lists emergency care explicitly among basic health care services; none of the other options appear.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Short parallel noun phrases; no echo of stem wording. A test-taker might guess D from general sense that cosmetic, custodial, and disability income are commonly excluded, but that relies on some insurance knowledge, not form cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "picked \"Evidence of coverage\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Source defines 'evidence of coverage' as the booklet, certificate, agreement, or contract issued to an enrollee setting out the services and other benefits to which he is entitled. Stem anchors to 'under New Jersey's HMO law', which rules out the generic EOB/outline terms.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "All four are real-sounding insurance document names of similar length. Slight echo: stem 'services and benefits she is entitled to' mirrors the source definition, but no option echoes the stem, though C 'Explanation of benefits' shares the word 'benefits' with the stem, which if anything pulls toward a distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV9-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "picked \"No, payment can't be refused on that ground\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Source (a)(2): no payer shall deny reimbursement for failure to secure prior authorization, absent fraud or misrepresentation, if the provider requested authorization before rendering services and the payer failed to respond within the established time frames. A is fully supported. Minor: source also conditions this on the provider complying with P.L.2023, c.296; stem does not state compliance, but it is implied.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-113",
+    "detail": "Two Yes and two No options of similar length; no grammatical mismatch or stem echo. A is the only unqualified option, but that is not a strong standalone cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII6-05a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

@@ -2867,6 +2867,78 @@
       "sha256": "7c4f2a6b2376f4794d0142f490a1ac228633782bbc2b78ed64ca7826f9fd217d",
       "verifiedAgainstOfficial": true,
       "note": "Retrieved from the official NJ Department of Labor site in the browser; seven verbatim excerpts, one per line."
+    },
+    {
+      "id": "njsa-17b-30-55-1",
+      "kind": "statute",
+      "citation": "N.J.S.A. 17B:30-55.1",
+      "title": "Short title",
+      "act": "Ensuring Transparency in Prior Authorization Act, P.L.2023, c. 296",
+      "url": "https://codes.findlaw.com/nj/title-17b-insurance/nj-st-sect-17b-30-55-1/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "39c9ea9cdc6849256bb76f5f6bb2b8e912808c63807ac4ad9fa2036ed7e7d986",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized."
+    },
+    {
+      "id": "njsa-17b-30-55-7",
+      "kind": "statute",
+      "citation": "N.J.S.A. 17B:30-55.7",
+      "title": "Prior authorization for chronic or long-term conditions valid 180 days",
+      "act": "Ensuring Transparency in Prior Authorization Act, P.L.2023, c. 296",
+      "url": "https://codes.findlaw.com/nj/title-17b-insurance/nj-st-sect-17b-30-55-7/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "1b90e896a390cd9657d05e6367c63e7015bbfe11bba3041d94d973b4d2648c4c",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized."
+    },
+    {
+      "id": "njsa-17b-30-55-10a",
+      "kind": "statute",
+      "citation": "N.J.S.A. 17B:30-55.10(a)",
+      "title": "Honoring a previous payer's prior authorization (excerpt: a)",
+      "act": "Ensuring Transparency in Prior Authorization Act, P.L.2023, c. 296",
+      "url": "https://codes.findlaw.com/nj/title-17b-insurance/nj-st-sect-17b-30-55-10/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "781daa457cdd66586798a957a056e430bf2999e5c98f3bf8918b8319a6f879ba",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized."
+    },
+    {
+      "id": "njsa-17b-30-55-11a",
+      "kind": "statute",
+      "citation": "N.J.S.A. 17B:30-55.11(a)",
+      "title": "Time frames for communicating denials (excerpt: a(1)-(2))",
+      "act": "Ensuring Transparency in Prior Authorization Act, P.L.2023, c. 296",
+      "url": "https://codes.findlaw.com/nj/title-17b-insurance/nj-st-sect-17b-30-55-11/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "5907d430d8ebd9d884fdc07e65d1734af9f6332e17d96b6aa5768f3f8cd347aa",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized."
+    },
+    {
+      "id": "njsa-17b-30-55-13a",
+      "kind": "statute",
+      "citation": "N.J.S.A. 17B:30-55.13(a)",
+      "title": "No denial of reimbursement when the provider complied (excerpt: a)",
+      "act": "Ensuring Transparency in Prior Authorization Act, P.L.2023, c. 296",
+      "url": "https://codes.findlaw.com/nj/title-17b-insurance/nj-st-sect-17b-30-55-13/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "d199baaa862ce8b5c01b2b0af32c1ecfaae2f8f01e7974d4eb8444e76838a57c",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized."
+    },
+    {
+      "id": "njsa-26-2j-2",
+      "kind": "statute",
+      "citation": "N.J.S.A. 26:2J-2(b)-(f)",
+      "title": "Health maintenance organizations: definitions (excerpt)",
+      "act": "Health Maintenance Organization Act, N.J.S.A. 26:2J",
+      "url": "https://codes.findlaw.com/nj/title-26-health-and-vital-statistics/nj-st-sect-26-2j-2/",
+      "retrievedAt": "2026-11-30",
+      "sha256": "bbf007a328b40022627c2f5af42626bbf3eef39ca9ea833fe1fb1ede5fa9108d",
+      "verifiedAgainstOfficial": false,
+      "note": "Copied verbatim from the page via the browser; whitespace normalized; excerpt b-f."
     }
   ]
 }
