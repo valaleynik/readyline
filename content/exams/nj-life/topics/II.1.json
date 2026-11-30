@@ -116,6 +116,21 @@
           ],
           "answer": 1,
           "explanation": "A long-term care rider lets the insured use part of the death benefit for long-term care, and usually requires being unable to do certain activities of daily living."
+        },
+        {
+          "id": "II1-13b",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What does a long-term care rider on a life policy let the insured do?",
+          "options": [
+            "Take the cash value tax-free at 65 to pay for care",
+            "Draw on part of the death benefit to pay for care",
+            "Skip premiums while getting care in a hospital",
+            "Double the death benefit if death occurs in a care facility"
+          ],
+          "answer": 1,
+          "explanation": "A long-term care rider lets the insured use part of the death benefit for long-term care, usually once the insured can't perform certain activities of daily living."
         }
       ]
     },
@@ -306,6 +321,21 @@
           "answer": 3,
           "explanation": "N.J.A.C. 11:4-43.6 bars terminal illness waivers from requiring that the condition first manifest or be diagnosed after issue, bars limiting them to specified diseases, and requires any second or third opinion to be at the insurer's expense.",
           "retired": "Consumer-favorable answer guessable by fairness instinct."
+        },
+        {
+          "id": "II1-41b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which requirement may a New Jersey annuity's terminal illness waiver of surrender charges NOT include?",
+          "options": [
+            "The illness must be the owner's or the annuitant's",
+            "The insurer may require a second medical opinion at its expense",
+            "The illness must first be diagnosed after the contract is issued",
+            "Terminal illness of other family members does not qualify"
+          ],
+          "answer": 2,
+          "explanation": "The form may not require that the terminal condition first appear or be diagnosed after issue. Limiting the benefit to the owner or annuitant, and second opinions at the insurer's expense, are required features."
         }
       ]
     },
@@ -358,6 +388,21 @@
           "answer": 1,
           "explanation": "N.J.A.C. 11:4-43.6 bars any retroactive assessment of a surrender charge to recover a charge previously waived for confinement, terminal illness or a penalty-free withdrawal.",
           "retired": "Consumer-favorable answer guessable by fairness instinct."
+        },
+        {
+          "id": "II1-43b",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer is drafting a New Jersey annuity with surrender charge waivers. Which of these provisions is prohibited?",
+          "options": [
+            "A nursing home waiver of any surrender charge, limited to the owner, annuitant and spouses",
+            "A terminal illness waiver of any surrender charge, limited to the owner or annuitant",
+            "A later surrender charge that recovers a charge waived earlier",
+            "A second medical opinion, at the insurer's expense, before a charge is waived"
+          ],
+          "answer": 2,
+          "explanation": "An annuity may not retroactively assess a surrender charge to recover one waived for confinement, terminal illness or a penalty-free withdrawal."
         }
       ]
     },

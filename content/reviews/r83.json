@@ -1,0 +1,272 @@
+[
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "picked \"Its payments are squeezed into fewer years\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "Options are similar length and form; picking D requires knowing limited-pay whole life compresses premiums into a shorter period.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "I1-04b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "picked \"Use part of the death benefit for long-term care\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "B is the only option repeating the stem's key phrase 'long-term care'; a test-taker with no knowledge can match it. The other options (tax-free cash value at 65, hospital premium skip, nursing-home double benefit) do not echo the stem term.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-13b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "picked \"Yes, at 15 he may insure someone he has an insurable interest in\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "B restates stem facts (15, insurable interest), but so do the other options in mirror form; requires knowing the NJ age-15 rule.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III1-06b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "picked \"The owner alone\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "Stem's 'alone' hints at C somewhat, but it describes the beneficiary-change right, not the signing rule; A and B remain plausible to a novice.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "IV1-02b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "picked \"Part of the life insurance\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-83",
+    "detail": "A loosely echoes 'life policy', but C (health insurance) is the intuitive novice pick for a disability provision; answer requires knowing the 17B:17-3 definition. D mentions 'annuity', which the source lists as a disability benefit, but the stem's provision is lapse protection, so D is wrong.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V2-04b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  }
+]

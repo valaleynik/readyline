@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-86",
+    "detail": "picked \"A later surrender charge that recovers a charge waived earlier\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-86",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-86",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-86",
+    "detail": "Options are similar in length and structure. A, B and D also restrict or burden the consumer (benefit limits, an extra medical opinion), so C is not the only consumer-unfriendly choice; picking it takes knowing the rule against retroactive surrender charges in (d).",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  }
+]

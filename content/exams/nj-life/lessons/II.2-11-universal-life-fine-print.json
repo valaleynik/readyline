@@ -4,7 +4,7 @@
   "topic": "II.2",
   "order": 11,
   "title": "Paying premiums: universal life and other fine print",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II2-51",
     "II2-64",
@@ -13,7 +13,8 @@
   "storyNumbers": [
     "May 1",
     "May 31",
-    "May 10"
+    "May 10",
+    "90"
   ],
   "blocks": [
     {
@@ -90,8 +91,65 @@
       ]
     },
     {
+      "type": "traps",
+      "item": "II2-51a",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Mixed up",
+          "why": "30 days is the other method, counted from the date the value equals zero."
+        },
+        {
+          "option": 1,
+          "tag": "Made up",
+          "why": "31 days isn't either method."
+        },
+        {
+          "option": 3,
+          "tag": "Too long",
+          "why": "The method sets at least 60 days, not 90."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "A universal life policy's form lets the insurer refuse a premium whenever it chooses, for no reason. Allowed in New Jersey?",
+          "options": [
+            "No, arbitrary refusal isn't allowed",
+            "Yes, it's the insurer's choice"
+          ],
+          "answer": 0,
+          "right": "Right. A form can't let the insurer arbitrarily refuse premiums.",
+          "wrong": "Not quite. Forms may not permit the insurer to arbitrarily refuse premium payments.",
+          "facts": [
+            "II2-64"
+          ]
+        },
+        {
+          "question": "A universal life policy's value hits zero. Under the grace period method counted from that date, coverage continues for at least how long?",
+          "options": [
+            "30 days",
+            "60 days"
+          ],
+          "answer": 0,
+          "right": "Right. At least 30 days after the value hits zero.",
+          "wrong": "Not quite. That method gives at least 30 days after the value reaches zero; the 60-day method counts from the first deduction it can't cover.",
+          "facts": [
+            "II2-51"
+          ]
+        }
+      ]
+    },
+    {
       "type": "check",
-      "item": "II2-51a"
+      "item": "II2-51c"
+    },
+    {
+      "type": "check",
+      "item": "II2-51b"
     },
     {
       "type": "wrapup",

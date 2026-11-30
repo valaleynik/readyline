@@ -71,3 +71,17 @@ export interface Lesson {
   storyNumbers: string[];
   blocks: Block[];
 }
+
+/** Rough minutes to finish a lesson: reading at 200 words a minute, 20 seconds per question to answer. */
+export function lessonMinutes(lesson: Lesson): number {
+  let words = 0;
+  let questions = 0;
+  const walk = (v: unknown, key = ""): void => {
+    if (typeof v === "string") { if (!["type", "item", "who", "tag", "widget", "id"].includes(key)) words += v.split(/\s+/).filter(Boolean).length; }
+    else if (Array.isArray(v)) v.forEach((x) => walk(x, key));
+    else if (v && typeof v === "object") for (const [k, x] of Object.entries(v)) { if (k === "question") questions++; if (k !== "facts") walk(x, k); }
+  };
+  walk(lesson.blocks);
+  questions += lesson.blocks.filter((b) => b.type === "check").length;
+  return Math.max(2, Math.round(words / 200 + questions / 3));
+}

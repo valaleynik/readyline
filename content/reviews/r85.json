@@ -1,0 +1,326 @@
+[
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"The illness must first be diagnosed after the contract is issued\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "key not identifiable from form",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-41b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"No, a waived charge may not be assessed later\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "B is the only 'No' among three 'Yes' options (odd-one-out pattern), and it is also the most consumer-friendly answer; D's arbitrary 'half the waived amount' reads as filler. A test-taker with no knowledge can pick B from form.",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II1-43b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"30 days\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "key not identifiable from form",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"April 30\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "key not identifiable from form",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "II2-51c",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"A fresh period in which the insurer can contest it\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "key not identifiable from form",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "III2-40b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "picked \"Immediately after discovery\"",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "no second defensible option",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-85",
+    "detail": "key not identifiable from form",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-29"
+  },
+  {
+    "itemId": "V4-64b",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-29"
+  }
+]

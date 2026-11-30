@@ -48,6 +48,21 @@
           ],
           "answer": 0,
           "explanation": "N.J.S.A. 17B:24-4 allows such a policy to be assigned by pledge or by transfer of title through an assignment executed by the insured or owner alone and delivered to the insurer, whether or not the assignee is the insurer."
+        },
+        {
+          "id": "IV1-02b",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An owner who alone has the right to change the beneficiary wants to assign her policy to a lender. Who must sign the assignment?",
+          "options": [
+            "The owner and the beneficiary",
+            "The owner and the insurer",
+            "The owner alone",
+            "The owner and the lender's attorney"
+          ],
+          "answer": 2,
+          "explanation": "When the owner alone can change the beneficiary, the policy may be assigned by an assignment executed by the owner alone."
         }
       ]
     },

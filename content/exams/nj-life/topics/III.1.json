@@ -147,6 +147,21 @@
           "enemies": [
             "III1-07a"
           ]
+        },
+        {
+          "id": "III1-06b",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A 15-year-old in New Jersey wants to contract for life insurance on his mother, in whom he has an insurable interest. May he?",
+          "options": [
+            "No, a minor can insure his own life but no one else's",
+            "Yes, at 15 he may insure someone he has an insurable interest in",
+            "No, he has to be at least 18 to contract for insurance",
+            "Yes, if a court-appointed guardian signs the application too"
+          ],
+          "answer": 1,
+          "explanation": "A minor at least 15 years old may contract for insurance on his own life or on the life of someone in whom he has an insurable interest."
         }
       ]
     },

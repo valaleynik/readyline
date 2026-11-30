@@ -295,6 +295,21 @@
             "II3-21a"
           ],
           "retired": "Only realistic downside among options; guessable."
+        },
+        {
+          "id": "III2-40b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A policy allows smoker/nonsmoker reclassification. Which possible downside must it disclose?",
+          "options": [
+            "Forfeiture of dividends already credited",
+            "A fresh period in which the insurer can contest it",
+            "Termination of any waiver of premium rider",
+            "A reduction in the policy's face amount"
+          ],
+          "answer": 1,
+          "explanation": "A reclassification provision must disclose possible downsides such as a new contestability period or a temporary or permanent premium increase."
         }
       ]
     },

@@ -159,6 +159,10 @@
     },
     {
       "type": "check",
+      "item": "I1-04b"
+    },
+    {
+      "type": "check",
       "item": "I1-04a"
     },
     {

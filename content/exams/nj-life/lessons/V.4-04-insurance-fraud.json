@@ -153,6 +153,10 @@
     },
     {
       "type": "check",
+      "item": "V4-64b"
+    },
+    {
+      "type": "check",
       "item": "V4-63a"
     },
     {

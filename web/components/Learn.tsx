@@ -9,7 +9,7 @@ import type { Bank } from "../../src/engine/bank";
 import { replay } from "../../src/engine";
 import type { AnswerEvent, LearnerState } from "../../src/engine/types";
 import type { DisplayItem, ExportedBank } from "../../src/content/export";
-import type { Block, ChatLine, Lesson, Prompt } from "../../src/learn/schema";
+import { lessonMinutes, type Block, type ChatLine, type Lesson, type Prompt } from "../../src/learn/schema";
 import {
   MASTERY_LABEL,
   chapterRings,
@@ -84,7 +84,7 @@ export function LearnTab({
       <p className="rl-overline">Learn</p>
       <h1 className="lt__title">Learn the material</h1>
       <p className="rl-muted lt__lede">
-        Short lessons built only from New Jersey law and regulator sources. Take them in any order. What you learn here joins your
+        Lessons built only from laws, regulations and official insurance guides, never from exam-prep sites. Take them in any order. What you learn here joins your
         daily reviews.
       </p>
 
@@ -99,7 +99,7 @@ export function LearnTab({
               ? `Step ${records[feature.id]!.step + 1} of ${lessonSteps(feature).length}.`
               : weakest && weakest.code === chapterOf(feature.topic)
                 ? `Chapter ${weakest.code} is your biggest gap right now: ${weakest.examItems} exam questions, ${Math.round(weakest.fill * 100)}% mastered.`
-                : `Chapter ${chapterOf(feature.topic)}, ${data.topicNames[feature.topic]}. About ${feature.length === "long" ? 7 : 4} minutes.`}
+                : `Chapter ${chapterOf(feature.topic)}, ${data.topicNames[feature.topic]}. About ${lessonMinutes(feature)} minutes.`}
           </p>
           <button className="rl-btn rl-btn--primary" onClick={() => onOpen(feature.id)}>
             {inProgress ? "Resume lesson" : "Start lesson"}
@@ -152,7 +152,7 @@ export function LearnTab({
                           <span className="lt-row__main">
                             <span className="lt-row__title">{l.title}</span>
                             <span className="lt-row__meta">
-                              {l.facts.length} facts · about {l.length === "long" ? 7 : 4} minutes
+                              {l.facts.length} facts · about {lessonMinutes(l)} minutes
                             </span>
                           </span>
                           <span className={`lt-tag lt-tag--${st}`}>{st === "done" ? "Done" : st === "progress" ? "In progress" : "New"}</span>
@@ -297,7 +297,7 @@ export function LessonPlayer({
         </div>
       </div>
       <p className="rl-overline ls__meta">
-        {data.topicNames[lesson.topic]} · About {lesson.length === "long" ? 7 : 4} minutes
+        {data.topicNames[lesson.topic]} · About {lessonMinutes(lesson)} minutes
       </p>
 
       <div className="ls__step" key={step}>

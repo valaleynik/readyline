@@ -594,6 +594,22 @@
           "answer": 0,
           "explanation": "N.J.S.A. 17:33A-9(a)(1),(b) requires anyone who believes a violation occurred to notify the bureau and the Office of the Insurance Fraud Prosecutor immediately after discovery.",
           "optionStyle": "category"
+        },
+        {
+          "id": "V4-64b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A producer comes to believe a client violated the Insurance Fraud Prevention Act. When must the producer notify the bureau and the Office of the Insurance Fraud Prosecutor?",
+          "options": [
+            "Immediately after discovery",
+            "Within 10 days after discovery",
+            "Within 30 days after discovery",
+            "At the producer's next license renewal"
+          ],
+          "answer": 0,
+          "explanation": "Anyone who believes the act has been violated must notify the bureau and the Office of the Insurance Fraud Prosecutor immediately after discovering it.",
+          "optionStyle": "ordered"
         }
       ]
     },

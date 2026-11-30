@@ -4,7 +4,7 @@
   "topic": "II.1",
   "order": 4,
   "title": "When an annuity waives its surrender charge",
-  "length": "short",
+  "length": "long",
   "facts": [
     "II1-40",
     "II1-41",
@@ -157,6 +157,63 @@
           ]
         }
       ]
+    },
+    {
+      "type": "traps",
+      "item": "II1-41b",
+      "traps": [
+        {
+          "option": 0,
+          "tag": "Allowed",
+          "why": "Limiting the benefit to the owner's or annuitant's illness is required, not forbidden."
+        },
+        {
+          "option": 1,
+          "tag": "Allowed",
+          "why": "A second opinion is fine, as long as the insurer pays for it."
+        },
+        {
+          "option": 3,
+          "tag": "Allowed",
+          "why": "Other family members' illnesses don't qualify. That limit is required."
+        }
+      ]
+    },
+    {
+      "type": "cases",
+      "part": "Harder cases",
+      "cases": [
+        {
+          "question": "The insurer waived a surrender charge for the owner's terminal illness. Can it bill that charge later if she lives longer than expected?",
+          "options": [
+            "No, a waived charge can't be recovered later",
+            "Yes, if she recovers"
+          ],
+          "answer": 0,
+          "right": "Right. A waived surrender charge can't be assessed retroactively.",
+          "wrong": "Not quite. The insurer may not later recover a charge it waived.",
+          "facts": [
+            "II1-43"
+          ]
+        },
+        {
+          "question": "The insurer wants a third medical opinion to confirm the owner's terminal illness. Who pays for it?",
+          "options": [
+            "The insurer",
+            "The owner"
+          ],
+          "answer": 0,
+          "right": "Right. Any second or third opinion it requires is at its expense.",
+          "wrong": "Not quite. The insurer pays for any extra opinions it requires.",
+          "facts": [
+            "II1-42"
+          ]
+        }
+      ]
+    },
+    {
+      "type": "check",
+      "item": "II1-43b"
     },
     {
       "type": "check",

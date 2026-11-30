@@ -951,6 +951,38 @@
           "answer": 2,
           "explanation": "N.J.A.C. 11:4-41.3(b) allows a grace period for account value policies of no less than 30 days after the policy value reaches zero, or no less than 60 days after the first monthly deduction date for which the value is insufficient for a full month.",
           "optionStyle": "ordered"
+        },
+        {
+          "id": "II2-51b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "optionStyle": "ordered",
+          "stem": "Under one permitted grace period method for a New Jersey universal life policy, the grace period lasts at least how long after the date the policy value equals zero?",
+          "options": [
+            "10 days",
+            "30 days",
+            "45 days",
+            "60 days"
+          ],
+          "answer": 1,
+          "explanation": "One method gives at least 30 days after the policy value equals zero. The other gives at least 60 days after the first monthly deduction date the value can't cover."
+        },
+        {
+          "id": "II2-51c",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A universal life policy uses the 60-day grace period method. On its March 1 monthly deduction date, the value first can't cover a full month of insurance. Coverage must continue until at least:",
+          "options": [
+            "March 31",
+            "April 30",
+            "May 31",
+            "June 30"
+          ],
+          "answer": 1,
+          "optionStyle": "ordered",
+          "explanation": "Under that method the grace period is no less than 60 days after the first monthly deduction date the value can't cover, which runs to April 30."
         }
       ]
     },

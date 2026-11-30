@@ -98,6 +98,21 @@
           "answer": 3,
           "explanation": "N.J.S.A. 17B:17-3 includes within life insurance provisions for additional benefits in event of death by accident or accidental means, or dismemberment or loss of sight.",
           "optionStyle": "category"
+        },
+        {
+          "id": "V2-04b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey's definition, a provision added to a life policy that keeps it from lapsing if the insured becomes totally and permanently disabled is:",
+          "options": [
+            "Part of the life insurance",
+            "A separate disability income policy",
+            "Health insurance requiring its own license",
+            "An annuity benefit"
+          ],
+          "answer": 0,
+          "explanation": "New Jersey defines life insurance to include disability waiver-type provisions added to a life policy, along with accidental death and dismemberment benefits."
         }
       ]
     },

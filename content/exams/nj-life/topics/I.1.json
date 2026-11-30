@@ -92,6 +92,21 @@
           ],
           "answer": 0,
           "explanation": "Whole life policies that let you pay premiums for a shorter period, such as 20 years or until age 65, carry higher premiums because payments are made over a shorter period."
+        },
+        {
+          "id": "I1-04b",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Why does a whole life policy that is paid up at 65 cost more each year than whole life with premiums for life?",
+          "options": [
+            "Its coverage ends once the payments stop",
+            "Its payments build no cash value",
+            "Its payments buy a larger death benefit",
+            "Its payments are squeezed into fewer years"
+          ],
+          "answer": 3,
+          "explanation": "Limited-pay whole life collects the premiums over a shorter period, so each premium is higher. Coverage still lasts for life."
         }
       ],
       "contrasts": [

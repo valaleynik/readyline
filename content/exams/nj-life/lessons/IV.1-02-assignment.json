@@ -148,6 +148,10 @@
     },
     {
       "type": "check",
+      "item": "IV1-02b"
+    },
+    {
+      "type": "check",
       "item": "IV1-02a"
     },
     {
