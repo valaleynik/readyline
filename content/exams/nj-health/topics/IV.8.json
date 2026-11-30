@@ -1,0 +1,99 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.8",
+  "facts": [
+    {
+      "id": "HIV8-01",
+      "statement": "Benefits from accident or health insurance for personal injuries or sickness are generally excluded from gross income, except to the extent they come from employer-paid premiums not taxed to the employee.",
+      "source": "usc-26-104-a",
+      "quote": "amounts received through accident or health insurance (or through an arrangement having the effect of accident or health insurance) for personal injuries or sickness",
+      "items": [
+        {
+          "id": "HIV8-01a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A self-employed plumber pays his own disability income premiums with after-tax dollars. He becomes disabled and receives benefits. How are the benefits taxed?",
+          "options": [
+            "They are taxed at half their value",
+            "They are received free of income tax",
+            "They are taxed as ordinary income",
+            "They are taxed once they exceed his premiums"
+          ],
+          "answer": 1,
+          "explanation": "Amounts received through accident or health insurance for injuries or sickness are excluded from gross income, unless they come from employer contributions not included in the employee's income."
+        }
+      ]
+    },
+    {
+      "id": "HIV8-02",
+      "statement": "Employer-provided coverage under an accident or health plan is not included in the employee's gross income.",
+      "source": "usc-26-106-a",
+      "quote": "gross income of an employee does not include employer-provided coverage under an accident or health plan",
+      "items": [
+        {
+          "id": "HIV8-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An employer pays the full premium for its employees' group health coverage. How is that premium treated for the employees?",
+          "options": [
+            "It is taxable above $5,000 a year",
+            "It is taxable only to highly paid employees",
+            "It is not part of their taxable income",
+            "It is reported as taxable wages"
+          ],
+          "answer": 2,
+          "explanation": "Employer-provided coverage under an accident or health plan is excluded from the employee's gross income."
+        }
+      ]
+    },
+    {
+      "id": "HIV8-03",
+      "statement": "Accident or health benefits an employee receives are included in income to the extent they come from employer contributions that weren't taxed to the employee, or are paid by the employer.",
+      "source": "usc-26-105-a",
+      "quote": "shall be included in gross income to the extent such amounts (1) are attributable to contributions by the employer",
+      "items": [
+        {
+          "id": "HIV8-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An employer pays the full premium for a group disability income plan, and the premiums are not taxed to employees. An employee becomes disabled and receives monthly benefits. How are the benefits taxed?",
+          "options": [
+            "They are tax-free to the employee",
+            "They are taxable to the employer instead",
+            "They are taxable after the first year",
+            "They are taxable income to the employee"
+          ],
+          "answer": 3,
+          "explanation": "Benefits attributable to employer contributions that weren't included in the employee's income are included in the employee's gross income."
+        }
+      ]
+    },
+    {
+      "id": "HIV8-04",
+      "statement": "Unreimbursed medical expenses are deductible only to the extent they exceed 7.5 percent of adjusted gross income.",
+      "source": "usc-26-213-a",
+      "quote": "to the extent that such expenses exceed 7.5 percent of adjusted gross income",
+      "items": [
+        {
+          "id": "HIV8-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A taxpayer with $60,000 of adjusted gross income paid $7,000 in unreimbursed medical expenses. Before other limits, how much can she deduct as medical expenses?",
+          "options": [
+            "$2,500",
+            "$4,500",
+            "$6,000",
+            "$7,000"
+          ],
+          "answer": 0,
+          "explanation": "Medical expenses are deductible to the extent they exceed 7.5% of AGI. 7.5% of $60,000 is $4,500, so $7,000 minus $4,500 leaves $2,500.",
+          "optionStyle": "ordered"
+        }
+      ]
+    }
+  ]
+}

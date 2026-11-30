@@ -1,0 +1,167 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.6",
+  "facts": [
+    {
+      "id": "HIV6-01",
+      "statement": "Under coordination of benefits, the primary plan pays its benefits as if the secondary plan did not exist.",
+      "source": "njac-11-4-28-6ac",
+      "quote": "The primary plan shall pay or provide its benefits as if the secondary plan or plans did not exist.",
+      "items": [
+        {
+          "id": "HIV6-01a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A person is covered by two group health plans. How does the primary plan figure its payment?",
+          "options": [
+            "By splitting the bill evenly with the other plan",
+            "After the secondary plan pays first",
+            "Only for costs the other plan denies",
+            "As if the other plan did not exist"
+          ],
+          "answer": 3,
+          "explanation": "The primary plan pays its benefits as if the secondary plan did not exist. The secondary plan then takes the primary's payment into account."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-02",
+      "statement": "The plan that covers a person as an employee, member, subscriber or retiree pays before the plan that covers the person as a dependent.",
+      "source": "njac-11-4-28-6ac",
+      "quote": "shall be determined before those of the plan which covers the person as a dependent",
+      "items": [
+        {
+          "id": "HIV6-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Maria is covered by her own employer's plan and as a dependent on her husband's plan. Which plan is primary for Maria's claims?",
+          "options": [
+            "Her own employer's plan",
+            "Her husband's plan",
+            "Whichever plan has the lower deductible",
+            "Whichever plan she enrolled in first"
+          ],
+          "answer": 0,
+          "explanation": "The plan covering the person as an employee pays before a plan covering the person as a dependent."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-03",
+      "statement": "For a child of parents who are not separated or divorced, the plan of the parent whose birthday comes earlier in the year pays first; the year of birth doesn't count.",
+      "source": "njac-11-4-28-6ac",
+      "quote": "The benefits of the plan of the parent whose birthday falls earlier in a year shall be determined before",
+      "items": [
+        {
+          "id": "HIV6-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A child is covered on both parents' plans. Mom was born June 5, 1985, and Dad was born March 20, 1988. The parents are married. Whose plan is primary for the child?",
+          "options": [
+            "Dad's, since he has the later birth year",
+            "Dad's, since his birthday comes earlier in the year",
+            "Mom's, since she is older",
+            "Mom's, since the mother's plan is primary by default"
+          ],
+          "answer": 1,
+          "explanation": "Under the birthday rule, the parent whose birthday (month and day) falls earlier in the year has the primary plan. Birth year doesn't matter."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-04",
+      "statement": "If both parents have the same birthday, the plan that has covered a parent longer pays first.",
+      "source": "njac-11-4-28-6ac",
+      "quote": "If both parents have the same birthday, the benefits of the plan which covered the parent longer shall be determined before",
+      "items": [
+        {
+          "id": "HIV6-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Married parents share the same birthday. Dad's plan has covered him for 8 years and Mom's for 3 years. Which plan is primary for their child?",
+          "options": [
+            "The plan with the larger network",
+            "The plans split the claim evenly",
+            "Dad's plan, which has covered its parent longer",
+            "Mom's plan, which is newer"
+          ],
+          "answer": 2,
+          "explanation": "When both parents have the same birthday, the plan that covered the parent longer is primary."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-05",
+      "statement": "For a child of divorced or separated parents, the custodial parent's plan pays first, then the plan of the custodial parent's spouse, then the noncustodial parent's plan.",
+      "source": "njac-11-4-28-6c",
+      "quote": "The plan of the spouse of the parent with the custody of the child shall have its benefits determined next",
+      "items": [
+        {
+          "id": "HIV6-05a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A child of divorced parents lives with her mother, who has remarried. All three adults have plans covering the child, and there is no court decree on health care. Which plan pays second?",
+          "options": [
+            "The father's plan",
+            "The mother's plan",
+            "The plan with the earliest birthday",
+            "The stepfather's plan"
+          ],
+          "answer": 3,
+          "explanation": "The custodial parent's plan pays first, then the plan of the custodial parent's spouse, then the noncustodial parent's plan."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-06",
+      "statement": "A plan covering a person as an active employee pays before a plan covering the person as a laid-off or retired employee.",
+      "source": "njac-11-4-28-6de",
+      "quote": "shall be determined before those of a plan which covers that person as a laid-off or retired employee",
+      "items": [
+        {
+          "id": "HIV6-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A man works part time with group health coverage and also has retiree coverage from his former employer. Which plan is primary?",
+          "options": [
+            "The plan from his current job",
+            "The retiree plan",
+            "The plan with the higher premium",
+            "The plan he has had longer"
+          ],
+          "answer": 0,
+          "explanation": "A plan covering someone as an active employee pays before a plan covering the person as a laid-off or retired employee."
+        }
+      ]
+    },
+    {
+      "id": "HIV6-07",
+      "statement": "If a person has continuation coverage under federal or state law and is also covered as an employee under another plan, the employee plan is primary and the continuation coverage is secondary.",
+      "source": "njac-11-4-28-6de",
+      "quote": "is primary and the continuation coverage is secondary",
+      "items": [
+        {
+          "id": "HIV6-07a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A woman keeps her old employer's coverage through continuation and then enrolls in her new employer's plan as an employee. Which plan is primary?",
+          "options": [
+            "Whichever plan she chooses",
+            "The new employer's plan",
+            "The continuation coverage",
+            "The plan with the earlier effective date"
+          ],
+          "answer": 1,
+          "explanation": "The plan covering her as an employee is primary and the continuation coverage is secondary."
+        }
+      ]
+    }
+  ]
+}

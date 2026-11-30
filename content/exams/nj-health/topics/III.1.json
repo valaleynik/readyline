@@ -1,0 +1,124 @@
+{
+  "exam": "nj-health",
+  "topic": "III.1",
+  "facts": [
+    {
+      "id": "HIII1-01",
+      "statement": "Medicare Part A helps cover inpatient hospital care, skilled nursing facility care, hospice care and home health care.",
+      "source": "cms-parts-of-medicare",
+      "quote": "Part A helps cover inpatient care in hospitals, skilled nursing facility care, hospice care, and home health care.",
+      "items": [
+        {
+          "id": "HIII1-01a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A beneficiary enrolled in Original Medicare is admitted to the hospital as an inpatient for three days. Which part of Medicare helps cover the stay?",
+          "options": [
+            "Part C",
+            "Part D",
+            "Part A",
+            "Part B"
+          ],
+          "answer": 2,
+          "explanation": "Part A (hospital insurance) helps cover inpatient hospital care, plus skilled nursing facility, hospice and home health care.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIII1-02",
+      "statement": "Medicare Part B helps cover doctors' services, outpatient care, home health care, durable medical equipment and many preventive services.",
+      "source": "cms-parts-of-medicare",
+      "quote": "Durable medical equipment (like wheelchairs, walkers, hospital beds, and other equipment)",
+      "items": [
+        {
+          "id": "HIII1-02a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A beneficiary enrolled in Original Medicare needs a walker after knee surgery. Which part of Medicare helps cover it?",
+          "options": [
+            "Part A",
+            "Part C",
+            "Part D",
+            "Part B"
+          ],
+          "answer": 3,
+          "explanation": "Part B (medical insurance) helps cover durable medical equipment such as walkers and wheelchairs, along with doctors' services and outpatient care.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIII1-03",
+      "statement": "Medicare Part D drug coverage is run by private insurance companies following Medicare's rules, joined alongside Original Medicare or through a Medicare Advantage plan with drug coverage.",
+      "source": "cms-parts-of-medicare",
+      "quote": "Plans that offer Medicare drug coverage are run by private insurance companies that follow rules set by Medicare.",
+      "items": [
+        {
+          "id": "HIII1-03a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Who runs the plans that provide Medicare Part D prescription drug coverage?",
+          "options": [
+            "Private insurers following Medicare's rules",
+            "Medicare itself, through federal offices",
+            "State Medicaid agencies under federal rules",
+            "Pharmacies under Social Security contracts"
+          ],
+          "answer": 0,
+          "explanation": "Part D plans are run by private insurance companies that follow rules set by Medicare."
+        }
+      ]
+    },
+    {
+      "id": "HIII1-04",
+      "statement": "Medicare Advantage (Part C) delivers Part A, Part B and usually Part D benefits through a Medicare-approved private plan, which may use a network and prior authorization.",
+      "source": "cms-parts-of-medicare",
+      "quote": "These “bundled” plans include Part A, Part B, and usually Part D.",
+      "items": [
+        {
+          "id": "HIII1-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client wants one private plan that bundles her hospital, medical and usually drug coverage instead of Original Medicare. What is this called?",
+          "options": [
+            "Medicaid",
+            "Medicare Advantage (Part C)",
+            "Medicare Supplement (Medigap)",
+            "Medicare Part B"
+          ],
+          "answer": 1,
+          "explanation": "Medicare Advantage plans are Medicare-approved private plans that bundle Part A, Part B and usually Part D.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIII1-05",
+      "statement": "Medicare is federal health insurance for people 65 and older and some people under 65 with certain disabilities or conditions.",
+      "source": "cms-parts-of-medicare",
+      "quote": "some people under 65 with certain disabilities or conditions",
+      "items": [
+        {
+          "id": "HIII1-05a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Who is eligible for Medicare?",
+          "options": [
+            "People 62 and older who have stopped working for pay",
+            "People of any age who don't have employer coverage",
+            "Seniors from 65 on, plus some younger adults who are disabled",
+            "People 65 and older whose incomes fall below a set limit"
+          ],
+          "answer": 2,
+          "explanation": "Medicare covers people 65 and older and some people under 65 with certain disabilities or conditions."
+        }
+      ]
+    }
+  ]
+}

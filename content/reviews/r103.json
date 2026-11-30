@@ -1,0 +1,326 @@
+[
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"Part A\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source states Part A helps cover inpatient care in hospitals; stem specifies Original Medicare, which rules out Part C.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Options are uniform single labels with no length, echo, or grammar cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"Part B\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source lists walkers explicitly under Part B durable medical equipment; Original Medicare excludes Part C.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Options are uniform single labels with no cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"Private insurers following Medicare's rules\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source: plans offering Medicare drug coverage are run by private insurance companies that follow rules set by Medicare.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Options are parallel in form and length; no stem echo points to A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"Yes, certain disabilities can qualify her\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source: Medicare covers some people under 65 with certain disabilities or conditions.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Stem states she has a 'qualifying disability' and option C echoes it ('certain disabilities can qualify her'); the stem effectively telegraphs the yes answer tied to disability.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"By the federal government and states together\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source: Medicaid is a joint federal and state program. Minor note: source says 'joint' program but does not separately address funding vs. administration; 'funded and run' is a reasonable reading.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Options are similar length and form; no strong echo or absolute-word cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII2-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "picked \"40, with 20 earned in the last 10 years\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "Source: generally 40 credits, 20 earned in the last 10 years ending with the year disability begins (20/40 Rule).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-103",
+    "detail": "All options share identical numeric structure; no cue identifies D.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII3-04a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

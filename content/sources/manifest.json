@@ -2603,6 +2603,114 @@
       "sha256": "2400777db70ea146a638a2b09e22eec9afb6e4e844832a415b131ff01147e497",
       "verifiedAgainstOfficial": false,
       "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C.; subsections a and b are contiguous on the page."
+    },
+    {
+      "id": "cms-parts-of-medicare",
+      "kind": "manual",
+      "citation": "Medicare.gov: Parts of Medicare",
+      "title": "Parts A, B, C and D; Medigap; Medicare vs. Medicaid",
+      "act": "Centers for Medicare & Medicaid Services, Medicare.gov (U.S. government work)",
+      "url": "https://www.medicare.gov/basics/get-started-with-medicare/medicare-basics/parts-of-medicare",
+      "retrievedAt": "2026-11-30",
+      "sha256": "f98935bdd3a0875c88ad978ff68712df3792a787d0dfa1dbab888cecd7e9a639",
+      "verifiedAgainstOfficial": true,
+      "note": "Retrieved from the official Medicare.gov site in the browser; page text verbatim, with video, link and navigation lines omitted."
+    },
+    {
+      "id": "ssa-disability-qualify",
+      "kind": "manual",
+      "citation": "SSA: How Does Someone Become Eligible? (Disability Benefits)",
+      "title": "SSDI eligibility, waiting period, work credits, definition of disability",
+      "act": "Social Security Administration, SSA.gov (U.S. government work)",
+      "url": "https://www.ssa.gov/benefits/disability/qualify.html",
+      "retrievedAt": "2026-11-30",
+      "sha256": "4770f0106449000b2a2b6e179664841db21e4ddad7953c6fee61db6c069329ff",
+      "verifiedAgainstOfficial": true,
+      "note": "Retrieved from the official SSA site in the browser; excerpt verbatim. Dollar amounts are for 2026 and change yearly."
+    },
+    {
+      "id": "njac-11-4-28-6ac",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-28.6(a)-(b)3",
+      "title": "Order of benefits: general rules and the birthday rule (excerpt)",
+      "act": "N.J.A.C. 11:4-28, Group Coordination of Benefits",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-28-6",
+      "retrievedAt": "2026-11-30",
+      "sha256": "c4432869d9945e57dc277acce76da0b67de14ffebce6e31e3234ecf0e2eb5965",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-28-6c",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-28.6(c)1-3",
+      "title": "Order of benefits: children of divorced or separated parents (excerpt)",
+      "act": "N.J.A.C. 11:4-28, Group Coordination of Benefits",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-28-6",
+      "retrievedAt": "2026-11-30",
+      "sha256": "79ca13fb4cda76829f6450924b6aecc07e4031ada97c474b79a148f8b9cba2d1",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-28-6de",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-28.6(d)-(e)",
+      "title": "Order of benefits: active vs. retired; continuation coverage (excerpt)",
+      "act": "N.J.A.C. 11:4-28, Group Coordination of Benefits",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-28-6",
+      "retrievedAt": "2026-11-30",
+      "sha256": "58d8f7d0057a71351e0b638b8b2f2ebe2a55f66dc00d4e4490542ca9457dc9b7",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "usc-26-104-a",
+      "kind": "statute",
+      "citation": "26 U.S.C. § 104(a)",
+      "title": "Compensation for injuries or sickness: exclusions (excerpt: a(1)-(3))",
+      "act": "Internal Revenue Code (Title 26, U.S. Code)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/104",
+      "retrievedAt": "2026-11-30",
+      "sha256": "cd96b05c31eb193359ba137303f98b7f9eb064ee6daa76c5ec3c85322894f115",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the U.S. Code."
+    },
+    {
+      "id": "usc-26-105-a",
+      "kind": "statute",
+      "citation": "26 U.S.C. § 105(a)",
+      "title": "Amounts received under accident and health plans (excerpt: a)",
+      "act": "Internal Revenue Code (Title 26, U.S. Code)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/105",
+      "retrievedAt": "2026-11-30",
+      "sha256": "bd7d61e2655967a0014619cd85e2188a7ed50c93251e43e1a06208dbd9ff1c2a",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the U.S. Code."
+    },
+    {
+      "id": "usc-26-106-a",
+      "kind": "statute",
+      "citation": "26 U.S.C. § 106(a)",
+      "title": "Contributions by employer to accident and health plans (excerpt: a)",
+      "act": "Internal Revenue Code (Title 26, U.S. Code)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/106",
+      "retrievedAt": "2026-11-30",
+      "sha256": "f63ee8bcb23eb4139a804a8d5853e03a2db6962749437b777464a7a13f2e8649",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the U.S. Code."
+    },
+    {
+      "id": "usc-26-213-a",
+      "kind": "statute",
+      "citation": "26 U.S.C. § 213(a)",
+      "title": "Medical expense deduction (excerpt: a)",
+      "act": "Internal Revenue Code (Title 26, U.S. Code)",
+      "url": "https://www.law.cornell.edu/uscode/text/26/213",
+      "retrievedAt": "2026-11-30",
+      "sha256": "f8be24d454f0639a56cdd5d51abccd676cf0986b91d72d0d8897abedb58b5b0f",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the U.S. Code."
     }
   ]
 }

@@ -1,0 +1,100 @@
+{
+  "exam": "nj-health",
+  "topic": "III.3",
+  "facts": [
+    {
+      "id": "HIII3-01",
+      "statement": "Social Security disability benefits generally have a five-month waiting period, with the first benefit paid for the sixth full month after the disability began.",
+      "source": "ssa-disability-qualify",
+      "quote": "Generally, there is a five-month waiting period and we’ll pay your first benefit in the sixth full month",
+      "items": [
+        {
+          "id": "HIII3-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker's qualifying disability began in January. Under the usual Social Security rule, for which month is the first disability benefit paid?",
+          "options": [
+            "February",
+            "April",
+            "July",
+            "January of the next year"
+          ],
+          "answer": 2,
+          "explanation": "There is generally a five-month waiting period, and the first benefit is paid for the sixth full month after the disability began.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HIII3-02",
+      "statement": "Social Security pays only for total disability, not partial or short-term disability.",
+      "source": "ssa-disability-qualify",
+      "quote": "We pay only for total disability. No benefits are payable for partial disability or for short-term disability.",
+      "items": [
+        {
+          "id": "HIII3-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker can do part of her job but not all of it, and expects to recover within four months. Will Social Security disability pay benefits?",
+          "options": [
+            "No, unless she has 40 work credits",
+            "No, her situation doesn't meet its definition",
+            "Yes, at a reduced partial rate",
+            "Yes, after a five-month waiting period"
+          ],
+          "answer": 1,
+          "explanation": "Social Security pays only for total disability. Nothing is paid for partial or short-term disability."
+        }
+      ]
+    },
+    {
+      "id": "HIII3-03",
+      "statement": "For Social Security disability, the condition must have lasted or be expected to last at least 12 consecutive months or result in death.",
+      "source": "ssa-disability-qualify",
+      "quote": "Your condition has lasted or is expected to last for at least one year (12 consecutive months) or to result in death",
+      "items": [
+        {
+          "id": "HIII3-03a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under Social Security's definition of disability, how long must the condition last or be expected to last, unless it is expected to result in death?",
+          "options": [
+            "At least 5 months",
+            "At least 6 months",
+            "At least 12 months",
+            "At least 24 months"
+          ],
+          "answer": 2,
+          "explanation": "The condition must have lasted, or be expected to last, at least 12 consecutive months or to result in death.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HIII3-04",
+      "statement": "Generally a worker needs 40 work credits, 20 of them earned in the 10 years ending with the year the disability begins (the 20/40 rule), though younger workers may qualify with fewer.",
+      "source": "ssa-disability-qualify",
+      "quote": "Generally, you need 40 credits, 20 of which were earned in the last 10 years ending with the year your disability begins.",
+      "items": [
+        {
+          "id": "HIII3-04a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Generally, how many Social Security work credits does a worker need for disability benefits, and how recent must some of them be?",
+          "options": [
+            "40, with 10 earned in the last 5 years",
+            "20, with 10 earned in the last 5 years",
+            "30, with 20 earned in the last 15 years",
+            "40, with 20 earned in the last 10 years"
+          ],
+          "answer": 3,
+          "explanation": "Generally a worker needs 40 credits, with 20 earned in the 10 years ending with the year the disability begins."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,650 @@
+[
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"Seniors from 65 on, plus some younger adults who are disabled\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source: Medicare is for anyone 65 and older and some people under 65 with certain disabilities or conditions. C matches (omits 'conditions' but still accurate).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Options are similar length and form; D partially echoes '65 and older' but adds an income test, so no giveaway cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIII1-05a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"As if the other plan did not exist\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (a)1: primary plan pays as if the secondary plan did not exist.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Mild: B ('after the secondary plan pays first') is logically self-contradictory and can be eliminated without knowledge, but the remaining three still require knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"Her own employer's plan\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (a)3: plan covering the person as employee is determined before plan covering her as a dependent.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Options are short and parallel; no cue points to A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"Dad's, since his birthday comes earlier in the year\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Birthday rule uses month/day only; Dad's March 20 precedes Mom's June 5, so Dad's plan is primary.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Paired options (two Dad, two Mom) give no cue; A is a deliberate trap on birth year, which source (b)3 explicitly rules out.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"Dad's plan, which has covered its parent longer\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (b)2: same birthday, the plan covering the parent longer is primary.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "C echoes 'covered' from the stem and is slightly longer, but D is a parallel plan-specific option; weak cue at most.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"The stepfather's plan\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (c): custodial parent first, spouse of custodial parent next, noncustodial parent last; stepfather pays second. Source does not mention court decrees, but stem's 'no court decree' only removes that exception.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Options parallel; C (birthday) is a plausible knowledge-based distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"The plan from his current job\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (d): plan covering active (not laid-off or retired) employee is primary over retiree plan. Minor caveat: rule is ignored if the other plan lacks the provision, but stem implies standard case.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Options are short and parallel; 'current job' vs 'retiree' needs the rule.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"The new employer's plan\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source (e): plan covering person as employee is primary, continuation coverage secondary (absent plan disagreement).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Options parallel in form; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV6-07a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"They are generally received income tax-free\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source 104(a)(3): amounts received through accident or health insurance for sickness/injury excluded from gross income unless attributable to employer contributions or paid by employer; self-paid with after-tax dollars, so excluded.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Correct option alone carries the hedge 'generally', a classic test-wise cue; other options state specific taxable rules.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"It is not part of their taxable income\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source 106(a): gross income of employee does not include employer-provided coverage under an accident or health plan.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "C is the only 'not taxable' option among three 'taxable' variants, a slight odd-one-out pattern, but options are similar length; weak cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"They are taxable income to the employee\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Source 105(a): amounts received attributable to employer contributions not included in employee income are included in gross income.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "A and D are direct opposites, narrowing to two, but nothing indicates which; stem's 'premiums are not taxed' could even lure toward A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "picked \"$2,500\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "7.5% x $60,000 = $4,500 floor; $7,000 - $4,500 = $2,500 deductible.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-104",
+    "detail": "Numeric options with plausible computation traps (floor amount, 10% floor gives $1,000 not listed, full amount); no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-105",
+    "detail": "picked \"They are received free of income tax\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-105",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-105",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-105",
+    "detail": "Options are parallel in form and similar length; no word echo, absolutes, or grammar cues point to B. The 'after-tax dollars' detail is a content cue requiring tax knowledge, not a test-taking cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV8-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

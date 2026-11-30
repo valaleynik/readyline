@@ -1,0 +1,53 @@
+{
+  "exam": "nj-health",
+  "topic": "III.2",
+  "facts": [
+    {
+      "id": "HIII2-01",
+      "statement": "Medicaid is a joint federal and state program that provides health coverage for certain low-income people, families and children, pregnant women, the elderly and people with disabilities.",
+      "source": "cms-parts-of-medicare",
+      "quote": "Medicaid is a joint federal and state program that provides health coverage for certain low-income people",
+      "items": [
+        {
+          "id": "HIII2-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How is Medicaid funded and run, compared with Medicare?",
+          "options": [
+            "By the federal government, as with Medicare",
+            "By private insurers under state contracts",
+            "By employers through payroll deductions",
+            "By the federal government and states together"
+          ],
+          "answer": 3,
+          "explanation": "Medicaid is a joint federal and state program for certain low-income people. Medicare is federal health insurance."
+        }
+      ]
+    },
+    {
+      "id": "HIII2-02",
+      "statement": "Medicaid can help pay Medicare premiums and other costs, and offers benefits such as nursing facility and home health services.",
+      "source": "cms-parts-of-medicare",
+      "quote": "assistance paying for Medicare premiums and other costs",
+      "items": [
+        {
+          "id": "HIII2-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A low-income Medicare beneficiary is struggling to pay her Medicare premiums. Which program may help pay them?",
+          "options": [
+            "Medicaid",
+            "Medicare Part D",
+            "Social Security Disability Insurance",
+            "Workers' compensation"
+          ],
+          "answer": 0,
+          "explanation": "Medicaid offers benefits that include help paying Medicare premiums and other costs for people who qualify.",
+          "optionStyle": "category"
+        }
+      ]
+    }
+  ]
+}
