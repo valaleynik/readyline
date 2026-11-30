@@ -11,8 +11,8 @@ Topics VI.1 to VI.6 reuse the Life bank (114 verified questions as of 2026-11-30
 
 | Topic | Plan |
 |---|---|
-| VI.7 Fraud | New facts from sources already saved: N.J.S.A. 17:33A-4, -5, -9 |
-| VI.8 Information Privacy | New facts from N.J.S.A. 17:23A-4 (saved) plus the rest of 17:23A |
+| VI.7 Fraud | Covered through the shared VI.4 Trade Practices topic (Life V.4 facts V4-60 to V4-65 quote N.J.S.A. 17:33A-4, -5, -9). No duplicate facts. |
+| VI.8 Information Privacy | Covered through the shared VI.4 topic (Life V4-73, N.J.S.A. 17:23A-4). Add more 17:23A facts to Life V.4 so both exams gain them. |
 
 ## To source (63 exam questions)
 

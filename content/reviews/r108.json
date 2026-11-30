@@ -1,0 +1,110 @@
+[
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "picked \"As an endorsement to the new policy\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "Source states the waiver must be in the form of an endorsement to the replacement policy; only A matches.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "Options are parallel in form and length; both A and D echo 'new' from the stem, so no single cue points to A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "picked \"Needing someone to physically assist\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "Source says determination shall not be more restrictive than requiring hands-on assistance of another person; C paraphrases this. A and D are more restrictive than allowed, B is unrelated.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-108",
+    "detail": "Options are similar length and parallel; D differs in form ('Being unable') but is not the key. No stem word echo favors C.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

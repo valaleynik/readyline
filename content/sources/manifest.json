@@ -2711,6 +2711,126 @@
       "sha256": "f8be24d454f0639a56cdd5d51abccd676cf0986b91d72d0d8897abedb58b5b0f",
       "verifiedAgainstOfficial": false,
       "note": "Excerpt extracted verbatim in the browser from the LII copy of the U.S. Code."
+    },
+    {
+      "id": "njac-11-4-34-23",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.23",
+      "title": "Replacement: preexisting and probationary periods waived",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-23",
+      "retrievedAt": "2026-11-30",
+      "sha256": "1868ef9b9f11a5c0dad2d28cb7e418b0aea5a1f2eb6fb1e8d83b53f74bc58d73",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-4a",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.4(a)1-3",
+      "title": "Renewability (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-4",
+      "retrievedAt": "2026-11-30",
+      "sha256": "09216eb2cb04cf4defed7124699e3d1b8465fabe62fd568a80d05116656493ab",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-4b1",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.41(b)1",
+      "title": "Limitations and exclusions: preexisting conditions (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-41",
+      "retrievedAt": "2026-11-30",
+      "sha256": "a0ac73d62e5a1178de2cb210845057cbba610ad820fb42ec02ba49264aea20d1",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-4b2",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.42(b)2",
+      "title": "Limitations and exclusions: mental disorders, Alzheimer's (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-42",
+      "retrievedAt": "2026-11-30",
+      "sha256": "c83cd2935f246587a690a45617c59ee90944d434fc4bf41637015f52ed35f3b2",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-5a1",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.51(a)1i",
+      "title": "Unintentional lapse: third-party designation (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-51",
+      "retrievedAt": "2026-11-30",
+      "sha256": "fad508a4d9e676dbdbcf84b21930d5907191dea0b1d3684347d7367eb570dfb9",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-5a2",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.52(a)2",
+      "title": "Unintentional lapse: notice before lapse (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-52",
+      "retrievedAt": "2026-11-30",
+      "sha256": "1699fa63a66aa132a1045d79615eb5e3c2b312f1cee7e5023252460c8c7544d7",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-11a",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.11(a)1",
+      "title": "Inflation protection offer (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-11",
+      "retrievedAt": "2026-11-30",
+      "sha256": "f83734f452fe11873c95ec7f8b930192be1e601b3d7425c62e762c40c858f582",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-25ab",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.25(a)-(b)",
+      "title": "Benefit triggers: ADLs and cognitive impairment (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-25",
+      "retrievedAt": "2026-11-30",
+      "sha256": "a0dd0a4d265ccdecadb333db8641a2c798cc740437201f3b7df1ccc7120de11d",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-25d",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.25(d)",
+      "title": "Benefit triggers: deficiency standard (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-25",
+      "retrievedAt": "2026-11-30",
+      "sha256": "9da87c4f096e0740ec3f4c077108279345ac6b7c6d32cc0e9203aad11a201795",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
+    },
+    {
+      "id": "njac-11-4-34-26a2",
+      "kind": "regulation",
+      "citation": "N.J.A.C. 11:4-34.262(a)2",
+      "title": "Qualified contracts: chronically ill individual (excerpt)",
+      "act": "N.J.A.C. 11:4-34, Long-Term Care Insurance",
+      "url": "https://www.law.cornell.edu/regulations/new-jersey/N-J-A-C-11-4-34-262",
+      "retrievedAt": "2026-11-30",
+      "sha256": "0dc03c753210e33fc66641ceae6c042d6d4d01bb7cf43a072cb920328cbc4493",
+      "verifiedAgainstOfficial": false,
+      "note": "Excerpt extracted verbatim in the browser from the LII copy of the N.J.A.C."
     }
   ]
 }

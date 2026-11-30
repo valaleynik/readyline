@@ -1,0 +1,218 @@
+[
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "picked \"No, the care began after the six-month limit\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Coverage began Jan 1; care starting Sept 1 is 8 months later, past the six-month point after which the source bars a preexisting-condition exclusion. Claim in D is fully supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Options are parallel in form and length (two Yes, two No); the answer requires knowing the six-month rule and doing the date math. No stem word echo in the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "picked \"A third person to get lapse notices, or a signed waiver\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Source requires a written designation of at least one additional person to receive lapse notice or a signed, dated waiver. B matches; it omits 'written/dated' but the substance is supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Mild cue only: B is the sole two-part 'X or Y' option and the only non-financial one (A, C, D are all money mechanisms), but lengths are similar and the distractors are plausible-sounding, so a no-knowledge guesser is not strongly led to B.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "picked \"It is waived to the extent the old policy satisfied it\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Source: replacing carrier shall waive preexisting/probationary periods for similar benefits to the extent satisfied under the original policy. A is fully supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "A is the only hedged/qualified option ('to the extent'), while B ('full length') and C ('any replacement') use absolute language; 'credit for time already served' is also the common-sense fair outcome, so a test-taker can pick A without knowing the rule.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "picked \"Yes, the cueing she needs for her safety counts\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "Source: for cognitive impairment, the deficiency standard may not be more restrictive than needing supervision or verbal cueing to protect the insured or others. C is supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-107",
+    "detail": "A and B introduce hospital stays that the stem never mentions and are obviously off-topic, leaving only C vs D; C's 'cueing she needs for her safety' closely paraphrases the stem's 'step-by-step reminders to keep her from getting hurt', giving a strong echo cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

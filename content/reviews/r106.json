@@ -1,0 +1,650 @@
+[
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"Guaranteed renewable\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source limits individual LTC renewal provisions to guaranteed renewable or noncancellable; only B appears.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Options parallel in form and length; no cue beyond knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"The carrier also can't raise what the insured pays\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: noncancellable bars changes to premium rate; guaranteed renewable allows class rate revisions. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Similar lengths; C only marginally longest; no echo or absolute cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"No, the need began more than six months after coverage started\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Jan 1 to Sep 1 is about 8 months, beyond the six-month limit in source. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "D is the longest option and the only one that reasons from the stem's dates, signaling it as the answer.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"Yes, Alzheimer's can't be excluded under that exclusion\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source explicitly bars excluding or limiting benefits on the basis of Alzheimer's. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Yes/No options balanced and similar in length; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"A third person to get lapse notices, or a signed waiver\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source requires a written third-party designation or signed waiver. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "B echoes 'lapse' from the stem ('lapse notices' vs 'unintentional lapse'); other options have no link to lapse.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"30 days\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: at least 30 days before lapse. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Numeric options in uniform form; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"5 percent\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: compounded annually at not less than five percent. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Numeric options in uniform form; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-07a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"It is waived to the extent already satisfied under the old policy\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: replacing carrier waives preexisting periods to the extent satisfied under the original policy. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "A is the longest and only qualified option; C ('doubled') and D are implausible on their face, and the stem's 'similar benefits' cue points to a waiver.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-08a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"Needing help with three activities of daily living\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: eligibility may not be more restrictive than deficiency in not more than three ADLs. Supported. Minor note: option A's 'unable to perform any ADL' is readable as either one ADL or all ADLs, but is wrong under both readings.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Options similar in form; 'three' is mid-range but not a strong cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-09a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"Transferring\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source lists transferring among required ADLs; the others are not listed. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Single-word options of uniform form; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-10a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"Yes, needing supervision or cueing due to cognitive impairment counts\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "unsupported: source counts supervision or verbal cueing only when 'needed in order to protect the insured or others'; the stem does not establish a protective need and option C omits that qualifier.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "C is the longest option, uses the source's technical terms ('supervision or cueing', 'cognitive impairment') that match the stem's dementia/reminding scenario, and A uses an extreme condition ('bedridden').",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-11a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "picked \"At least two\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Source: at least two ADLs for at least 90 days. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-106",
+    "detail": "Parallel numeric options; no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI6-12a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

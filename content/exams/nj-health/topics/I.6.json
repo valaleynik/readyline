@@ -1,0 +1,287 @@
+{
+  "exam": "nj-health",
+  "topic": "I.6",
+  "facts": [
+    {
+      "id": "HI6-01",
+      "statement": "An individual long-term care policy may only be guaranteed renewable or noncancellable.",
+      "source": "njac-11-4-34-4a",
+      "quote": "A policy issued to an individual shall not contain renewal provisions other than \"guaranteed renewable\" or \"noncancellable.\"",
+      "items": [
+        {
+          "id": "HI6-01a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which renewal provision may an individual long-term care policy in New Jersey use?",
+          "options": [
+            "Renewable for stated reasons only",
+            "Guaranteed renewable",
+            "Conditionally renewable",
+            "Optionally renewable"
+          ],
+          "answer": 1,
+          "explanation": "An individual long-term care policy can contain no renewal provisions other than guaranteed renewable or noncancellable.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HI6-02",
+      "statement": "Under a noncancellable long-term care policy, the carrier can't change any provision or the premium rate; under guaranteed renewable, rates may be revised by class.",
+      "source": "njac-11-4-34-4a",
+      "quote": "has no right to unilaterally make any change in any provision of the policy or in the premium rate",
+      "items": [
+        {
+          "id": "HI6-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How does a noncancellable long-term care policy differ from a guaranteed renewable one?",
+          "options": [
+            "The insured may cancel it without notice",
+            "The benefits rise with inflation automatically",
+            "The carrier also can't raise what the insured pays",
+            "The carrier may decline to renew it at age 80"
+          ],
+          "answer": 2,
+          "explanation": "With noncancellable coverage the carrier can't change any provision or the premium rate. Guaranteed renewable lets the carrier revise rates by class."
+        }
+      ]
+    },
+    {
+      "id": "HI6-03",
+      "statement": "A long-term care policy can't exclude a loss from a preexisting condition if the loss begins more than six months after the coverage effective date.",
+      "source": "njac-11-4-34-4b1",
+      "quote": "if that loss or confinement begins later than six months following the effective date of coverage",
+      "items": [
+        {
+          "id": "HI6-03a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A long-term care policy took effect January 1. The insured, who had a preexisting condition, needs care for it starting September 1. Can the policy exclude it?",
+          "options": [
+            "Yes, the exclusion can last up to 12 months",
+            "Yes, since she disclosed it when applying",
+            "No, unless it was treated in the last 5 years",
+            "No, the care began after the six-month limit"
+          ],
+          "answer": 3,
+          "explanation": "A long-term care policy can't exclude a preexisting condition loss that begins later than six months after coverage takes effect."
+        }
+      ]
+    },
+    {
+      "id": "HI6-04",
+      "statement": "A long-term care policy may limit mental or nervous disorders, but can't exclude or limit benefits based on Alzheimer's disease.",
+      "source": "njac-11-4-34-4b2",
+      "quote": "this shall not permit exclusion or limitation of benefits on the basis of Alzheimer's Disease",
+      "items": [
+        {
+          "id": "HI6-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A long-term care policy excludes mental and nervous disorders. The insured develops Alzheimer's disease and needs care. Is the care covered?",
+          "options": [
+            "Yes, Alzheimer's can't be excluded under that exclusion",
+            "No, Alzheimer's falls under the mental disorder exclusion",
+            "Yes, but at half the daily benefit",
+            "No, unless a rider for Alzheimer's was purchased"
+          ],
+          "answer": 0,
+          "explanation": "Long-term care policies may exclude mental or nervous disorders, but that exclusion can't be used to exclude or limit benefits for Alzheimer's disease."
+        }
+      ]
+    },
+    {
+      "id": "HI6-05",
+      "statement": "Before issuing an individual long-term care policy, the carrier must get either a written designation of at least one other person to receive lapse notices, or a signed waiver from the applicant.",
+      "source": "njac-11-4-34-5a1",
+      "quote": "a written designation of at least one person, in addition to the applicant, who is to receive notice of lapse or termination",
+      "items": [
+        {
+          "id": "HI6-05a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Before a carrier issues an individual long-term care policy, what must it receive from the applicant to protect against unintentional lapse?",
+          "options": [
+            "A lapse-protection rider bought at an extra cost",
+            "A third person to get lapse notices, or a signed waiver",
+            "An automatic bank draft set up to prevent any lapse",
+            "A larger first premium held to cover a later lapse"
+          ],
+          "answer": 1,
+          "explanation": "The carrier must receive a written designation of at least one other person to receive notice of lapse for nonpayment, or a signed waiver declining to name one."
+        }
+      ]
+    },
+    {
+      "id": "HI6-06",
+      "statement": "A long-term care policy can't lapse for nonpayment unless the carrier gives written notice at least 30 days before the lapse, and that notice can't be sent until the premium is 30 days past due.",
+      "source": "njac-11-4-34-5a2",
+      "quote": "at least 30 days before the effective date of the lapse or termination, has given written notice",
+      "items": [
+        {
+          "id": "HI6-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured misses a long-term care premium. At minimum, how far ahead of the lapse date must the carrier send written notice to the insured and the designated person?",
+          "options": [
+            "10 days",
+            "20 days",
+            "30 days",
+            "60 days"
+          ],
+          "answer": 2,
+          "explanation": "The carrier must give written notice at least 30 days before the lapse takes effect, and can't send it until the premium is 30 days overdue.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI6-07",
+      "statement": "Carriers must offer long-term care buyers inflation protection at least as favorable as benefits that increase annually, compounded at 5 percent or more.",
+      "source": "njac-11-4-34-11a",
+      "quote": "compounded annually at a rate not less than five percent",
+      "items": [
+        {
+          "id": "HI6-07a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A carrier must offer every long-term care buyer an inflation protection option. One acceptable option increases benefits each year compounded at a rate of at least:",
+          "options": [
+            "3 percent",
+            "4 percent",
+            "5 percent",
+            "7 percent"
+          ],
+          "answer": 2,
+          "explanation": "One acceptable option increases benefit levels annually, compounded at a rate not less than five percent.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI6-08",
+      "statement": "When a long-term care policy replaces another, the new carrier must waive preexisting condition and probationary periods to the extent they were already satisfied under the old policy.",
+      "source": "njac-11-4-34-23",
+      "quote": "This waiver must be in the form of an endorsement",
+      "items": [
+        {
+          "id": "HI6-08a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "When a replacing long-term care carrier waives preexisting condition and probationary periods already satisfied under the old policy, how must the waiver be provided?",
+          "options": [
+            "As an endorsement to the new policy",
+            "As a note in the producer's file",
+            "As a letter from the original carrier",
+            "As a statement on the new application"
+          ],
+          "answer": 0,
+          "explanation": "The waiver of periods already satisfied must be in the form of an endorsement to the replacement policy or certificate."
+        }
+      ]
+    },
+    {
+      "id": "HI6-09",
+      "statement": "Long-term care benefit eligibility can't be stricter than requiring a deficiency in no more than three activities of daily living, or cognitive impairment.",
+      "source": "njac-11-4-34-25ab",
+      "quote": "a deficiency in the ability to perform not more than three of the activities of daily living or the presence of cognitive impairment",
+      "items": [
+        {
+          "id": "HI6-09a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey's standards, what is the strictest benefit trigger a long-term care policy may use for physical impairment?",
+          "options": [
+            "Being unable to perform any activity of daily living",
+            "Needing help with three activities of daily living",
+            "Needing help with five activities of daily living",
+            "Being confined to a hospital for three days first"
+          ],
+          "answer": 1,
+          "explanation": "Eligibility can't be more restrictive than a deficiency in no more than three activities of daily living, or the presence of cognitive impairment."
+        }
+      ]
+    },
+    {
+      "id": "HI6-10",
+      "statement": "The activities of daily living a long-term care policy must include are at least bathing, continence, dressing, eating, toileting and transferring.",
+      "source": "njac-11-4-34-25ab",
+      "quote": "Activities of daily living shall include at least bathing, continence, dressing, eating, toileting and transferring",
+      "items": [
+        {
+          "id": "HI6-10a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which of these is one of the activities of daily living that a New Jersey long-term care policy must include?",
+          "options": [
+            "Shopping",
+            "Transferring",
+            "Driving",
+            "Managing money"
+          ],
+          "answer": 1,
+          "explanation": "The required activities of daily living are at least bathing, continence, dressing, eating, toileting and transferring. Driving, money management and shopping are not among them.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HI6-11",
+      "statement": "A deficiency in an activity of daily living can't be defined more strictly than needing another person's hands-on assistance, or for cognitive impairment, supervision or verbal cueing.",
+      "source": "njac-11-4-34-25d",
+      "quote": "Requiring the hands-on assistance of another person to perform the prescribed activities of daily living",
+      "items": [
+        {
+          "id": "HI6-11a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "For a physical impairment, what is the strictest test of a deficiency in an activity of daily living that a New Jersey long-term care policy may use?",
+          "options": [
+            "Needing help from a licensed nurse",
+            "Needing help during a hospital stay",
+            "Needing someone to physically assist",
+            "Being unable to do it even with help"
+          ],
+          "answer": 2,
+          "explanation": "A deficiency can't be defined more strictly than needing the hands-on assistance of another person (or, for cognitive impairment, supervision or verbal cueing)."
+        }
+      ]
+    },
+    {
+      "id": "HI6-12",
+      "statement": "For a tax-qualified long-term care contract, a chronically ill individual is someone certified as unable to perform at least two activities of daily living for at least 90 days, or needing substantial supervision due to severe cognitive impairment.",
+      "source": "njac-11-4-34-26a2",
+      "quote": "at least two activities of daily living for a period of at least 90 days due to a loss of functional capacity",
+      "items": [
+        {
+          "id": "HI6-12a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under a tax-qualified long-term care contract, a chronically ill individual includes someone certified as unable to perform how many activities of daily living for at least 90 days?",
+          "options": [
+            "At least one",
+            "At least two",
+            "At least three",
+            "At least four"
+          ],
+          "answer": 1,
+          "explanation": "A chronically ill individual is certified as unable to perform at least two activities of daily living for at least 90 days, or as needing substantial supervision because of severe cognitive impairment.",
+          "optionStyle": "ordered"
+        }
+      ]
+    }
+  ]
+}
