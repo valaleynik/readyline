@@ -1,0 +1,110 @@
+[
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "picked \"Flexible premium adjustable life\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "Stem says she can 'adjust the death benefit' and change how much she pays; option B is the only option repeating the stem word ('adjustable') and its 'flexible premium' wording mirrors 'change how much she pays'. The answer can be matched by words alone, without knowing what the products are.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "I1-21a",
+    "version": 4,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "picked \"18\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-87",
+    "detail": "Plain numeric options with no form cues. The order is shuffled (12, 16, 21, 18), so the answer is not the middle value or at an end of a sorted list.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "II1-51a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

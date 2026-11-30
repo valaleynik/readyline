@@ -168,10 +168,10 @@
       "items": [
         {
           "id": "I1-21a",
-          "version": 3,
+          "version": 5,
           "kind": "recall",
           "difficulty": 0,
-          "stem": "A policyowner can change how much she pays and when, and can raise or lower the death benefit. Which policy does she own?",
+          "stem": "A policyowner can change how much she pays and when, and may be able to raise or lower her coverage. Which policy does she own?",
           "options": [
             "Current assumption whole life",
             "Flexible premium adjustable life",
@@ -179,7 +179,7 @@
             "Modified premium whole life"
           ],
           "answer": 1,
-          "explanation": "The owner can change how much and when premiums are paid, and may adjust the amount of insurance. Fixed premiums describe traditional whole life, and a set term describes term insurance.",
+          "explanation": "Flexible premium adjustable life lets the owner vary the amount and timing of premiums, and may let the owner adjust the amount of insurance. Current assumption whole life has a required scheduled premium, limited pay whole life has fixed premiums for a set number of years, and modified premium whole life changes premiums on a set schedule.",
           "optionStyle": "category"
         }
       ]

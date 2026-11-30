@@ -50,7 +50,7 @@ export default function Home() {
               only appears once your answers back it up. Every question is traced to New Jersey insurance law.
             </p>
             <div className="ws-ctas">
-              <a href="/app" className="ws-btn ws-btn--go">Start studying free</a>
+              <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
               <a href="/nj-life-exam" className="ws-btn ws-btn--plain">See what's on the exam</a>
             </div>
             <p className="ws-fine">Free during the beta. No card needed.</p>
@@ -139,7 +139,7 @@ export default function Home() {
             <h2 id="start">Start with one lesson tonight</h2>
             <p>It takes about five minutes, and your first review is ready tomorrow.</p>
           </div>
-          <a href="/app" className="ws-btn ws-btn--go">Start studying free</a>
+          <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
         </div>
       </section>
     </Site>

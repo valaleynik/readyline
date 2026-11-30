@@ -60,7 +60,7 @@
       "title": "Payor benefit and additional insureds",
       "paragraphs": [
         "A payor benefit waives premiums due for an insured child if the payor becomes totally disabled or dies.",
-        "It can stop at a specified age of the insured child, and that age can't be earlier than 18.",
+        "The form may require the payor's total disability to begin before the child reaches a specified age, and that age can't be earlier than 18.",
         "Additional term benefits can cover the primary insured and additional insureds, built into the policy or added by rider."
       ],
       "facts": [
@@ -127,7 +127,7 @@
       "part": "Harder cases",
       "cases": [
         {
-          "question": "A payor benefit is written to stop when the child turns 16. Is that allowed?",
+          "question": "A payor benefit covers only disabilities that begin before the child turns 16. Is that allowed?",
           "options": [
             "No, it can't be earlier than 18",
             "Yes, any age can be chosen"

@@ -8,7 +8,8 @@ import type { Bank } from "../../src/engine/bank";
 import type { AnswerEvent, LearnerState } from "../../src/engine/types";
 import type { ExportedBank } from "../../src/content/export";
 import { activity, today as todayOf, type DayCell } from "../../src/session/today";
-import { nextDueAt } from "../../src/session/daily";
+import { MAX_PER_SESSION, nextDueAt } from "../../src/session/daily";
+import { SECONDS_PER_QUESTION } from "../../src/session/today";
 import { studyPlan } from "../../src/session/plan";
 import { baselineStatus, BASELINE_LENGTH } from "../../src/session/baseline";
 import { activeMock, mockAdvice, mockDeadline, mockResult, type MockSettings as Settings } from "../../src/session/mock";
@@ -64,6 +65,8 @@ export default function Home({
   const hour = new Date(now).getHours();
   const greet = hour < 12 ? "Good morning" : hour < 18 ? "Good afternoon" : "Good evening";
   const [manual, setManual] = useState(false);
+  const lessonsDone = Object.values(settings.lessons ?? {}).filter((l) => l.doneAt).length;
+  const fresh = state.answers === 0 && lessonsDone === 0;
 
   return (
     <div className="hm">
@@ -84,14 +87,27 @@ export default function Home({
         onSkipBaseline={() => onSettings({ ...settings, baselineSkipped: true })}
       />
 
-      <StudyGrid
+      {fresh && onLearn && (
+        <section className="rl-card hm-first" aria-labelledby="hm-first">
+          <p className="rl-overline" id="hm-first">New here?</p>
+          <h2 className="hm-first__title">Start with a lesson</h2>
+          <p className="hm-first__sub">
+            Lessons teach each rule through a client story before you practice it. The first one takes about five minutes.
+          </p>
+          <button className="rl-btn rl-btn--secondary" onClick={onLearn}>
+            Open the lessons
+          </button>
+        </section>
+      )}
+
+      {!fresh && <StudyGrid
         events={events}
         examAt={settings.examAt}
         goal={settings.weeklyGoal ?? DEFAULT_WEEKLY_GOAL}
         onGoal={(g) => onSettings({ ...settings, weeklyGoal: g })}
-      />
+      />}
 
-      <section className="rl-card hm-rings" aria-labelledby="hm-rings">
+      {!fresh && <section className="rl-card hm-rings" aria-labelledby="hm-rings">
         <div className="hm-rings__head">
           <p className="rl-overline" id="hm-rings">
             Chapters
@@ -111,11 +127,11 @@ export default function Home({
             </div>
           ))}
         </div>
-      </section>
+      </section>}
 
       <div className="hm__row">
         <ExamCard state={state} bank={bank} settings={settings} onSettings={onSettings} />
-        <ReadinessCard data={data} state={state} bank={bank} events={events} examAt={settings.examAt} />
+        {!fresh && <ReadinessCard data={data} state={state} bank={bank} events={events} examAt={settings.examAt} />}
         <MockCard state={state} bank={bank} data={data} events={events} settings={settings} onMock={onMock} onOpenMock={onOpenMock} />
       </div>
 
@@ -199,6 +215,8 @@ function TodayCard({
     );
   const parts = [t.newLeft > 0 ? plural(t.newLeft, "new fact") : null, t.due > 0 ? plural(t.due, "review") : null].filter(Boolean);
   const resuming = t.answeredToday > 0;
+  const backlog = t.newLeft + t.due > MAX_PER_SESSION;
+  const sessionMinutes = Math.max(1, Math.round((Math.min(t.newLeft + t.due, MAX_PER_SESSION) * SECONDS_PER_QUESTION) / 60));
   return (
     <section className="hm-today" aria-labelledby="hm-today">
       <p className="rl-overline">{resuming ? "Today · keep going" : "Today"}</p>
@@ -206,7 +224,9 @@ function TodayCard({
         {parts.length ? parts.join(" and ") : "A few questions to finish"}
       </h2>
       <p className="hm-today__sub">
-        About {plural(t.minutes, "minute")}. {resuming ? `${plural(t.answeredToday, "question")} done already today.` : "Reviews are timed to just before you'd forget."}
+        {backlog
+          ? `More than one session's worth. This session takes the ${MAX_PER_SESSION} most urgent, about ${plural(sessionMinutes, "minute")}; the rest wait for your next one.`
+          : `About ${plural(t.minutes, "minute")}. ${resuming ? `${plural(t.answeredToday, "question")} done already today.` : "Reviews are timed to just before you'd forget."}`}
       </p>
       <button className="rl-btn rl-btn--primary hm-today__go" onClick={onStart} autoFocus>
         {resuming ? "Continue today's session" : "Start today's session"}

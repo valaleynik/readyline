@@ -7,6 +7,9 @@
 import { useEffect, useState } from "react";
 import type { Bank } from "../../src/engine/bank";
 import type { ExportedBank, DisplayItem } from "../../src/content/export";
+
+/** Missed questions listed before "Show all", so a rough first mock isn't a wall of 70 questions. */
+const REVIEW_PREVIEW = 12;
 import { mockDeadline, type MockRecord, type mockResult } from "../../src/session/mock";
 
 const clock = (ms: number) => {
@@ -223,6 +226,8 @@ export function MockDone({
   const byKey = new Map(data.items.map((i) => [i.key, i]));
   const passFrac = bank.passScore / bank.blueprint.scoredItems;
   const review = [...r.missed, ...r.unanswered];
+  const [showAll, setShowAll] = useState(false);
+  const shown = showAll ? review : review.slice(0, REVIEW_PREVIEW);
   return (
     <section className="mk mk--done" aria-labelledby="mk-score">
       <div className="mk__body">
@@ -289,7 +294,7 @@ export function MockDone({
             <h2 className="mk__h">Go over these ({review.length})</h2>
             <p className="rl-muted mk__note">Tap one to see the answer. They&apos;re already in your sessions to relearn.</p>
             <ol className="mk-review">
-              {review.map((k) => {
+              {shown.map((k) => {
                 const it = byKey.get(k)!;
                 const fact = data.facts[it.factId];
                 const mine = mock.answers[k];
@@ -312,6 +317,11 @@ export function MockDone({
                 );
               })}
             </ol>
+            {review.length > shown.length && (
+              <button className="rl-btn rl-btn--secondary mk__more" onClick={() => setShowAll(true)}>
+                Show all {review.length}
+              </button>
+            )}
           </>
         )}
         <div className="mk__actions">

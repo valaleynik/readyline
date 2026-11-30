@@ -56,7 +56,7 @@
       "big": "Who pays, who's in",
       "paragraphs": [
         "Group life premiums may be paid from the employer's funds, from funds contributed by insured employees, or from both.",
-        "If employees contribute nothing, the policy is noncontributory and must cover all eligible employees, except those who reject it in writing.",
+        "If employees contribute nothing, the policy is noncontributory and must cover all eligible employees, except those who reject it in writing. The insurer may still exclude or limit someone whose evidence of insurability isn't satisfactory.",
         "A nonqualified deferred compensation plan is a plan that defers compensation. The term doesn't include qualified employer plans like 401(a) plans."
       ],
       "facts": [
@@ -113,8 +113,8 @@
         },
         {
           "option": 3,
-          "tag": "Made up",
-          "why": "No medical exam condition applies here."
+          "tag": "Too strict",
+          "why": "Coverage isn't conditioned on every employee passing an exam, though the insurer may exclude or limit someone whose evidence of insurability isn't satisfactory."
         }
       ]
     },

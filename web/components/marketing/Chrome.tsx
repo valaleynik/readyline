@@ -12,7 +12,7 @@ export function SiteHeader() {
           <a href="/nj-life-exam" className="ws-hide-sm">The exam</a>
           <a href="/for-agencies" className="ws-hide-sm">For agencies</a>
           <a href="/app" className="ws-signin">Sign in</a>
-          <a href="/app" className="ws-btn ws-btn--go ws-btn--sm">Start free</a>
+          <a href="/app?signup" className="ws-btn ws-btn--go ws-btn--sm">Start free</a>
         </nav>
       </div>
     </header>

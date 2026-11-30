@@ -23,7 +23,7 @@ enrich("II.1-04-annuity-waivers", length="long", before_checks=[
     P("The insurer waived a surrender charge for the owner's terminal illness. Can it bill that charge later if she lives longer than expected?", ["No, a waived charge can't be recovered later", "Yes, if she recovers"], 0,
       "Right. A waived surrender charge can't be assessed retroactively.", "Not quite. The insurer may not later recover a charge it waived.", ["II1-43"]),
     P("The insurer wants a third medical opinion to confirm the owner's terminal illness. Who pays for it?", ["The insurer", "The owner"], 0,
-      "Right. Any second or third opinion it requires is at its expense.", "Not quite. The insurer pays for any extra opinions it requires.", ["II1-42"])),
+      "Right. Any second or third opinion it requires is at its expense.", "Not quite. The insurer pays for any extra opinions it requires.", ["II1-42"]), part="Check the details"),
   C("II1-43b"), C("II1-40a")])
 
 enrich("II.2-11-universal-life-fine-print", length="long", numbers=["90"], before_checks=[

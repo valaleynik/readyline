@@ -32,7 +32,7 @@ export function PassChanceCard({ bank, events, examAt }: { bank: Bank; events: A
           Likely score {pc.scoreRange![0]} to {pc.scoreRange![1]} of {pc.scoredItems}. Passing is {pc.passScore}.
         </p>
         <p className="chanceNote">
-          How we know: on your last {pc.check.checked} answers the model expected {pct(pc.check.predicted)} correct and you
+          How we know: on your last {pc.check.checked} answers we expected {pct(pc.check.predicted)} correct and you
           got {pct(pc.check.actual)}.
         </p>
       </div>
@@ -45,7 +45,7 @@ export function PassChanceCard({ bank, events, examAt }: { bank: Bank; events: A
       <div className="chanceValue">Not yet</div>
       <p className="chanceNote">
         {pc.needMore === null
-          ? "Your recent results don't match what the model predicted, so it won't guess yet. It adjusts as you keep studying."
+          ? "Your recent answers don't line up with our estimate yet, so we're holding off on a number. It settles as you keep studying."
           : `About ${pc.needMore} more answers${focus ? `, mostly in ${focus.code}. ${focus.name}` : ""}, and we can give you a number you can trust.`}
       </p>
       <ul className="checks">

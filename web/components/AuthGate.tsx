@@ -119,7 +119,10 @@ export default function AuthGate({ data, view = "study" }: { data: ExportedBank;
         initialMode="reset"
       />
     );
-  if (!session || !store) return <AuthScreen api={api!} linkError={initialLinkError} />;
+  if (!session || !store) {
+    const wantsSignup = typeof window !== "undefined" && new URLSearchParams(window.location.search).has("signup");
+    return <AuthScreen api={api!} linkError={initialLinkError} initialMode={wantsSignup ? "signup" : "signin"} />;
+  }
   const accountLinks = (
     <>
       {view === "agency" ? <a href="/app">Study</a> : manages ? <a href="/agency">Agency dashboard</a> : null}

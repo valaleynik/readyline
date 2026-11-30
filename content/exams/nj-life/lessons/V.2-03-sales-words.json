@@ -53,7 +53,7 @@
       "type": "rule",
       "big": "The words, exactly",
       "paragraphs": [
-        "Insurance consultant: paid to give advice about the benefits, advantages or disadvantages of insurance policies. Attorneys, CPAs and bank trust officers paid no commission are excluded.",
+        "Insurance consultant: paid to give advice about the benefits, advantages or disadvantages of insurance policies. Attorneys, CPAs and bank trust officers are excluded if they're paid no commission or brokerage fee for it.",
         "Solicit: attempting to sell insurance, or urging a person to apply for a particular kind of insurance from a particular insurer.",
         "Negotiate: conferring with or advising a purchaser about the substantive terms of a particular policy, by someone who sells or obtains insurance for purchasers.",
         "A producer license does not by itself give the holder authority to represent or commit an insurer."
@@ -103,7 +103,7 @@
           ],
           "answer": 0,
           "right": "Right. CPAs paid no commission are excluded.",
-          "wrong": "Not quite. Attorneys, CPAs and bank trust officers paid no commission are excluded.",
+          "wrong": "Not quite. Attorneys, CPAs and bank trust officers are excluded if they're paid no commission or brokerage fee for it.",
           "facts": [
             "V2-10"
           ]

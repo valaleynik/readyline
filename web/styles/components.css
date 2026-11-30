@@ -45,7 +45,7 @@
 .rl-card { background: var(--surface); border: 0; border-radius: var(--radius-lg); padding: 24px; }
 .rl-card--dark { background: var(--brand-midnight); color: var(--ink-inverse); }
 .rl-card--dark .rl-overline, .rl-card--dark .rl-muted { color: var(--ink-inverse-muted); }
-.rl-overline { font: 600 12px/20px var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-muted); margin: 0; }
+.rl-overline { font: 600 14px/20px var(--font-sans); color: var(--ink-muted); margin: 0; }
 .rl-big { font: 700 31px/36px var(--font-display); letter-spacing: -0.03em; margin: 8px 0; }
 .rl-muted { color: var(--ink-muted); font-size: 13px; line-height: 20px; margin: 0; }
 .rl-readyline { height: 4px; background: var(--hairline); border-radius: 2px; position: relative; margin: 16px 0 8px; }

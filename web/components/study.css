@@ -107,7 +107,7 @@ button:focus-visible { outline: none; box-shadow: var(--focus-ring); }
 .sections tr.weak td { background: var(--bad-bg); }
 
 .chance { border: 0; background: var(--surface); border-radius: var(--radius-lg); padding: 24px; margin: 0 0 24px; }
-.chanceTitle { font: 600 12px/20px var(--font-sans); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); }
+.chanceTitle { font: 600 14px/20px var(--font-sans); color: var(--muted); }
 .chanceValue { font: 700 31px/36px var(--font-display); letter-spacing: -0.03em; margin: 8px 0; }
 .chance.locked .chanceValue { color: var(--muted); }
 .chanceNote { font-size: 14px; color: var(--muted); margin: 4px 0; }
