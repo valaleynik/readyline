@@ -15,24 +15,39 @@ const root = fileURLToPath(new URL("../../content", import.meta.url));
 export function loadLiveBank(exam = "nj-life"): { bank: Bank; blueprint: Blueprint; live: ItemMeta[]; drafts: number } {
   const blueprint = JSON.parse(readFileSync(join(root, "exams", exam, "blueprint.json"), "utf8")) as Blueprint;
   const verified = new Set(validateContent(root).verified);
-  const dir = join(root, "exams", exam, "topics");
   const live: ItemMeta[] = [];
   let drafts = 0;
-  if (existsSync(dir)) {
-    for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
-      const t = JSON.parse(readFileSync(join(dir, f), "utf8")) as TopicFile;
-      for (const fact of t.facts)
-        for (const it of fact.items) {
-          if (it.retired) continue;
-          if (!verified.has(it.id)) {
-            drafts++;
-            continue;
-          }
-          live.push({ key: `${it.id}@${it.version}`, factId: fact.id, topic: t.topic, b: it.difficulty, group: it.group, enemies: it.enemies });
+  for (const { file, topic } of topicFiles(exam, blueprint)) {
+    const t = JSON.parse(readFileSync(file, "utf8")) as TopicFile;
+    for (const fact of t.facts)
+      for (const it of fact.items) {
+        if (it.retired) continue;
+        if (!verified.has(it.id)) {
+          drafts++;
+          continue;
         }
-    }
+        live.push({ key: `${it.id}@${it.version}`, factId: fact.id, topic, b: it.difficulty, group: it.group, enemies: it.enemies });
+      }
   }
   return { bank: new Bank(blueprint, live), blueprint, live, drafts };
+}
+
+/** The topic files that feed an exam: its own, plus any topic it reuses from another exam (mapped to its own code). */
+export function topicFiles(exam: string, blueprint: Blueprint): { file: string; topic: string }[] {
+  const out: { file: string; topic: string }[] = [];
+  const dir = join(root, "exams", exam, "topics");
+  if (existsSync(dir))
+    for (const f of readdirSync(dir).filter((x) => x.endsWith(".json"))) {
+      const t = JSON.parse(readFileSync(join(dir, f), "utf8")) as TopicFile;
+      out.push({ file: join(dir, f), topic: t.topic });
+    }
+  for (const s of blueprint.sections)
+    for (const t of s.topics)
+      if (t.from) {
+        const file = join(root, "exams", t.from.exam, "topics", `${t.from.topic}.json`);
+        if (existsSync(file)) out.push({ file, topic: t.code });
+      }
+  return out;
 }
 
 /** How far the live bank is from filling the blueprint. */

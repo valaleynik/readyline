@@ -1,6 +1,8 @@
 export interface BlueprintTopic {
   code: string;
   name: string;
+  /** Reuse another exam's topic (same law tested on both exams): its facts and items count here too. */
+  from?: { exam: string; topic: string };
 }
 
 export interface BlueprintSection {

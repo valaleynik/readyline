@@ -1,0 +1,294 @@
+{
+  "code": "NJ-HEALTH",
+  "name": "New Jersey Accident and Health Producer Examination",
+  "administrator": "PSI Services LLC for NJ Department of Banking and Insurance",
+  "scoredItems": 88,
+  "passPercent": 70,
+  "timeMinutes": 210,
+  "optionsPerItem": 4,
+  "provenance": {
+    "topics": "PSI NJ Accident & Health Producer Content Outline, as reproduced at staterequirement.com/new-jersey-insurance-license-exam (retrieved 2026-11-30)",
+    "itemCounts": "Xcel Solutions NJ Life and Health exam breakdown, xcelsolutions.com/new-jersey/insurance-license/requirements (retrieved 2026-11-30): 14/20/3/4/9/25/13 = 88",
+    "verifiedAgainstPrimary": false,
+    "note": "Section VI is the same common-law section as the Life exam's Section V (25 items each), so topics VI.1 to VI.6 reuse the Life bank's V.1 to V.6 facts and items (see 'from'). VI.7 Fraud and VI.8 Information Privacy are listed separately on this outline and get their own topics. PSI's primary outline file was not reachable; confirm at test-takers.psiexams.com/njins before launch."
+  },
+  "sections": [
+    {
+      "code": "I",
+      "name": "Types of Policies",
+      "items": 14,
+      "topics": [
+        {
+          "code": "I.1",
+          "name": "Disability Income"
+        },
+        {
+          "code": "I.2",
+          "name": "Accidental Death and Dismemberment"
+        },
+        {
+          "code": "I.3",
+          "name": "Medical Expense Insurance"
+        },
+        {
+          "code": "I.4",
+          "name": "Medicare Supplement Policies"
+        },
+        {
+          "code": "I.5",
+          "name": "Group Insurance"
+        },
+        {
+          "code": "I.6",
+          "name": "Long Term Care"
+        },
+        {
+          "code": "I.7",
+          "name": "Cancer Plans"
+        },
+        {
+          "code": "I.8",
+          "name": "Critical Illness Plans"
+        },
+        {
+          "code": "I.9",
+          "name": "Worksite Plans"
+        }
+      ]
+    },
+    {
+      "code": "II",
+      "name": "Policy Provisions, Clauses, and Riders",
+      "items": 20,
+      "topics": [
+        {
+          "code": "II.1",
+          "name": "Mandatory Provisions"
+        },
+        {
+          "code": "II.2",
+          "name": "Optional Provisions"
+        },
+        {
+          "code": "II.3",
+          "name": "Other Provisions and Clauses"
+        },
+        {
+          "code": "II.4",
+          "name": "Riders"
+        },
+        {
+          "code": "II.5",
+          "name": "Rights of Renewability"
+        }
+      ]
+    },
+    {
+      "code": "III",
+      "name": "Social Insurance",
+      "items": 3,
+      "topics": [
+        {
+          "code": "III.1",
+          "name": "Medicare"
+        },
+        {
+          "code": "III.2",
+          "name": "Medicaid"
+        },
+        {
+          "code": "III.3",
+          "name": "Social Security Benefits"
+        }
+      ]
+    },
+    {
+      "code": "IV",
+      "name": "Other Insurance Concepts",
+      "items": 4,
+      "topics": [
+        {
+          "code": "IV.1",
+          "name": "Total, Partial, and Residual Disability"
+        },
+        {
+          "code": "IV.2",
+          "name": "Owner's Rights"
+        },
+        {
+          "code": "IV.3",
+          "name": "Dependent Children Benefits"
+        },
+        {
+          "code": "IV.4",
+          "name": "Primary and Contingent Beneficiaries"
+        },
+        {
+          "code": "IV.5",
+          "name": "Modes of Premium Payments"
+        },
+        {
+          "code": "IV.6",
+          "name": "Nonduplication and Coordination of Benefits"
+        },
+        {
+          "code": "IV.7",
+          "name": "Occupational vs. Nonoccupational"
+        },
+        {
+          "code": "IV.8",
+          "name": "Tax Treatment of Premiums and Proceeds of Insurance Contracts"
+        },
+        {
+          "code": "IV.9",
+          "name": "Managed Care"
+        },
+        {
+          "code": "IV.10",
+          "name": "Workers Compensation"
+        },
+        {
+          "code": "IV.11",
+          "name": "Subrogation"
+        }
+      ]
+    },
+    {
+      "code": "V",
+      "name": "Field Underwriting Procedures",
+      "items": 9,
+      "topics": [
+        {
+          "code": "V.1",
+          "name": "Completing application and obtaining necessary signatures"
+        },
+        {
+          "code": "V.2",
+          "name": "Explaining sources of insurability information"
+        },
+        {
+          "code": "V.3",
+          "name": "Initial premium payment and receipt and consequences of the receipt"
+        },
+        {
+          "code": "V.4",
+          "name": "Submitting application (and initial premium if collected) to company for underwriting"
+        },
+        {
+          "code": "V.5",
+          "name": "Assuring delivery of policy and related documents to client"
+        },
+        {
+          "code": "V.6",
+          "name": "Explaining policy and its provisions, riders, exclusions, and ratings to clients"
+        },
+        {
+          "code": "V.7",
+          "name": "Replacement"
+        },
+        {
+          "code": "V.8",
+          "name": "Contract law"
+        }
+      ]
+    },
+    {
+      "code": "VI",
+      "name": "New Jersey Laws, Rules, and Regulations Common to Life, Accident and Health, Property, and Casualty Insurance",
+      "items": 25,
+      "topics": [
+        {
+          "code": "VI.1",
+          "name": "State Regulatory Jurisdiction",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.1"
+          }
+        },
+        {
+          "code": "VI.2",
+          "name": "Definitions",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.2"
+          }
+        },
+        {
+          "code": "VI.3",
+          "name": "Licensing",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.3"
+          }
+        },
+        {
+          "code": "VI.4",
+          "name": "Trade Practices",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.4"
+          }
+        },
+        {
+          "code": "VI.5",
+          "name": "Guaranty Associations",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.5"
+          }
+        },
+        {
+          "code": "VI.6",
+          "name": "Ethics",
+          "from": {
+            "exam": "nj-life",
+            "topic": "V.6"
+          }
+        },
+        {
+          "code": "VI.7",
+          "name": "Fraud"
+        },
+        {
+          "code": "VI.8",
+          "name": "Information Privacy"
+        }
+      ]
+    },
+    {
+      "code": "VII",
+      "name": "New Jersey Laws, Rules, and Regulations Pertinent to Accident and Health Insurance Only",
+      "items": 13,
+      "topics": [
+        {
+          "code": "VII.1",
+          "name": "Marketing Methods and Practices"
+        },
+        {
+          "code": "VII.2",
+          "name": "Policy Clauses and Provisions"
+        },
+        {
+          "code": "VII.3",
+          "name": "Medicare supplement plans"
+        },
+        {
+          "code": "VII.4",
+          "name": "Temporary disability law"
+        },
+        {
+          "code": "VII.5",
+          "name": "Health Insurance Reform Markets"
+        },
+        {
+          "code": "VII.6",
+          "name": "The Health Care Claims Authorization Processing and Payment Act"
+        },
+        {
+          "code": "VII.7",
+          "name": "Group Health Coverage"
+        }
+      ]
+    }
+  ]
+}

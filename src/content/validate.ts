@@ -61,7 +61,13 @@ export function validateContent(root: string): ValidationReport {
 
   for (const exam of readdirSync(join(root, "exams"))) {
     const bp = JSON.parse(readFileSync(join(root, "exams", exam, "blueprint.json"), "utf8")) as Blueprint;
-    const topics = new Set(bp.sections.flatMap((s) => s.topics.map((t) => t.code)));
+    const topics = new Set(bp.sections.flatMap((s) => s.topics.filter((t) => !t.from).map((t) => t.code)));
+    for (const t of bp.sections.flatMap((s) => s.topics))
+      if (t.from) {
+        const src = join(root, "exams", t.from.exam, "blueprint.json");
+        const ok = existsSync(src) && (JSON.parse(readFileSync(src, "utf8")) as Blueprint).sections.some((s) => s.topics.some((x) => x.code === t.from!.topic && !x.from));
+        if (!ok) err(`${exam}/blueprint.json`, `topic ${t.code} reuses ${t.from.exam} ${t.from.topic}, which doesn't exist`);
+      }
     const topicDir = join(root, "exams", exam, "topics");
     if (!existsSync(topicDir)) continue;
 
