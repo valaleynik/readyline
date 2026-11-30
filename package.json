@@ -14,7 +14,8 @@
     "export": "tsx src/content/export.ts && python3 scripts/build-llms.py",
     "dev": "next dev web",
     "build": "next build web",
-    "tokens": "node scripts/build-tokens.mjs"
+    "tokens": "node scripts/build-tokens.mjs",
+    "lesson-effect": "tsx src/learn/effect-cli.ts"
   },
   "devDependencies": {
     "@fontsource/inter": "^5.1.0",
