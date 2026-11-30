@@ -1,0 +1,100 @@
+{
+  "exam": "nj-health",
+  "topic": "I.2",
+  "facts": [
+    {
+      "id": "HI2-01",
+      "statement": "Accidental death and dismemberment benefits are payable if the loss occurs within 90 days of the accident, and the policy doesn't have to be in force at the time of loss.",
+      "source": "njac-11-4-16-6c16",
+      "quote": "Accidental death and dismemberment benefits shall be payable if the loss occurs within 90 days from the date of the accident.",
+      "items": [
+        {
+          "id": "HI2-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured is injured in a car accident and dies from the injuries 60 days later. Will the AD&D benefit be paid?",
+          "options": [
+            "No, the death has to happen at the accident scene",
+            "Yes, the death came within 90 days of the accident",
+            "No, the death came too long after the accident",
+            "Yes, at half the principal sum for a later death"
+          ],
+          "answer": 1,
+          "explanation": "AD&D benefits are payable if the loss occurs within 90 days from the date of the accident."
+        }
+      ]
+    },
+    {
+      "id": "HI2-02",
+      "statement": "For AD&D benefits, the insured doesn't have to be disabled and the policy doesn't have to be in force at the time of the loss.",
+      "source": "njac-11-4-16-6c16",
+      "quote": "There shall be no requirement that the insured be disabled or that the policy be in force at the time of loss.",
+      "items": [
+        {
+          "id": "HI2-02a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured is hurt in an accident while her AD&D policy is in force. The policy lapses, and she loses a hand from the injury 45 days after the accident. Is the dismemberment covered?",
+          "options": [
+            "Yes, if she reinstates the policy within 31 days",
+            "No, a dismemberment has to happen at the accident",
+            "Yes, since the loss came within 90 days of the accident",
+            "No, coverage has to be in force on the date of the loss"
+          ],
+          "answer": 2,
+          "explanation": "The policy doesn't have to be in force at the time of loss, as long as the loss occurs within 90 days of an accident that happened while it was."
+        }
+      ]
+    },
+    {
+      "id": "HI2-03",
+      "statement": "An accident only policy pays for death, dismemberment, disability, or medical care caused by accident; a single dismemberment benefit must be at least $500.",
+      "source": "njac-11-4-16-6f",
+      "quote": "a single dismemberment amount shall be at least $ 500",
+      "items": [
+        {
+          "id": "HI2-03a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under an accident only policy, what is the smallest benefit New Jersey allows for a single dismemberment?",
+          "options": [
+            "$250",
+            "$500",
+            "$1,000",
+            "$2,000"
+          ],
+          "answer": 1,
+          "explanation": "A single dismemberment amount must be at least $500. Accidental death and double dismemberment amounts must be at least $1,000.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI2-04",
+      "statement": "Under an accident only policy, the accidental death and double dismemberment amount must be at least $1,000 and a single dismemberment amount at least $500.",
+      "source": "njac-11-4-16-6f",
+      "quote": "Accidental death and double dismemberment amounts under such a policy shall be at least $ 1,000",
+      "items": [
+        {
+          "id": "HI2-04a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey's minimum standards for accident only coverage, what is the smallest amount allowed for accidental death?",
+          "options": [
+            "$500",
+            "$1,000",
+            "$5,000",
+            "$10,000"
+          ],
+          "answer": 1,
+          "explanation": "Accidental death and double dismemberment amounts must be at least $1,000. A single dismemberment amount must be at least $500.",
+          "optionStyle": "ordered"
+        }
+      ]
+    }
+  ]
+}

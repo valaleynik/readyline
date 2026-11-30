@@ -1,0 +1,30 @@
+{
+  "exam": "nj-health",
+  "topic": "I.4",
+  "facts": [
+    {
+      "id": "HI4-02",
+      "statement": "Medicare supplement policies and policies sold by direct response must give a 30-day right to return the policy for a premium refund.",
+      "source": "njac-11-4-16-6c1",
+      "quote": "With respect to Medicare supplement policies and policies issued pursuant to direct response solicitation",
+      "items": [
+        {
+          "id": "HI4-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client buys a Medicare supplement policy. How long does she have after delivery to return it for a full premium refund?",
+          "options": [
+            "10 days",
+            "20 days",
+            "30 days",
+            "60 days"
+          ],
+          "answer": 2,
+          "explanation": "Medicare supplement and direct response policies give a 30-day right to return. Most other individual health policies give 10 days.",
+          "optionStyle": "ordered"
+        }
+      ]
+    }
+  ]
+}

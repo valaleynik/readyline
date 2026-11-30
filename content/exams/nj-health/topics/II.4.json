@@ -1,0 +1,77 @@
+{
+  "exam": "nj-health",
+  "topic": "II.4",
+  "facts": [
+    {
+      "id": "HII4-01",
+      "statement": "An option to buy additional insurance can only be included in a noncancellable or guaranteed renewable policy.",
+      "source": "njac-11-4-16-6c20",
+      "quote": "The option can only be included in a policy which is noncancellable or guaranteed renewable.",
+      "items": [
+        {
+          "id": "HII4-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer wants to add an option to purchase additional insurance to a disability policy. Which policies can carry it?",
+          "options": [
+            "Noncancellable or guaranteed renewable",
+            "Conditionally renewable or cancellable",
+            "Optionally renewable or yearly term",
+            "Short-term or nonrenewable"
+          ],
+          "answer": 0,
+          "explanation": "An option to purchase additional insurance can only be included in a policy that is noncancellable or guaranteed renewable.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HII4-02",
+      "statement": "Before each option date, the insurer must notify the insured that additional insurance is available, in time to exercise it.",
+      "source": "njac-11-4-16-6c20",
+      "quote": "Prior to each option date, the insurer shall notify the insured of the availability of the additional insurance.",
+      "items": [
+        {
+          "id": "HII4-02a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insured's disability policy has a guaranteed insurability option. What must the insurer do before each option date?",
+          "options": [
+            "Order a new medical exam ahead of the option",
+            "Notify the insured that the option is coming up",
+            "Notify the insured's employer of the option",
+            "Raise the premium ahead of the option date"
+          ],
+          "answer": 1,
+          "explanation": "Before each option date the insurer must notify the insured of the additional insurance in time to exercise the option."
+        }
+      ]
+    },
+    {
+      "id": "HII4-03",
+      "statement": "A guaranteed insurability option can add coverage without evidence of insurability only of a kind directly comparable to the base policy.",
+      "source": "njac-11-4-16-6c20",
+      "quote": "of a kind directly comparable to the kind of coverage provided by the basic policy to which the option is attached",
+      "items": [
+        {
+          "id": "HII4-03a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured's disability income policy has a guaranteed insurability option. What can she buy under it without evidence of insurability?",
+          "options": [
+            "A conversion to permanent life insurance",
+            "A rider adding medical expense benefits",
+            "More of the kind of coverage the policy already has",
+            "Coverage of a different kind, up to the same amount"
+          ],
+          "answer": 2,
+          "explanation": "The option may add coverage without evidence of insurability only of a kind directly comparable to the base policy.",
+          "optionStyle": "category"
+        }
+      ]
+    }
+  ]
+}

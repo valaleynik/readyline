@@ -1,0 +1,148 @@
+{
+  "exam": "nj-health",
+  "topic": "I.1",
+  "facts": [
+    {
+      "id": "HI1-01",
+      "statement": "Disability income coverage pays periodic weekly or monthly benefits for a specified period while the insured is disabled by sickness, injury or both.",
+      "source": "njac-11-4-16-6d1",
+      "quote": "provides for periodic payments, weekly or monthly, for a specified period during the continuance of disability",
+      "items": [
+        {
+          "id": "HI1-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A nurse wants a policy that replaces part of her paycheck with monthly checks if an illness or injury keeps her out of work. Which coverage fits?",
+          "options": [
+            "Disability income",
+            "Hospital indemnity",
+            "Accident only",
+            "Medicare supplement"
+          ],
+          "answer": 0,
+          "explanation": "Disability income coverage makes periodic weekly or monthly payments for a set period while the insured is disabled by sickness or injury.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HI1-02",
+      "statement": "For a disability income policy with a benefit period of one year or less, the elimination period can be no more than 90 days.",
+      "source": "njac-11-4-16-6d1",
+      "quote": "(1) 90 days in the case of coverage providing a benefit of one year or less",
+      "items": [
+        {
+          "id": "HI1-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A disability income policy pays benefits for up to 12 months. Under New Jersey's minimum standards, what is the longest elimination period it can have?",
+          "options": [
+            "30 days",
+            "90 days",
+            "180 days",
+            "2 years"
+          ],
+          "answer": 1,
+          "explanation": "With a benefit period of one year or less, the elimination period can't exceed 90 days. Longer benefit periods allow 180 days or 2 years.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI1-03",
+      "statement": "For a disability income benefit period over one year but not over two years, the elimination period can be no more than 180 days.",
+      "source": "njac-11-4-16-6d1",
+      "quote": "(2) 180 days in the case of coverage providing a benefit of more than one year but not greater than two years",
+      "items": [
+        {
+          "id": "HI1-03a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A disability income policy pays benefits for up to 2 years. What is the longest elimination period New Jersey allows?",
+          "options": [
+            "30 days",
+            "90 days",
+            "180 days",
+            "1 year"
+          ],
+          "answer": 2,
+          "explanation": "For a benefit period over one year and up to two years, the elimination period can't exceed 180 days.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI1-04",
+      "statement": "A period of disability begins on the date the disability starts, not on the date of first medical treatment.",
+      "source": "njac-11-4-16-6c14",
+      "quote": "A period of disability shall not be based on the date of first medical treatment.",
+      "items": [
+        {
+          "id": "HI1-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured became disabled on March 1 but didn't see a doctor until March 10. When does the period of disability begin?",
+          "options": [
+            "When the insurer receives the claim",
+            "When the elimination period ends",
+            "March 10, when treatment began",
+            "March 1, when the disability began"
+          ],
+          "answer": 3,
+          "explanation": "A period of disability begins on the date the disability commences. It can't be based on the date of first medical treatment."
+        }
+      ]
+    },
+    {
+      "id": "HI1-05",
+      "statement": "A recurrent disability provision can't require more than six months between disabilities, and a later disability from an unrelated cause isn't a recurrence.",
+      "source": "njac-11-4-16-6c11",
+      "quote": "no such provision shall specify that a recurrent disability be separated by a period greater than six months",
+      "items": [
+        {
+          "id": "HI1-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under a recurrent disability provision, what is the longest gap between two disabilities that a policy may use to define a recurrence?",
+          "options": [
+            "30 days",
+            "90 days",
+            "Six months",
+            "One year"
+          ],
+          "answer": 2,
+          "explanation": "A recurrent disability provision can't require the disabilities to be separated by more than six months. An unrelated cause starts a new disability.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI1-06",
+      "statement": "A later disability due to an unrelated cause is not a recurrent disability.",
+      "source": "njac-11-4-16-6c11",
+      "quote": "A subsequent disability due to an unrelated cause is not a recurrent disability.",
+      "items": [
+        {
+          "id": "HI1-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Two months after recovering from a back injury, an insured is disabled again by a heart attack. Under a recurrent disability provision, how is the second disability treated?",
+          "options": [
+            "As a recurrence, since it came within six months",
+            "As a new disability, since the cause is unrelated",
+            "As a recurrence, if the same doctor treats it",
+            "As a new disability, after a 30-day wait"
+          ],
+          "answer": 1,
+          "explanation": "A later disability from an unrelated cause is not a recurrent disability, even within six months."
+        }
+      ]
+    }
+  ]
+}

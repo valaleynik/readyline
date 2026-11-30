@@ -1,0 +1,147 @@
+{
+  "exam": "nj-health",
+  "topic": "II.3",
+  "facts": [
+    {
+      "id": "HII3-01",
+      "statement": "Most individual health policies must let the policyholder return the policy within 10 days of delivery for a full premium refund, for any reason.",
+      "source": "njac-11-4-16-6c1",
+      "quote": "the right to return the policy within 10 days of its delivery and to have the premium refunded",
+      "items": [
+        {
+          "id": "HII3-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A producer delivers an individual major medical policy sold face to face. How long does the client have to return it for a full refund?",
+          "options": [
+            "10 days",
+            "20 days",
+            "30 days",
+            "45 days"
+          ],
+          "answer": 0,
+          "explanation": "Most individual health policies give a 10-day free look. Medicare supplement and direct response policies give 30 days.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII3-02",
+      "statement": "During the free look period, the policyholder can return the policy and get the premium back if not satisfied for any reason.",
+      "source": "njac-11-4-16-6c1",
+      "quote": "if, after examination of the policy, the policyholder is not satisfied for any reason",
+      "items": [
+        {
+          "id": "HII3-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client returns her new health policy on day 6, saying she just changed her mind. What does the insurer owe her?",
+          "options": [
+            "A refund of the premium",
+            "Nothing, since there was no defect",
+            "A refund minus a short-rate charge",
+            "A credit toward a different policy"
+          ],
+          "answer": 0,
+          "explanation": "Within the free look period the policyholder can return the policy for any reason and have the premium refunded."
+        }
+      ]
+    },
+    {
+      "id": "HII3-03",
+      "statement": "A sickness definition may include a probationary period of up to 30 days from the coverage effective date, but not for newborns covered from birth.",
+      "source": "njac-11-4-16-4a2",
+      "quote": "A definition may provide for a probationary period that will not exceed 30 days from the effective date",
+      "items": [
+        {
+          "id": "HII3-03a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An individual health policy's sickness definition includes a probationary period. What is the longest it may be?",
+          "options": [
+            "10 days",
+            "30 days",
+            "90 days",
+            "1 year"
+          ],
+          "answer": 1,
+          "explanation": "A probationary period can't exceed 30 days from the effective date of coverage, and it doesn't apply to newborns covered from birth.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII3-04",
+      "statement": "With a simplified application, a preexisting condition can't be defined more broadly than symptoms in the year before coverage or treatment or advice in the five years before.",
+      "source": "njac-11-4-16-4a3",
+      "quote": "within a five year period preceding the effective date of the coverage",
+      "items": [
+        {
+          "id": "HII3-04a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer uses a simplified application. How far back may its preexisting condition definition reach for conditions a physician treated or advised on?",
+          "options": [
+            "Six months",
+            "One year",
+            "Two years",
+            "Five years"
+          ],
+          "answer": 3,
+          "explanation": "With a simplified application, the limit is symptoms within one year before coverage, or advice or treatment from a physician within five years before.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII3-05",
+      "statement": "Preexisting conditions can't be defined or applied in an individual health benefits plan.",
+      "source": "njac-11-4-16-4a3",
+      "quote": "Preexisting conditions shall not be defined or applied in a health insurance policy that is a health benefits plan.",
+      "items": [
+        {
+          "id": "HII3-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Can a New Jersey individual health benefits plan exclude a member's preexisting condition?",
+          "options": [
+            "Yes, for the first 12 months of coverage",
+            "Yes, if it was disclosed on the application",
+            "No, unless it began within the past year",
+            "No, the plan can't apply one at all"
+          ],
+          "answer": 3,
+          "explanation": "Preexisting conditions can't be defined or applied in a policy that is a health benefits plan. The limits on preexisting condition definitions apply to other plans."
+        }
+      ]
+    },
+    {
+      "id": "HII3-06",
+      "statement": "Accident definitions must use results language, not an accidental means test or words like external, violent, visible wounds.",
+      "source": "njac-11-4-16-4a1",
+      "quote": "shall be defined to employ \"result\" language and shall not include words which establish an accidental means test",
+      "items": [
+        {
+          "id": "HII3-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured strains his back lifting a box the usual way, and the injury itself was unexpected. Under New Jersey's required definition of accident, why is this covered?",
+          "options": [
+            "The definition looks at whether the result was accidental",
+            "The definition requires visible external wounds",
+            "The definition requires the cause to be accidental",
+            "The definition covers only violent events"
+          ],
+          "answer": 0,
+          "explanation": "New Jersey requires results language: an unexpected injury counts even if the act causing it was intentional and ordinary. An accidental means test is not allowed."
+        }
+      ]
+    }
+  ]
+}

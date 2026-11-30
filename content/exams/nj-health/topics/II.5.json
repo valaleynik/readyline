@@ -1,0 +1,99 @@
+{
+  "exam": "nj-health",
+  "topic": "II.5",
+  "facts": [
+    {
+      "id": "HII5-01",
+      "statement": "Guaranteed renewable insurance lets the insured renew by paying premiums until at least age 50 (or 5 years if issued after 44); the insurer can't change provisions but can change premium rates by class.",
+      "source": "njac-11-4-16-4a15",
+      "quote": "except that the insurer may make changes in premium rates by classes",
+      "items": [
+        {
+          "id": "HII5-01a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insured holds a guaranteed renewable policy. What can the insurer change while it is in force?",
+          "options": [
+            "Nothing at all, including premiums",
+            "Premium rates for a whole class of insureds",
+            "The benefits of this insured's policy",
+            "The renewal right, if claims run high"
+          ],
+          "answer": 1,
+          "explanation": "Under a guaranteed renewable policy, the insurer can't change provisions unilaterally, but it may change premium rates by classes."
+        }
+      ]
+    },
+    {
+      "id": "HII5-02",
+      "statement": "Noncancellable insurance lets the insured renew at the premiums set in the policy until at least age 50 (or 5 years if issued after 44), and the insurer can change nothing, including the premium.",
+      "source": "njac-11-4-16-4a16",
+      "quote": "by the timely payment of premiums set forth in the policy until at least age 50",
+      "items": [
+        {
+          "id": "HII5-02a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Under a noncancellable policy, what can the insurer change while the policy is in force?",
+          "options": [
+            "The benefit amount at renewal",
+            "The renewal age, with 31 days' notice",
+            "No provision, including the premium",
+            "Premium rates for a whole class"
+          ],
+          "answer": 2,
+          "explanation": "A noncancellable policy keeps the premiums set in the policy, and the insurer can't unilaterally change any provision. Guaranteed renewable allows class rate changes.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HII5-03",
+      "statement": "A guaranteed renewable policy issued after age 44 must be renewable for at least five years from issue.",
+      "source": "njac-11-4-16-4a15",
+      "quote": "in the case of a policy issued after age 44 for at least five years from the date of issue",
+      "items": [
+        {
+          "id": "HII5-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A guaranteed renewable policy is issued to a 47-year-old. For how long, at minimum, must the insured be able to renew it?",
+          "options": [
+            "Until age 65",
+            "At least one year from issue",
+            "Until age 50",
+            "At least five years from issue"
+          ],
+          "answer": 3,
+          "explanation": "Guaranteed renewable means renewable until at least 50, or for a policy issued after age 44, at least five years from issue."
+        }
+      ]
+    },
+    {
+      "id": "HII5-05",
+      "statement": "Acceptable stated reasons for nonrenewal include a change to a more hazardous occupation.",
+      "source": "njac-11-4-16-4a17",
+      "quote": "Change of the insured's occupation to an occupation classified as more hazardous than the original occupation",
+      "items": [
+        {
+          "id": "HII5-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A policy is nonrenewable for stated reasons only. Which of these may the policy list as a reason not to renew?",
+          "options": [
+            "The insured moved to another New Jersey town",
+            "The insured took up a riskier line of work",
+            "The insured filed several large claims",
+            "The insured's health got worse"
+          ],
+          "answer": 1,
+          "explanation": "Acceptable stated reasons include fraud, a specified age, discontinuing the form statewide, and a change to a more hazardous occupation. Claims or declining health are not on the list."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,123 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.1",
+  "facts": [
+    {
+      "id": "HIV1-01",
+      "statement": "During the first year of disability, total disability can't be defined more strictly than the inability to do the insured's own occupation.",
+      "source": "njac-11-4-16-4a9",
+      "quote": "during the first year of disability in a policy that provides disability income benefits than the inability of the insured to engage in his own occupation",
+      "items": [
+        {
+          "id": "HIV1-01a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A surgeon injures her hand and can't operate, though she could teach. Eight months into the disability, what is the strictest definition of total disability her policy may apply?",
+          "options": [
+            "Unable to do any job she is trained for",
+            "Unable to leave her home",
+            "Unable to do her own job as a surgeon",
+            "Unable to do any job at all"
+          ],
+          "answer": 2,
+          "explanation": "In the first year, total disability can't be defined more strictly than the inability to engage in one's own occupation."
+        }
+      ]
+    },
+    {
+      "id": "HIV1-02",
+      "statement": "After the first year, total disability can't be defined more strictly than the inability to do any job the insured is qualified for by education, training or experience.",
+      "source": "njac-11-4-16-4a9",
+      "quote": "any employment or occupation for which the insured is qualified by reason of education, training or experience",
+      "items": [
+        {
+          "id": "HIV1-02a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "After the first year of disability, what is the strictest definition of total disability a policy may use?",
+          "options": [
+            "Unable to do any job paying at least half as much",
+            "Unable to do any job within 25 miles of home",
+            "Unable to do any job after finishing rehabilitation",
+            "Unable to do any job suited to training or experience"
+          ],
+          "answer": 3,
+          "explanation": "After the first year, total disability can't be stricter than the inability to work in any job for which the insured is qualified by education, training or experience. Any occupation whatsoever is too strict."
+        }
+      ]
+    },
+    {
+      "id": "HIV1-03",
+      "statement": "Partial disability is the inability to perform one or more, but not all, of the major duties of one's job, or may be tied to time worked, hours or compensation.",
+      "source": "njac-11-4-16-4a10",
+      "quote": "inability to perform one or more but not all of the \"major\", \"important\", or \"essential\" duties",
+      "items": [
+        {
+          "id": "HIV1-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An accountant can still meet clients but can no longer sit long enough to prepare returns, one of his main duties. Which disability definition fits?",
+          "options": [
+            "Partial disability",
+            "Total disability",
+            "Presumptive disability",
+            "Recurrent disability"
+          ],
+          "answer": 0,
+          "explanation": "Partial disability is the inability to perform one or more, but not all, of the major duties of the occupation.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIV1-04",
+      "statement": "Residual disability is defined by the insured's reduction in earnings, and the policy may require a qualification period of continuous total disability first.",
+      "source": "njac-11-4-16-4a11",
+      "quote": "\"Residual disability\" shall be defined in relation to the individual's reduction in earnings",
+      "items": [
+        {
+          "id": "HIV1-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A dentist returns to work part time after an injury, earning 40% less. Which disability benefit is based on that loss of earnings?",
+          "options": [
+            "Accidental disability",
+            "Residual disability",
+            "Total disability",
+            "Recurrent disability"
+          ],
+          "answer": 1,
+          "explanation": "Residual disability is defined by the reduction in earnings. Partial disability is tied to duties or time worked.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIV1-05",
+      "statement": "A residual disability benefit may require a qualification period of continuous total disability, which can be longer than the total disability elimination period.",
+      "source": "njac-11-4-16-4a11",
+      "quote": "during which the insured must be continuously totally disabled before residual disability benefits are payable",
+      "items": [
+        {
+          "id": "HIV1-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A disability policy has a qualification period for its residual disability benefit. What must happen during that period?",
+          "options": [
+            "The insured must complete rehabilitation",
+            "The insured must pay an extra premium",
+            "The insured must be continuously totally disabled",
+            "The insured must work at least half time"
+          ],
+          "answer": 2,
+          "explanation": "The qualification period is a time of continuous total disability before residual benefits are payable."
+        }
+      ]
+    }
+  ]
+}

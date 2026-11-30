@@ -1,0 +1,78 @@
+{
+  "exam": "nj-health",
+  "topic": "I.3",
+  "facts": [
+    {
+      "id": "HI3-01",
+      "statement": "Hospital confinement indemnity coverage pays a daily benefit on an indemnity basis for at least 31 days per confinement, at least $40 a day, with no elimination period over three days.",
+      "source": "njac-11-4-16-6e",
+      "quote": "provides daily benefits on an indemnity basis for a period of not less than 31 days during one period of hospital confinement",
+      "items": [
+        {
+          "id": "HI3-01a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A policy pays $100 for each day the insured is an inpatient, whatever the bill. What is this coverage called?",
+          "options": [
+            "Hospital surgical schedule",
+            "Hospital major medical",
+            "Hospital confinement indemnity",
+            "Hospital expense reimbursement"
+          ],
+          "answer": 2,
+          "explanation": "Hospital confinement indemnity pays daily benefits on an indemnity basis, a set amount per day, rather than reimbursing actual charges.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HI3-02",
+      "statement": "A hospital confinement indemnity policy must pay at least $40 a day and can't have an elimination period longer than three days.",
+      "source": "njac-11-4-16-6e",
+      "quote": "Contains no elimination period greater than three days.",
+      "items": [
+        {
+          "id": "HI3-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What is the longest elimination period New Jersey allows on a hospital confinement indemnity policy?",
+          "options": [
+            "One day",
+            "Three days",
+            "Seven days",
+            "Thirty days"
+          ],
+          "answer": 1,
+          "explanation": "Hospital confinement indemnity coverage can have no elimination period greater than three days, and must pay at least $40 a day.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI3-03",
+      "statement": "Successive hospital stays from the same or related causes count as one period of confinement if readmission comes within 90 days (or a longer period tied to the policy's hospital days, up to 180).",
+      "source": "njac-11-4-16-4a6",
+      "quote": "successive confinements due to the same or related causes, when discharge from and readmission to the hospital occurs within a period of time not more than 90 days",
+      "items": [
+        {
+          "id": "HI3-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured is discharged after a stay for pneumonia and readmitted for the same pneumonia 30 days later. How does a policy using the standard definition treat the two stays?",
+          "options": [
+            "As one period of confinement",
+            "As two separate confinements",
+            "As a new claim with a new deductible",
+            "As an outpatient follow-up"
+          ],
+          "answer": 0,
+          "explanation": "Successive confinements from the same or related causes, with readmission within 90 days, can count as one period of confinement.",
+          "optionStyle": "category"
+        }
+      ]
+    }
+  ]
+}

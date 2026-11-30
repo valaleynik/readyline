@@ -1,0 +1,596 @@
+[
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Yes, since the loss came within 90 days of the accident\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source states AD&D is payable if loss occurs within 90 days of the accident and the policy need not be in force at time of loss; C is fully supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Options are balanced in length and form (two Yes, two No); 90-day figure is not cued by the stem's 45 days without knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Death, dismemberment, disability and medical care\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source says accident only coverage provides death, dismemberment, disability, or hospital/medical care 'singly or in combination', so the combinations in A, B and C are also permissible benefit sets. Stem 'which benefits may... include' does not exclude them.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "A (death and dismemberment without medical), B (medical without disability) and C (disability without death) are all allowed under 'singly or in combination'; none is wrong per the source.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "D is the longest option and the only one different in form (an inclusive list with no 'without' clause); 'all of the above' style option.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Hospital confinement indemnity\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source defines hospital confinement indemnity as daily benefits on an indemnity basis during hospital confinement; $100/day meets the $40 minimum. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Other options are not defined in this source, but each names a different coverage type (surgical schedule, major medical, expense reimbursement) that does not pay a flat daily amount.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "All options share the 'Hospital ...' form and similar length; 'whatever the bill' mildly hints at indemnity but requires some knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI3-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Medicare supplement\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source defines Medicare supplement coverage as a health policy sold to a Medicare-eligible person designed primarily to supplement Medicare. Supported (the 'private' aspect is implied by it being a health insurance policy).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Stem phrase 'help pay costs that Original Medicare leaves' is a plain-language paraphrase of 'supplement', so a layperson can pick D from meaning alone; Part A and Medicaid are obviously not private policies.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Noncancellable or guaranteed renewable\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source: option can only be included in a policy which is noncancellable or guaranteed renewable. Verbatim support.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "All four options are parallel pairs of renewability types of similar length; no obvious cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Notify the insured that the option is coming up\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source: prior to each option date, the insurer shall notify the insured of the availability of the additional insurance. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Mild cues only: A conflicts with the idea of 'guaranteed insurability' and D is implausible, but B vs C still requires knowing who is notified.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Added coverage of the same kind as her policy\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source: additional coverage without evidence of insurability only of a kind directly comparable to the basic policy. 'Same kind' is a fair paraphrase of 'directly comparable'.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "C is the longest option and the commonsense reading of an option attached to a policy (adds more of the same); D uses the absolute 'any kind she chooses', A and B introduce unrelated coverage lines.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Noncancellable\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source defines noncancellable as the right to continue by paying premiums set forth in the policy, with no unilateral change to any provision. Note: 'never' overstates the source, which guarantees this only until at least age 50 (or 5 years if issued after 44).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Guaranteed renewable is not defined in this source, and the source treats 'noncancellable and guaranteed renewable' as a synonym for noncancellable, so D cannot be ruled out from the source alone (it is wrong only by outside knowledge that GR allows class premium increases).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Four parallel renewability labels of similar length; the C/D distinction needs content knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Nonrenewable for stated reasons only\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source defines nonrenewable for stated reasons only as limiting nonrenewal to stated reasons including fraud, specified age, and discontinuance of the form in the State. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Word echo: stem says 'limits the insurer's nonrenewal to reasons', and only A contains 'nonrenewable' and 'reasons'; A is also the longest and the only multi-word descriptive label.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Unable to do her own job as a surgeon\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Eight months is within the first year, where total disability may not be defined more restrictively than inability to engage in own occupation. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Options parallel in form and length; the 'could teach' detail lures toward A, so knowledge of the first-year rule is required. Note cross-item cue: option A here states the after-first-year standard that is the key to HIV1-02a.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "picked \"Unable to do any job suited to training or experience\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "Source: after the first year, total disability may not be defined more restrictively than inability to engage in any occupation for which qualified by education, training or experience. Supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-94",
+    "detail": "D is the longest and most qualified option; A uses absolutes ('any job of any kind at all'); B and C are visibly off-topic. Also cued by HIV1-01a option A if both appear on the same form.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

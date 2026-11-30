@@ -1,0 +1,326 @@
+[
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"$500\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source states a single dismemberment amount shall be at least $500; stem is clear.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "All options are parallel dollar amounts; no form or wording cue. $1,000 is a good distractor (the death/double dismemberment minimum).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI2-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"Medicare supplement\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source defines Medicare supplement coverage as a policy sold to a Medicare eligible person advertised or purported to supplement Medicare. Minor note: the source definition also requires meeting N.J.A.C. 11:4-23 minimum standards, which the stem omits, but this does not create a competing answer.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Plain-language cue: 'filling the gaps in Medicare' maps directly to 'supplement', and only A and D echo 'Medicare' from the stem, so a layperson narrows to two and picks the one that means 'fill gaps'.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HI4-01a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"More of the kind of coverage the policy already has\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source item v: guaranteed insurability options may only provide additional coverage, without evidence of insurability, of a kind directly comparable to the basic policy.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Mild cue only: C echoes 'the policy already has' and fits the everyday sense of an option to buy more, but D is similarly worded and plausible, so the answer is not obvious without knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII4-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"No provision, including the premium\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source: during the period the insurer has no right to make unilaterally any change in any provision while in force; premiums are those set forth in the policy. 'Including the premium' is supported by the premium being fixed in the policy, though the source does not name premium explicitly.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "C differs in form (a negative 'no provision' answer to a 'what can it change' stem), which could tip off a test-wise taker, but the plain meaning of 'noncancellable' does not by itself imply no changes; D (class rate change) is a strong distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-02a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"Nonrenewable for stated reasons only\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source defines nonrenewable for stated reasons only as limiting nonrenewal to reasons stated, listing fraud, specified age, and discontinuance of the form statewide.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Word echo: stem describes refusing renewal only for listed reasons 'and for no other reason', and option A literally reads 'Nonrenewable for stated reasons only'. A layperson can match it. Option D's 'at any time' contradicts the stem's restriction, further narrowing.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII5-04a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "picked \"Unable to do any job suited to training or experience\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Source: after the first year, total disability shall not be defined more restrictively than inability to engage in any occupation for which qualified by education, training or experience. D omits 'education' and says 'suited to' rather than 'qualified by reason of', but the meaning is supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-95",
+    "detail": "Options are parallel in form ('Unable to do any job ...') and similar length; no stem echo or absolute-word cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV1-02a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]
