@@ -1,0 +1,218 @@
+[
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "picked \"A statement that some health bills may go unpaid by it\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "Source requires the first-page notice 'This policy may not cover all of your medical expenses'; B is a fair paraphrase and no other option matches.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "None per source. Minor note: Medigap does require a free-look notice in real law, but it is 30 days, so A's '10 days' is still wrong.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "B is the longest option and the only hedged one ('some... may'); D uses an absolute ('guaranteed for life') and C ('Medicare has approved') is a commonly known false claim, so a test-taker can eliminate down to A/B and lean B on hedging.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "picked \"No, she can't be given any preexisting exclusion\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "unsupported: the source excerpt only says the applicant 'qualifies under (a) above' and applies 'during the time period referenced in (a)'; it never states that (a) is the open enrollment period, so the stem's 'open enrollment' framing is not established by this source alone. Otherwise the answer (10 years >= 6 months, no preexisting exclusion) is clear.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "None; A, B, and C all allow some exclusion, which the source bars once 6+ months of creditable coverage exist.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "Options are similar in length and form (two Yes, two No). D echoes 'preexisting' from the stem and uses 'any', but the echo is weak and C also starts with No; no strong cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "picked \"No, that kind of overlap is prohibited\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "Source states no Medicare supplement policy shall provide benefits which duplicate benefits provided by Medicare; stem describes duplication directly.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "None; A, C, and D add conditions/exceptions that the source's flat prohibition does not allow.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "Options are balanced (two Yes, two No) and similar length. B is the only unconditional option, which is a slight cue, but not enough to pick it without knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "picked \"Decline it, since she already has Medigap\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "Source prohibits any sale that would give an individual more than one Medicare supplement policy; D is the only option consistent.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "None; waiver, different carrier, and age-based exception are all unsupported by the flat prohibition.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-98",
+    "detail": "D echoes the stem wording ('already has Medigap' / 'already has a Medigap Plan G'), and B/C ('Proceed...') sound like workarounds a test-taker would distrust; the echo makes D guessable.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

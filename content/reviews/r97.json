@@ -1,0 +1,866 @@
+[
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Cold lead advertising\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source defines cold lead advertising as marketing that fails to disclose that further contact will be made by an insurance agent; matches stem exactly.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Only a weak association between 'mailer' and 'advertising'; options are parallel in form.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"High pressure tactics\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Explicit threat ('lose all benefits unless you buy today') fits high pressure tactics (force, fright, threat).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Options are short, parallel labels; no form or echo cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"A warning that some medical costs may go unpaid\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source requires 'Notice to buyer: This policy may not cover all of your medical expenses'; B is a fair paraphrase.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "B is the only option phrased as 'A warning that...' while the other three all start with 'That...'; it also is the only cautionary statement, matching 'notice' in the stem.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"October\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Six-month period beginning May 1 runs May through October.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Requires computing the six-month window; month options give no cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Issue it at the same price as for a healthy applicant\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source bars denying, conditioning issuance, or discriminating in pricing based on health during open enrollment.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "C is the only consumer-favorable option, and the stem's emphasis on open enrollment hints at protection, but options are similar in length and form.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"No, with 6 months of prior coverage no exclusion applies\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "unsupported: source requires 'creditable coverage' but does not state that employer group coverage counts as creditable; stem also does not say the coverage was continuous up to the application date.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "D is the longest option and the only one that restates the rule with a rationale; it echoes '6 months' and 'prior coverage' cues from the stem.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"6 months from the effective date\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: no preexisting limit after six months from effective date.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel numeric options.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"The insured stopped paying the premium\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Only nonpayment of premium or material misrepresentation permit cancellation.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel options; nonpayment is common sense to a layperson but not a form cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Guaranteed renewable\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: Medicare supplement policies shall be guaranteed renewable. Source does not mention '2010 standardized' but rule applies to all Medigap policies.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel renewability labels.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Within 90 days\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: notify within 90 days after becoming entitled to Medicaid.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel time periods.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-07a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"24 months\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: suspension not to exceed 24 months.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel time periods.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-08a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Plan A\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: all carriers must offer basic (core) benefits plan, designated Plan A.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Parallel plan letters.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-09a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"No, it can't pay again for what Medicare covers\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: no Medigap policy shall duplicate Medicare benefits.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "B echoes the stem's 'pays again' phrasing ('can't pay again') and is the only option that flatly restates a general prohibition without conditions.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-10a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"No, waiver riders for named conditions are prohibited\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source prohibits waiver riders excluding specifically named preexisting conditions.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Stem word 'rider' appears in C and D; options are similar length and form.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-11a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"Decline, since a second Medigap policy can't be sold\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source prohibits any sale giving an individual more than one Medigap policy.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "D is the only option not starting 'Sell it...', is the longest, and echoes 'second Medigap policy' from the stem.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "picked \"After her Part C coverage ends\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Source: Medigap effective date must be after termination of Part C coverage.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-97",
+    "detail": "Options parallel; C ('Only at age 70') is implausible but does not reveal the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-13a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

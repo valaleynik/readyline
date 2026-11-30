@@ -1,0 +1,77 @@
+{
+  "exam": "nj-health",
+  "topic": "VII.1",
+  "facts": [
+    {
+      "id": "HVII1-01",
+      "statement": "Cold lead advertising is marketing that fails to clearly disclose that its purpose is to solicit insurance and that an agent or carrier will follow up.",
+      "source": "njac-11-4-23-18b",
+      "quote": "fails to disclose in a conspicuous manner that a purpose of the method of marketing is solicitation of insurance",
+      "items": [
+        {
+          "id": "HVII1-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A mailer offers seniors a free guide to Medicare changes. It never says that returning the card leads to a call from an insurance agent. What prohibited practice is this?",
+          "options": [
+            "Twisting",
+            "High pressure tactics",
+            "Rebating",
+            "Cold lead advertising"
+          ],
+          "answer": 3,
+          "explanation": "Cold lead advertising fails to disclose conspicuously that the purpose is to solicit insurance and that an agent or carrier will make contact.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HVII1-02",
+      "statement": "High pressure tactics use force, fright, threats or undue pressure to induce a purchase.",
+      "source": "njac-11-4-23-18b",
+      "quote": "through force, fright, explicit or implied threat, or undue pressure",
+      "items": [
+        {
+          "id": "HVII1-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An agent tells a 70-year-old that she will lose all her Medicare benefits unless she buys his Medigap policy today. What prohibited practice is this?",
+          "options": [
+            "High pressure tactics",
+            "Cold lead advertising",
+            "Rebating",
+            "Defamation"
+          ],
+          "answer": 0,
+          "explanation": "Inducing a purchase through fright, threats or undue pressure is a high pressure tactic.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HVII1-03",
+      "statement": "Medigap policies must display on the first page: \"Notice to buyer: This policy may not cover all of your medical expenses.\"",
+      "source": "njac-11-4-23-18a3",
+      "quote": "on the first page of the policy or certificate the following",
+      "items": [
+        {
+          "id": "HVII1-03a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Where must a Medicare supplement policy display \"Notice to buyer: This policy may not cover all of your medical expenses\"?",
+          "options": [
+            "On each premium billing notice",
+            "On page one of the contract",
+            "On the last page, by the signature",
+            "In the outline of coverage alone"
+          ],
+          "answer": 1,
+          "explanation": "The notice must be displayed prominently on the first page of the policy or certificate."
+        }
+      ]
+    }
+  ]
+}

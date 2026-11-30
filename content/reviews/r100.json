@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-100",
+    "detail": "picked \"Decline the sale in every case\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-100",
+    "detail": "Source (b) flatly prohibits any sale that would give an individual more than one Medicare supplement policy, with no exceptions stated; stem clearly describes keeping Plan G and adding a second policy. D is fully supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-100",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-100",
+    "detail": "A, B and C all share the same conditional form ('...if/unless...'), while D is the only unconditional option, so it stands out as different in form. Partly offset by 'in every case' being an absolute that test-wise takers usually avoid, but the A/B/C parallelism still flags D as the odd one out.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 4,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-101",
+    "detail": "picked \"Her Plan A has to end so she holds one policy\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-101",
+    "detail": "Source (b) prohibits any sale giving an individual more than one Medicare supplement policy, so Plan A must end; D is fully supported and no other option is supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-101",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-101",
+    "detail": "All options share parallel form ('Her Plan X has to ...') and similar length; no stem word echo or absolutes. Minor cue: D is the only option with a rationale clause ('so she holds one policy'), but it is not strong enough to make it guessable without knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 5,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

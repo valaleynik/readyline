@@ -1,0 +1,164 @@
+[
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "picked \"On page one of the contract\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "Source requires the notice on the first page of the policy or certificate; B ('page one of the contract') is a faithful paraphrase and no other option fits.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "Options are similar length and parallel in form; B is the shortest, not the longest. A echoes 'notice' from the stem, which pulls toward a wrong answer. D's 'alone' is an absolute cue but only helps eliminate one distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII1-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "picked \"No, she can't be given any preexisting exclusion\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "Source 9(b): if application is in the open enrollment period and applicant has at least 6 months continuous creditable coverage, carrier shall not exclude benefits based on a preexisting condition. 10 years up to application satisfies this. Minor note: 'open enrollment' is not named in the source text but maps clearly to the six-month period in 9(a).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "Balanced 2 Yes / 2 No structure; the correct option contains the absolute word 'any', which works against test-wise guessing; C is the longest option and is wrong.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "picked \"Decline it, since one Medigap policy is the limit\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "Source 19(b) prohibits any sale that would give an individual more than one Medicare supplement policy; D is the only option consistent with that, and the source gives no age, waiver, or different-carrier exceptions.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-99",
+    "detail": "D is the longest option, is the only one that echoes 'Medigap' from the stem, and is the only option that supplies a rationale ('since one ... is the limit'), making it stand out in form; the other three are all conditional exceptions ('unless'/'if'), so the odd-one-out is the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII3-12a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

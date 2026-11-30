@@ -1,0 +1,311 @@
+{
+  "exam": "nj-health",
+  "topic": "VII.3",
+  "facts": [
+    {
+      "id": "HVII3-01",
+      "statement": "Medicare supplement open enrollment is the six months starting the first day of the first month a person is 65 or older and enrolled in Part B; during it, the carrier can't deny, condition or price the policy based on health.",
+      "source": "njac-11-4-23-9a",
+      "quote": "during the six month period beginning with the first day of the first month in which the applicant is 65 years of age or older and is enrolled for benefits under Medicare Part B",
+      "items": [
+        {
+          "id": "HVII3-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client turned 65 and enrolled in Medicare Part B effective May 1. Through which month is she in her Medicare supplement open enrollment period?",
+          "options": [
+            "July",
+            "October",
+            "December",
+            "April of the next year"
+          ],
+          "answer": 1,
+          "explanation": "Open enrollment is the six months beginning with the first month she is 65 or older and enrolled in Part B, so May through October.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-02",
+      "statement": "During open enrollment, a carrier can't deny, condition or charge more for a Medicare supplement policy because of the applicant's health or claims history.",
+      "source": "njac-11-4-23-9a",
+      "quote": "nor discriminate in the pricing, of Medicare supplement policies or certificates based on the health status",
+      "items": [
+        {
+          "id": "HVII3-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Two months into his Medicare supplement open enrollment period, a client with heart disease applies for a Medigap policy. What may the carrier do?",
+          "options": [
+            "Issue it with a rider excluding heart conditions",
+            "Decline it until the condition is stable",
+            "Issue it at the same price as for a healthy applicant",
+            "Issue it with a surcharge for the heart disease"
+          ],
+          "answer": 2,
+          "explanation": "During open enrollment the carrier can't deny, condition or price the policy based on health status, claims experience or medical condition."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-03",
+      "statement": "If an open enrollment applicant has had at least six months of continuous creditable coverage, the carrier can't apply any preexisting condition exclusion.",
+      "source": "njac-11-4-23-9ab",
+      "quote": "has had a continuous period of creditable coverage of at least six months, the carrier shall not exclude benefits based on a preexisting condition",
+      "items": [
+        {
+          "id": "HVII3-03a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client applies for Medigap during open enrollment. She has had continuous creditable coverage for the past 10 years, up to the day she applies. Can the carrier impose a preexisting condition waiting period?",
+          "options": [
+            "Yes, a waiting period of up to 6 months",
+            "Yes, for conditions treated in the past year",
+            "No, unless she had a claim in the past 6 months",
+            "No, she can't be given any preexisting exclusion"
+          ],
+          "answer": 3,
+          "explanation": "With at least six months of continuous creditable coverage before applying in open enrollment, the carrier can't exclude benefits for a preexisting condition."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-04",
+      "statement": "A Medicare supplement policy can't exclude or limit benefits for a preexisting condition after six months from the coverage effective date.",
+      "source": "njac-11-4-23-6b1",
+      "quote": "shall not exclude or limit benefits for losses incurred as a result of a preexisting condition after six months from the effective date of coverage",
+      "items": [
+        {
+          "id": "HVII3-04a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Outside open enrollment, what is the longest a Medicare supplement policy may limit benefits for a preexisting condition?",
+          "options": [
+            "3 months from the effective date",
+            "6 months from the effective date",
+            "12 months from the effective date",
+            "24 months from the effective date"
+          ],
+          "answer": 1,
+          "explanation": "A Medicare supplement policy can't exclude or limit preexisting condition benefits after six months from the effective date of coverage.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-05",
+      "statement": "A carrier can cancel or nonrenew a Medicare supplement policy only for nonpayment of premium or material misrepresentation.",
+      "source": "njac-11-4-23-6c",
+      "quote": "for any reason other than nonpayment of premium or material misrepresentation",
+      "items": [
+        {
+          "id": "HVII3-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which reason allows a carrier to cancel a Medicare supplement policy?",
+          "options": [
+            "The insured filed large claims last year",
+            "The insured stopped paying the premium",
+            "The insured's health has gotten much worse",
+            "The insured reached age 85"
+          ],
+          "answer": 1,
+          "explanation": "A carrier can't cancel or nonrenew a Medicare supplement policy except for nonpayment of premium or material misrepresentation."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-06",
+      "statement": "Medicare supplement policies must be guaranteed renewable.",
+      "source": "njac-11-4-23-8ab",
+      "quote": "(b) Medicare supplement policies shall be guaranteed renewable.",
+      "items": [
+        {
+          "id": "HVII3-06a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What renewability must every 2010 standardized Medicare supplement policy have?",
+          "options": [
+            "Conditionally renewable",
+            "Renewable for stated reasons only",
+            "Guaranteed renewable",
+            "Optionally renewable"
+          ],
+          "answer": 2,
+          "explanation": "Medicare supplement policies must be guaranteed renewable.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-07",
+      "statement": "At the policyholder's request, Medigap benefits and premiums are suspended for up to 24 months while the person is entitled to Medicaid, if the carrier is notified within 90 days.",
+      "source": "njac-11-4-23-8ac",
+      "quote": "notifies the issuer of the policy or certificate within 90 days after the date that the individual becomes entitled to that assistance",
+      "items": [
+        {
+          "id": "HVII3-07a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A Medigap policyholder becomes eligible for Medicaid. To suspend her Medigap premiums and benefits, how soon must she notify the carrier?",
+          "options": [
+            "Within 30 days",
+            "Within 60 days",
+            "Within 90 days",
+            "Within 6 months"
+          ],
+          "answer": 2,
+          "explanation": "She must notify the carrier within 90 days after becoming entitled to Medicaid. The suspension can last up to 24 months.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-08",
+      "statement": "A Medigap suspension for Medicaid entitlement can last no more than 24 months.",
+      "source": "njac-11-4-23-8ac",
+      "quote": "(not to exceed 24 months)",
+      "items": [
+        {
+          "id": "HVII3-08a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A Medigap policyholder suspends her policy because she is entitled to Medicaid. How long can the suspension last, at most?",
+          "options": [
+            "6 months",
+            "12 months",
+            "24 months",
+            "36 months"
+          ],
+          "answer": 2,
+          "explanation": "Benefits and premiums may be suspended for the period of Medicaid entitlement, not to exceed 24 months.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-09",
+      "statement": "Every carrier selling Medicare supplement coverage must offer Plan A, which provides only the basic (core) benefits.",
+      "source": "njac-11-4-23-8ad",
+      "quote": "A policy or certificate providing only basic (core) benefits shall be designated as standardized Medicare supplement benefit plan A.",
+      "items": [
+        {
+          "id": "HVII3-09a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which standardized Medicare supplement plan must every carrier selling Medigap in New Jersey offer?",
+          "options": [
+            "Plan K",
+            "Plan A",
+            "Plan C",
+            "Plan F"
+          ],
+          "answer": 1,
+          "explanation": "All carriers must offer a policy with only the basic (core) benefits, designated Plan A.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HVII3-10",
+      "statement": "A Medicare supplement policy can't duplicate benefits Medicare provides.",
+      "source": "njac-11-4-23-5ac",
+      "quote": "No Medicare supplement policy or certificate shall provide benefits which duplicate benefits provided by Medicare.",
+      "items": [
+        {
+          "id": "HVII3-10a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A carrier designs a Medigap policy that pays again for hospital costs Medicare has already paid. Is that allowed?",
+          "options": [
+            "No, unless the insured is younger than 65",
+            "No, that kind of overlap is prohibited",
+            "Yes, if the premium reflects the extra benefit",
+            "Yes, for hospital bills but not doctor bills"
+          ],
+          "answer": 1,
+          "explanation": "Medicare supplement policies can't provide benefits that duplicate benefits provided by Medicare."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-11",
+      "statement": "A Medicare supplement policy can't use waiver riders or endorsements to exclude named preexisting conditions.",
+      "source": "njac-11-4-23-5ac",
+      "quote": "shall use waiver endorsements or riders to exclude, limit, or reduce coverage or benefits for specifically named or described preexisting diseases",
+      "items": [
+        {
+          "id": "HVII3-11a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A carrier wants to issue a Medigap policy with a rider excluding the applicant's diabetes. Is that allowed?",
+          "options": [
+            "Yes, for up to 12 months from issue",
+            "No, unless the applicant is outside open enrollment",
+            "No, waiver riders for named conditions are prohibited",
+            "Yes, if the applicant signs the rider"
+          ],
+          "answer": 2,
+          "explanation": "Medicare supplement policies can't use waiver endorsements or riders to exclude or limit coverage for specifically named preexisting conditions."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-12",
+      "statement": "Selling Medicare supplement coverage that would give a person more than one Medicare supplement policy is prohibited.",
+      "source": "njac-11-4-23-19",
+      "quote": "which will provide an individual with more than one Medicare supplement policy or certificate is prohibited",
+      "items": [
+        {
+          "id": "HVII3-12a",
+          "version": 5,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client has a Medigap Plan A and wants to buy a Medigap Plan G. What must be true for the Plan G sale to be allowed?",
+          "options": [
+            "Her Plan A has to stay in force for 6 months",
+            "Her Plan G has to come from the same carrier",
+            "Her Plan G has to start on her next birthday",
+            "Her Plan A has to end so she holds one policy"
+          ],
+          "answer": 3,
+          "explanation": "A sale that would leave a person with more than one Medicare supplement policy is prohibited, so Plan G can only replace Plan A."
+        }
+      ]
+    },
+    {
+      "id": "HVII3-13",
+      "statement": "A carrier can't issue a Medicare supplement policy to someone enrolled in Medicare Part C unless coverage starts after the Part C coverage ends.",
+      "source": "njac-11-4-23-19",
+      "quote": "unless the effective date of the coverage is after the termination of the individual's Part C coverage",
+      "items": [
+        {
+          "id": "HVII3-13a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client in a Medicare Advantage (Part C) plan wants to switch to a Medigap policy. When can the Medigap coverage take effect?",
+          "options": [
+            "After her Part C coverage ends",
+            "Right away, alongside Part C",
+            "Only at age 70",
+            "After a 12-month waiting period"
+          ],
+          "answer": 0,
+          "explanation": "A Medicare supplement policy can't be issued to someone in Part C unless its effective date is after the Part C coverage terminates."
+        }
+      ]
+    }
+  ]
+}
