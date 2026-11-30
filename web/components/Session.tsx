@@ -3,6 +3,8 @@
  * The study session: progress bar, question, feedback, end of session.
  * Display only. Picking questions, logging answers and scheduling stay in StudyApp and the engine.
  */
+import { track } from "./marketing/track";
+import { useEffect } from "react";
 import type React from "react";
 import type { DisplayItem, DisplayFact } from "../../src/content/export";
 
@@ -239,6 +241,7 @@ export function SessionDone({
 }) {
   const before = factsSeen - newFacts;
   const now = Date.now();
+  useEffect(() => track("session_finished", { answered }), []); // eslint-disable-line react-hooks/exhaustive-deps
   return (
     <section className="ss sd" aria-labelledby="sd-title">
       <p className="rl-overline">Session complete</p>

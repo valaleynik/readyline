@@ -31,6 +31,8 @@ export function SiteFooter() {
           <a href="/nj-life-exam">The NJ Life exam</a>
           <a href="/for-agencies">For agencies</a>
           <a href="/app">Sign in</a>
+          <a href="/privacy">Privacy</a>
+          <a href="/terms">Terms</a>
         </nav>
       </div>
     </footer>

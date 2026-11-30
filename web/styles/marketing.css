@@ -127,3 +127,11 @@
 .ws-foot nav { display: flex; flex-wrap: wrap; gap: 20px; }
 .ws-foot a:hover { color: var(--ink); }
 .ws-foot p { max-width: 44em; line-height: 1.6; }
+
+/* legal pages */
+.ws-legal h2 { font-size: 24px; line-height: 1.25; letter-spacing: -0.015em; margin: 40px 0 12px; }
+.ws-legal h2:first-child { margin-top: 0; }
+.ws-legal ul { margin: 0 0 14px; padding-left: 22px; color: var(--ink-muted); font-size: 17px; line-height: 1.65; }
+.ws-legal li + li { margin-top: 6px; }
+.ws-legal strong { color: var(--ink); font-weight: 600; }
+.ws-legal p + ul, .ws-legal ul + p { margin-top: 14px; }

@@ -3,6 +3,7 @@
  * Account gate. With Supabase configured: email and password accounts (AuthScreen), then the
  * study area on the synced store for that user. Without it: the study area on local storage.
  */
+import { track } from "./marketing/track";
 import { useEffect, useMemo, useState } from "react";
 import type { Session } from "@supabase/supabase-js";
 import StudyApp from "./StudyApp";
@@ -28,6 +29,7 @@ function authApi(db: SupabaseClient): AuthApi {
       if (error) return /already registered/i.test(error.message) ? { error: null, exists: true } : { error: friendlyAuthError(error.message) };
       // With email confirmation on, an existing address comes back as a user with no identities.
       if (data.user && data.user.identities?.length === 0) return { error: null, exists: true };
+      track("account_created");
       return { error: null };
     },
     async resendConfirm(email) {

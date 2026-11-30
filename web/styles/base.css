@@ -560,3 +560,4 @@ a { color: inherit; text-underline-offset: 4px; }
 .hm-first__title { font: 700 22px/28px var(--font-display); margin: 0; }
 .hm-first__sub { margin: 0 0 8px; color: var(--ink-muted); max-width: 40em; }
 .mk__more { margin-top: 12px; }
+.au__legal { font-size: 14px; } .au__legal a { color: inherit; text-decoration: underline; }

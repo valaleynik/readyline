@@ -1,6 +1,7 @@
 "use client";
 import { useState, type FormEvent } from "react";
 import { supabase } from "../../lib/sync";
+import { track } from "./track";
 
 type Status = { kind: "idle" } | { kind: "sending" } | { kind: "sent" } | { kind: "error"; message: string };
 
@@ -26,7 +27,10 @@ export default function AgencyRequestForm() {
     setStatus({ kind: "sending" });
     const { error } = await db.from("agency_requests").insert(row);
     if (error) setStatus({ kind: "error", message: "Your request didn't go through. Check the fields and send it again." });
-    else setStatus({ kind: "sent" });
+    else {
+      track("agency_request_sent");
+      setStatus({ kind: "sent" });
+    }
   }
 
   if (status.kind === "sent") {

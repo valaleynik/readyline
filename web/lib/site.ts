@@ -37,3 +37,7 @@ export function sampleQuestion(): SampleQuestion {
     lawText: SAMPLE_LAW.replace(fact.quote, `[[${fact.quote}]]`),
   };
 }
+
+/** Inbox for privacy, deletion and support requests. Needs inbound forwarding set up on the domain. */
+export const CONTACT_EMAIL = "support@readylineprep.com";
+export const LEGAL_UPDATED = "November 30, 2026";

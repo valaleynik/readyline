@@ -242,6 +242,9 @@ export default function AuthScreen({
           </button>
         </form>
         <p className="rl-muted au__alt">Studying with an agency? Create your account first; you'll enter your agency code next.</p>
+        <p className="rl-muted au__alt au__legal">
+          By creating an account you agree to the <a href="/terms">terms of use</a> and <a href="/privacy">privacy policy</a>.
+        </p>
       </>
     );
   } else if (mode === "forgot")

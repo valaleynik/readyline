@@ -4,6 +4,7 @@
  * every block type. Bank checks are logged as answer events with context "learn", so they move
  * the learner exactly like a study session. Finishing a lesson records its facts as taught.
  */
+import { track } from "./marketing/track";
 import { useMemo, useRef, useState, type ReactNode } from "react";
 import type { Bank } from "../../src/engine/bank";
 import { replay } from "../../src/engine";
@@ -272,6 +273,7 @@ export function LessonPlayer({
   const misses = events.filter((e) => !e.correct && lesson.facts.includes(bank.items.get(e.itemKey)?.factId ?? "")).length;
 
   const finish = () => {
+    if (!rec?.doneAt) track("lesson_finished", { lesson: lesson.id });
     onSettings((st) => {
       const cur = st.lessons?.[lesson.id] ?? rec;
       return {
