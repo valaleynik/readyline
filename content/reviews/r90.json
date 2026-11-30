@@ -1,0 +1,758 @@
+[
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"If the commissioner okays it as at least as good for the insured\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Options are parallel 'If ...' clauses of similar length; no stem echo or absolute-word cue singles out B.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, only an endorsed change approved by an insurer officer is valid\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Minor wording: source requires approval by an 'executive officer' endorsed on/attached to the policy; 'insurer officer' is a slight loosening but the answer is still clearly supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "C is the longest option by a few characters, but all options are of similar form (Yes/No plus qualifier); no strong cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-02a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, after 2 years only fraudulent misstatements can be used\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "C ('No, but it may cancel the policy at the next renewal date') starts with the correct 'No'; the source says nothing about cancellation at renewal, so it is not refuted by the source text, only unsupported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "C is not clearly wrong per the source: the source is silent on nonrenewal/cancellation, so a test-taker cannot rule it out from the text alone.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Two Yes / two No options of similar length; D's '2 years' is not echoed from the stem (stem says 3 years).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, because the claim began after the policy's second year\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Balanced Yes/No options of similar length; the stem echo ('condition existed before coverage') sits in distractor B, not the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-04a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"Yes, if the policy allows it and the insured hasn't objected in writing\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "D is noticeably the longest option and the only one with two hedged qualifiers ('if the policy allows it and the insured hasn't objected in writing'), a classic correct-answer cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, she has to wait until 60 days after sending proof of loss\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Parallel options with different time periods; the stem's '30 days' is echoed in distractor D, not the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-18a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No one's; the right to change is hers\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Short parallel options; C differs slightly in form (semicolon, no-consent answer) but the stem's 'without making the designation irrevocable' is the only mild hint.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-20a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"In the statute's words, or approved wording no less favorable to the insured\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Options are similar in length and form; C's 'no less favorable to the insured' is a mild consumer-protection cue but not decisive.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"His premium drops and the overcharge since the change comes back\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "unsupported: source refunds excess unearned premium from the date of change OR the policy anniversary immediately preceding receipt of proof, whichever is more recent; A says the overcharge 'since the change' comes back, which overstates the refund when the change predates the last anniversary. Also assumes the insurer classifies office manager as less hazardous (reasonable but not stated).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Options similar in length; no stem echo or absolute words.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"Benefits are cut to what her premium buys at her true age\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Parallel options of similar length; no word echo or grammatical cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-04a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"Its proportionate share, plus a refund of the excess premium\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "D is slightly longest and compound ('plus a refund'), a weak cue; otherwise options are parallel.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-06a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"Limits total disability pay to roughly what the insured earned\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Several options echo earnings/wages/salary, so the stem's 'earnings' does not single out A; lengths similar.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-07a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, because his crime contributed to the injury\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "Weak cues only: A echoes 'crime' from the stem and D ('facility of payment limit') is an obviously off-topic filler, but A is not otherwise distinguished.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-12a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "picked \"No, because a physician advised the narcotic\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "no second defensible option",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-90",
+    "detail": "The stem over-specifies 'his doctor prescribed and told him to take', and B directly echoes it ('a physician advised the narcotic'), telegraphing the exception to a test-taker with no insurance knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

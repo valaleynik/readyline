@@ -1,0 +1,218 @@
+[
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "picked \"No, after 2 years only fraudulent misstatements can be used\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Source a. clearly bars use of non-fraudulent misstatements to deny a claim for loss commencing after the 2-year period; an innocent mistake found at year 3 with a claim starting this year fits squarely.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "D is the only 'No' option while A-C all start with 'Yes', so it stands out in form; it also restates the key rule (2 years, fraudulent) in the most complete way.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "picked \"Yes, unless the insured asks in writing to be paid instead\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Supported by optional provision b.: insurer may pay the hospital directly unless the insured requests otherwise in writing (no later than filing proof of loss). Minor nuance: the provision is optional for the insurer to include and the written request has a timing limit, but neither creates a competing correct option.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Options are balanced (two Yes, two No) and similar in length; D is only slightly longer. No word echo or absolute-word cues.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-16a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "picked \"His rate drops and he gets back the excess premium already paid\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Source states insurer will reduce the premium rate and return the excess pro rata unearned premium. Slight looseness: 'excess premium already paid' does not capture the 'from date of change or preceding anniversary, whichever is more recent' limit, but it is not wrong enough to make another option correct.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "A is the longest option and is a compound statement, but only marginally longer than B and C; 'less hazardous' in the stem logically suggests a rate drop, which is reasoning a layperson could use, a mild cue only.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-03a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "picked \"No, because he took it on a physician's advice\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Source excludes loss while under the influence of a narcotic 'unless administered on the advice of a physician'; surgeon's instruction satisfies the exception.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-91",
+    "detail": "Options balanced (two No, two Yes) and similar length. Stem's 'surgeon told him to take' and B's 'physician's advice' are paraphrases rather than a direct word echo, and C directly contests that point, so the cue is weak.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII2-13a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

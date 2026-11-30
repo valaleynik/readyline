@@ -1,0 +1,305 @@
+{
+  "exam": "nj-health",
+  "topic": "II.2",
+  "facts": [
+    {
+      "id": "HII2-01",
+      "statement": "Optional provisions may appear in a policy only in the statute's words or in approved wording not less favorable to the insured.",
+      "source": "njsa-17b-26-16",
+      "quote": "unless such provisions are in the words in which the same appear in the applicable section",
+      "items": [
+        {
+          "id": "HII2-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer adds a change of occupation clause to its health policy. How must it be worded?",
+          "options": [
+            "In the NAIC's model wording, adjusted for the insurer's own rates",
+            "In wording the insurer files, effective 30 days later if not rejected",
+            "In the statute's words, or approved wording no less favorable to the insured",
+            "In any wording, as long as the producer explains it at the sale"
+          ],
+          "answer": 2,
+          "explanation": "Optional provisions don't have to be included, but if they are, they must use the statute's words or approved wording that is not less favorable to the insured."
+        }
+      ]
+    },
+    {
+      "id": "HII2-02",
+      "statement": "Under the change of occupation provision, if the insured moves to a more hazardous occupation, benefits are reduced to what the premium paid would buy at that occupation's rates.",
+      "source": "njsa-17b-26-17",
+      "quote": "the insurer will pay only such portion of the indemnities provided in this policy as the premium paid would have purchased at the rates and within the limits fixed by the insurer for such more hazardous occupation",
+      "items": [
+        {
+          "id": "HII2-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An accountant with a disability policy becomes a roofer and is hurt on the job. Under a change of occupation clause, what does the insurer pay?",
+          "options": [
+            "Half the benefit, by law",
+            "The full benefit, since the policy was issued to an accountant",
+            "Nothing, since he didn't report the new job",
+            "What his premium would have bought at a roofer's rates"
+          ],
+          "answer": 3,
+          "explanation": "With a move to a more hazardous occupation, benefits are cut to what the premium paid would have purchased at the rates for that occupation."
+        }
+      ]
+    },
+    {
+      "id": "HII2-03",
+      "statement": "If the insured moves to a less hazardous occupation, the insurer reduces the premium rate and refunds the excess unearned premium on proof of the change.",
+      "source": "njsa-17b-26-17",
+      "quote": "will reduce the premium rate accordingly, and will return the excess pro rata unearned premium",
+      "items": [
+        {
+          "id": "HII2-03a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A firefighter with a disability policy becomes an office manager, an occupation his insurer classifies as less hazardous, and sends proof. Under a change of occupation clause, what happens?",
+          "options": [
+            "His rate drops and he gets back the excess premium already paid",
+            "His rate stays the same until the next policy anniversary",
+            "His benefit amount rises to match the premium already paid",
+            "His policy is reissued with a new elimination period"
+          ],
+          "answer": 0,
+          "explanation": "For a less hazardous occupation, the insurer reduces the premium rate and returns the excess pro rata unearned premium."
+        }
+      ]
+    },
+    {
+      "id": "HII2-04",
+      "statement": "Under the misstatement of age provision, benefits are adjusted to what the premium paid would have purchased at the correct age.",
+      "source": "njsa-17b-26-18",
+      "quote": "all amounts payable under this policy shall be such as the premium paid would have purchased at the correct age",
+      "items": [
+        {
+          "id": "HII2-04a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured understated her age on a health policy application. Under the misstatement of age provision, what happens when she files a claim?",
+          "options": [
+            "The insurer pays in full and bills her the premium shortfall",
+            "Benefits are cut to what her premium buys at her true age",
+            "The claim is denied and her premiums since issue are refunded",
+            "The claim is paid in full and her age is corrected at renewal"
+          ],
+          "answer": 1,
+          "explanation": "The insurer pays what the premium paid would have purchased at the correct age."
+        }
+      ]
+    },
+    {
+      "id": "HII2-05",
+      "statement": "Under the other insurance in this insurer provision, coverage above the insurer's stated limit across its own policies is void and the premiums for that excess are returned.",
+      "source": "njsa-17b-26-19",
+      "quote": "the excess insurance shall be void and all premiums paid for such excess shall be returned",
+      "items": [
+        {
+          "id": "HII2-05a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured holds two accident policies from the same insurer, together exceeding the limit the policy states. What happens to the excess?",
+          "options": [
+            "It is held until the next policy anniversary",
+            "It is paid in full, since both premiums were paid",
+            "It isn't owed, and the extra premium comes back",
+            "It is converted to life insurance"
+          ],
+          "answer": 2,
+          "explanation": "Coverage above the stated limit across the same insurer's policies is void, and the premiums paid for the excess are returned."
+        }
+      ]
+    },
+    {
+      "id": "HII2-06",
+      "statement": "Under the insurance with other insurers provision, if the insurer wasn't told of other coverage for the same expense before the loss, it pays only its proportionate share and refunds the excess premium.",
+      "source": "njsa-17b-26-20",
+      "quote": "of which this insurer has not been given written notice prior to the occurrence or commencement of loss",
+      "items": [
+        {
+          "id": "HII2-06a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured has two medical expense policies from different insurers, and never told the second insurer about the first. Under the insurance with other insurers provision, what does the second insurer pay?",
+          "options": [
+            "Its full benefit, since it collected the full premium",
+            "Nothing, since undisclosed coverage voids the policy",
+            "Whatever is left after the first insurer pays its benefit",
+            "Its proportionate share, plus a refund of the excess premium"
+          ],
+          "answer": 3,
+          "explanation": "If it had no written notice of the other coverage before the loss, the insurer is liable only for its pro rata share and returns the excess premium."
+        }
+      ]
+    },
+    {
+      "id": "HII2-07",
+      "statement": "Under the relation of earnings to insurance provision, if total disability benefits from all coverage exceed the insured's earnings, the insurer pays only a proportionate share, but total benefits won't be cut below $200 a month or the stated benefit, whichever is less.",
+      "source": "njsa-17b-26-22",
+      "quote": "shall not operate to reduce the total monthly amount of benefits payable under all such coverage upon the insured below the sum of two hundred dollars",
+      "items": [
+        {
+          "id": "HII2-07a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A disability income policy includes a relation of earnings to insurance clause. What does that clause do?",
+          "options": [
+            "Limits total disability pay to roughly what the insured earned",
+            "Raises the monthly benefit each year as wages go up",
+            "Pays a bonus if the insured returns to work early",
+            "Sets the premium based on the insured's yearly salary"
+          ],
+          "answer": 0,
+          "explanation": "If total loss of time benefits from all coverage exceed the insured's earnings, the insurer pays only a proportionate share, so the insured isn't paid more than he earned."
+        }
+      ]
+    },
+    {
+      "id": "HII2-08",
+      "statement": "Under the unpaid premium provision, any premium due and unpaid when a claim is paid may be deducted from the claim payment.",
+      "source": "njsa-17b-26-23",
+      "quote": "any premium then due and unpaid or covered by any note or written order may be deducted therefrom",
+      "items": [
+        {
+          "id": "HII2-08a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured files a $2,000 claim while a $150 premium is due and unpaid. Under the unpaid premium provision, what can the insurer do?",
+          "options": [
+            "Deny the claim until the premium is paid",
+            "Deduct the $150 from the claim payment",
+            "Cancel the policy and pay nothing",
+            "Pay $2,000 and sue for the premium"
+          ],
+          "answer": 1,
+          "explanation": "When a claim is paid, any premium then due and unpaid may be deducted from the payment."
+        }
+      ]
+    },
+    {
+      "id": "HII2-09",
+      "statement": "Under the cancellation provision, the insurer may cancel with at least 5 days' written notice and refunds unearned premium pro rata; if the insured cancels, the refund uses the short-rate table.",
+      "source": "njsa-17b-26-24",
+      "quote": "If the insurer cancels, the earned premium shall be computed pro-rata.",
+      "items": [
+        {
+          "id": "HII2-09a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under the optional cancellation provision, how is the refund figured when the insurer cancels the policy?",
+          "options": [
+            "Half the annual premium",
+            "Short-rate, with a cancellation charge",
+            "Pro rata, for the unused time",
+            "No refund is due"
+          ],
+          "answer": 2,
+          "explanation": "If the insurer cancels, the earned premium is computed pro rata. If the insured cancels, the short-rate table applies."
+        }
+      ]
+    },
+    {
+      "id": "HII2-10",
+      "statement": "Under the cancellation provision, the insurer must give written notice of at least five days, and cancellation doesn't affect claims that began before it took effect.",
+      "source": "njsa-17b-26-24",
+      "quote": "Cancellation shall be without prejudice to any claim originating prior to the effective date of cancellation.",
+      "items": [
+        {
+          "id": "HII2-10a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insurer cancels a policy under its cancellation provision. The insured had a claim that began two weeks earlier. What happens to that claim?",
+          "options": [
+            "It is refiled with a new insurer",
+            "It is denied, since the policy is canceled",
+            "It is still payable as usual",
+            "It is paid at half the benefit"
+          ],
+          "answer": 2,
+          "explanation": "Cancellation is without prejudice to any claim that began before the cancellation's effective date."
+        }
+      ]
+    },
+    {
+      "id": "HII2-11",
+      "statement": "Under the conformity with state statutes provision, any policy provision that conflicts with the laws of the insured's state on the effective date is amended to meet that state's minimum requirements.",
+      "source": "njsa-17b-26-25",
+      "quote": "is hereby amended to conform to the minimum requirements of such statutes",
+      "items": [
+        {
+          "id": "HII2-11a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A policy provision conflicts with the law of the state where the insured lives on the policy's effective date. Under the conformity with state statutes provision, what happens?",
+          "options": [
+            "The insured picks which version applies",
+            "The insurer reissues the policy within 30 days",
+            "The whole policy is void",
+            "The provision is read to meet the state's minimums"
+          ],
+          "answer": 3,
+          "explanation": "The conflicting provision is amended to conform to the minimum requirements of that state's statutes."
+        }
+      ]
+    },
+    {
+      "id": "HII2-12",
+      "statement": "Under the illegal occupation provision, the insurer isn't liable for a loss to which committing or attempting a felony, or working in an illegal occupation, contributed.",
+      "source": "njsa-17b-26-26",
+      "quote": "a contributing cause was the insured's commission of or attempt to commit a felony",
+      "items": [
+        {
+          "id": "HII2-12a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured is injured while committing a crime classified as a felony. The policy has the illegal occupation provision. Is the injury covered?",
+          "options": [
+            "No, because his crime contributed to the injury",
+            "Yes, unless he is later convicted of the crime",
+            "Yes, since the injury itself was accidental",
+            "Yes, up to the facility of payment limit"
+          ],
+          "answer": 0,
+          "explanation": "The insurer isn't liable for a loss to which committing or attempting a felony, or an illegal occupation, was a contributing cause."
+        }
+      ]
+    },
+    {
+      "id": "HII2-13",
+      "statement": "Under the intoxicants and narcotics provision, the insurer isn't liable for losses resulting from intoxication or narcotics, unless the narcotic was taken on a physician's advice.",
+      "source": "njsa-17b-26-27",
+      "quote": "unless administered on the advice of a physician",
+      "items": [
+        {
+          "id": "HII2-13a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured falls while under the influence of a narcotic pain medication his surgeon told him to take. Under the intoxicants and narcotics provision, is the loss excluded?",
+          "options": [
+            "No, because the provision is limited to alcohol",
+            "No, because he took it on a physician's advice",
+            "Yes, because a doctor's advice doesn't change the exclusion",
+            "Yes, unless he fell inside his own home"
+          ],
+          "answer": 1,
+          "explanation": "The exclusion doesn't apply when the narcotic was administered on the advice of a physician."
+        }
+      ]
+    }
+  ]
+}

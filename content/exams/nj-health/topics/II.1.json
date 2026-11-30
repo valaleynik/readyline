@@ -1,0 +1,473 @@
+{
+  "exam": "nj-health",
+  "topic": "II.1",
+  "facts": [
+    {
+      "id": "HII1-01",
+      "statement": "Every individual health policy in New Jersey must contain the required uniform provisions, worded as in the statute or in approved wording that is not less favorable to the insured.",
+      "source": "njsa-17b-26-3",
+      "quote": "may, at its option, substitute for one or more of such provisions corresponding provisions of different wording approved by the commissioner which are in each instance not less favorable in any respect to the insured",
+      "items": [
+        {
+          "id": "HII1-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer wants to reword one of the required provisions in its individual health policy. When is that allowed?",
+          "options": [
+            "If the insurer's legal department certifies the wording in writing",
+            "If the commissioner okays it as at least as good for the insured",
+            "If the producer reviews the new wording with each buyer before sale",
+            "If the new wording is filed with the NAIC before the policy is issued"
+          ],
+          "answer": 1,
+          "explanation": "The required provisions must appear as written in the statute, or in different wording the commissioner approves that is not less favorable in any respect to the insured."
+        }
+      ]
+    },
+    {
+      "id": "HII1-02",
+      "statement": "Under the entire contract provision, the policy plus endorsements and attached papers is the whole contract; changes need an executive officer's approval endorsed on the policy, and no agent can change it or waive its provisions.",
+      "source": "njsa-17b-26-4",
+      "quote": "No agent has authority to change this policy or to waive any of its provisions.",
+      "items": [
+        {
+          "id": "HII1-02a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A producer tells a client he'll waive the policy's waiting period for her. Under the entire contract provision, is that waiver valid?",
+          "options": [
+            "Yes, for the first policy year, then the policy's terms resume",
+            "Yes, as long as the producer confirms it to the client by email",
+            "No, only an endorsed change approved by an insurer officer is valid",
+            "No, unless the client also signs a copy of the promise"
+          ],
+          "answer": 2,
+          "explanation": "Only a change approved by an executive officer of the insurer and endorsed on or attached to the policy is valid. No agent can change the policy or waive its terms."
+        }
+      ]
+    },
+    {
+      "id": "HII1-03",
+      "statement": "Under the time limit on certain defenses, after 2 years from issue no misstatement in the application, except a fraudulent one, can be used to void the policy or deny a claim starting after that period.",
+      "source": "njsa-17b-26-5",
+      "quote": "After 2 years from the date of issue of this policy no misstatements, except fraudulent misstatements, made by the applicant in the application for such policy shall be used to void the policy",
+      "items": [
+        {
+          "id": "HII1-03a",
+          "version": 4,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Three years after issue, an insurer finds an innocent mistake on the application. Can it use the mistake to deny a claim that started this year?",
+          "options": [
+            "No, because the policy is past its 1-year contestable period",
+            "Yes, if the insurer refunds the premiums paid since issue",
+            "Yes, because the mistake was found within 5 years of issue",
+            "No, because 2 years have passed and the mistake wasn't fraud"
+          ],
+          "answer": 3,
+          "explanation": "After 2 years from issue, misstatements other than fraudulent ones can't be used to void the policy or deny a claim that begins after that period."
+        }
+      ]
+    },
+    {
+      "id": "HII1-04",
+      "statement": "After 2 years from issue, a claim can't be reduced or denied because a condition existed before coverage began, unless the policy excludes that condition by name or specific description.",
+      "source": "njsa-17b-26-5",
+      "quote": "No claim for loss incurred or disability (as defined in the policy) commencing after 2 years from the date of issue of this policy shall be reduced or denied on the ground that a disease or physical condition not excluded from coverage by name or specific description",
+      "items": [
+        {
+          "id": "HII1-04a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A claim begins 30 months after issue. The insurer learns the condition existed before coverage, but the policy never excluded it by name. Can it deny the claim on that ground?",
+          "options": [
+            "No, because the claim began after the policy's second year",
+            "Yes, because the condition began before the coverage took effect",
+            "Yes, if the insured knew about the condition when applying",
+            "No, but it may pay half the benefit for an earlier condition"
+          ],
+          "answer": 0,
+          "explanation": "A loss beginning after 2 years from issue can't be reduced or denied because the condition existed before coverage, unless the policy excluded it by name or specific description."
+        }
+      ]
+    },
+    {
+      "id": "HII1-05",
+      "statement": "The required grace period is at least 7 days for weekly premium policies, 10 days for monthly premium policies, and 31 days for all other policies, and the policy stays in force during it.",
+      "source": "njsa-17b-26-6",
+      "quote": "insert a number not less than “7” for weekly premium policies, “10” for monthly premium policies and “31” for all other policies",
+      "items": [
+        {
+          "id": "HII1-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What is the minimum grace period for an individual health policy with premiums due monthly?",
+          "options": [
+            "7 days",
+            "10 days",
+            "31 days",
+            "60 days"
+          ],
+          "answer": 1,
+          "explanation": "The minimum is 7 days for weekly premiums, 10 days for monthly premiums, and 31 days for all other modes.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-06",
+      "statement": "The grace period applies to each premium after the first, and the policy continues in force during it.",
+      "source": "njsa-17b-26-6",
+      "quote": "will be granted for the payment of each premium falling due after the first premium, during which grace period the policy shall continue in force",
+      "items": [
+        {
+          "id": "HII1-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client's quarterly premium is due, and she pays it within the grace period. What was her coverage status in the days before she paid?",
+          "options": [
+            "Lapsed, then reinstated when she paid",
+            "Suspended until the payment arrived",
+            "In force throughout the grace period",
+            "Covering accidents but not sickness"
+          ],
+          "answer": 2,
+          "explanation": "The policy continues in force during the grace period granted for each premium after the first."
+        }
+      ]
+    },
+    {
+      "id": "HII1-07",
+      "statement": "If the insurer accepts a late premium without asking for a reinstatement application, the policy is reinstated.",
+      "source": "njsa-17b-26-7",
+      "quote": "without requiring in connection therewith an application for reinstatement, shall reinstate the policy",
+      "items": [
+        {
+          "id": "HII1-07a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A client's health policy lapsed. Weeks later, the insurer accepts her late premium without asking for an application. What happens?",
+          "options": [
+            "She waits 45 days for a decision",
+            "The policy stays lapsed pending underwriting",
+            "The insurer refunds the late premium",
+            "The policy is reinstated"
+          ],
+          "answer": 3,
+          "explanation": "Accepting the premium without requiring a reinstatement application reinstates the policy."
+        }
+      ]
+    },
+    {
+      "id": "HII1-08",
+      "statement": "If the insurer requires a reinstatement application and issues a conditional receipt, the policy is reinstated when approved or on the 45th day after the receipt unless the insurer has disapproved it in writing.",
+      "source": "njsa-17b-26-7",
+      "quote": "upon the forty-fifth day following the date of such conditional receipt unless the insurer has previously notified the insured in writing of its disapproval",
+      "items": [
+        {
+          "id": "HII1-08a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer takes a reinstatement application with the premium, gives a conditional receipt, and then says nothing. When is the policy reinstated?",
+          "options": [
+            "On the 10th day after the receipt",
+            "On the 31st day after the receipt",
+            "On the 45th day after the receipt",
+            "On the 60th day after the receipt"
+          ],
+          "answer": 2,
+          "explanation": "Without approval or written disapproval, the policy is reinstated on the 45th day after the conditional receipt.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-09",
+      "statement": "A reinstated health policy covers accidental injuries sustained after reinstatement, and sickness only if it begins more than 10 days after reinstatement.",
+      "source": "njsa-17b-26-7",
+      "quote": "loss due to such sickness as may begin more than 10 days after such date",
+      "items": [
+        {
+          "id": "HII1-09a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A policy was reinstated on June 1. The insured gets sick on June 6. Is the sickness covered?",
+          "options": [
+            "Yes, coverage is fully restored on reinstatement",
+            "No, June 6 is too soon after reinstatement",
+            "Yes, if the insured was healthy at reinstatement",
+            "No, sickness after a lapse is excluded for a year"
+          ],
+          "answer": 1,
+          "explanation": "Accidents are covered from reinstatement, but sickness is covered only if it begins more than 10 days after reinstatement."
+        }
+      ]
+    },
+    {
+      "id": "HII1-10",
+      "statement": "Written notice of claim must be given within 20 days after a covered loss occurs or begins, or as soon as reasonably possible.",
+      "source": "njsa-17b-26-8",
+      "quote": "Written notice of claim must be given to the insurer within 20 days after the occurrence or commencement of any loss covered by the policy",
+      "items": [
+        {
+          "id": "HII1-10a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How soon after a covered loss must written notice of claim be given to the insurer?",
+          "options": [
+            "Within 10 days",
+            "Within 20 days",
+            "Within 31 days",
+            "Within 90 days"
+          ],
+          "answer": 1,
+          "explanation": "Notice is due within 20 days after the loss occurs or begins, or as soon after that as is reasonably possible.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-11",
+      "statement": "If the insurer doesn't send claim forms within 15 days after notice of claim, the claimant can meet the proof of loss requirement with his or her own written proof.",
+      "source": "njsa-17b-26-9",
+      "quote": "If such forms are not furnished within 15 days after the giving of such notice the claimant shall be deemed to have complied",
+      "items": [
+        {
+          "id": "HII1-11a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A claimant gave notice of claim 20 days ago and still has no claim forms. What can she do?",
+          "options": [
+            "Ask the producer to approve the claim",
+            "Wait, since proof of loss requires the insurer's forms",
+            "Submit her own written proof covering the loss",
+            "Sue the insurer immediately"
+          ],
+          "answer": 2,
+          "explanation": "If forms don't arrive within 15 days after notice, the claimant complies by submitting written proof of the occurrence, character and extent of the loss within the proof of loss deadline."
+        }
+      ]
+    },
+    {
+      "id": "HII1-12",
+      "statement": "Written proof of loss is due within 90 days after the loss, and a late proof is still accepted if it wasn't reasonably possible sooner, but no later than 1 year after it was due unless the claimant lacked legal capacity.",
+      "source": "njsa-17b-26-10",
+      "quote": "in no event, except in the absence of legal capacity, later than 1 year from the time proof is otherwise required",
+      "items": [
+        {
+          "id": "HII1-12a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "Proof of loss was due in March, but the claimant was hospitalized and couldn't send it. What is the latest it can be accepted, assuming she has legal capacity?",
+          "options": [
+            "30 days after it was due",
+            "90 days after it was due",
+            "1 year after it was due",
+            "2 years after it was due"
+          ],
+          "answer": 2,
+          "explanation": "Late proof is accepted if it wasn't reasonably possible on time, but no later than 1 year after it was due, except when the claimant lacks legal capacity.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-13",
+      "statement": "Claims other than periodic payments are paid immediately on receiving written proof of loss; periodic benefits are paid at least monthly.",
+      "source": "njsa-17b-26-11",
+      "quote": "(insert period for payment which must not be less frequently than monthly)",
+      "items": [
+        {
+          "id": "HII1-13a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insured is receiving disability income benefits under an individual policy. How often must the insurer pay those periodic benefits, at a minimum?",
+          "options": [
+            "Weekly",
+            "Monthly",
+            "Quarterly",
+            "Annually"
+          ],
+          "answer": 1,
+          "explanation": "Accrued periodic benefits must be paid no less often than monthly. Other claims are paid immediately on receipt of written proof of loss.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-14",
+      "statement": "Loss of life benefits go to the named beneficiary or, if none, to the insured's estate; all other benefits are payable to the insured.",
+      "source": "njsa-17b-26-12",
+      "quote": "All other indemnities will be payable to the insured.",
+      "items": [
+        {
+          "id": "HII1-14a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under the payment of claims provision, who receives disability benefits under an individual health policy?",
+          "options": [
+            "The insured's employer",
+            "The insured",
+            "The beneficiary",
+            "The policyowner's estate"
+          ],
+          "answer": 1,
+          "explanation": "Only loss of life benefits follow the beneficiary designation (or go to the estate). All other benefits are payable to the insured."
+        }
+      ]
+    },
+    {
+      "id": "HII1-15",
+      "statement": "Under an optional facility of payment clause, if benefits are payable to the estate or to a minor or someone unable to give a valid release, the insurer may pay up to $1,000 to a relative it deems equitably entitled.",
+      "source": "njsa-17b-26-12",
+      "quote": "insert an amount which shall not exceed $1,000.00",
+      "items": [
+        {
+          "id": "HII1-15a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A small benefit is payable to the insured's estate. Under the facility of payment clause, up to how much may the insurer pay to a relative it deems equitably entitled?",
+          "options": [
+            "$500",
+            "$1,000",
+            "$2,000",
+            "$5,000"
+          ],
+          "answer": 1,
+          "explanation": "The facility of payment clause lets the insurer pay up to $1,000 to a blood relative or relative by marriage it deems equitably entitled, which fully discharges it to that extent.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-16",
+      "statement": "At the insurer's option, medical benefits may be paid directly to the hospital or provider unless the insured asks otherwise in writing by the time proof of loss is filed.",
+      "source": "njsa-17b-26-12",
+      "quote": "be paid directly to the hospital or person rendering such services",
+      "items": [
+        {
+          "id": "HII1-16a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Can an insurer pay a hospital directly for the insured's covered bill?",
+          "options": [
+            "Yes, if the hospital files the claim within 20 days",
+            "No, unless the insured assigns the benefit in writing",
+            "No, unless the hospital is in the insurer's network",
+            "Yes, unless the insured asks in writing to be paid instead"
+          ],
+          "answer": 3,
+          "explanation": "The policy may let the insurer pay hospital, nursing, medical or surgical benefits directly to the provider, unless the insured requests otherwise in writing by the time proof of loss is filed."
+        }
+      ]
+    },
+    {
+      "id": "HII1-17",
+      "statement": "The insurer may, at its own expense, examine the insured as often as reasonably required while a claim is pending, and perform an autopsy where not forbidden by law.",
+      "source": "njsa-17b-26-13",
+      "quote": "The insurer at its own expense shall have the right and opportunity to examine the person of the insured when and as often as it may reasonably require during the pendency of a claim",
+      "items": [
+        {
+          "id": "HII1-17a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "While a disability claim is pending, the insurer asks the insured to see its doctor. Who pays for the exam?",
+          "options": [
+            "The insurer",
+            "The insured's health plan",
+            "The cost is split evenly",
+            "The insured"
+          ],
+          "answer": 0,
+          "explanation": "The insurer has the right to examine the insured as often as reasonably required during a claim, at its own expense."
+        }
+      ]
+    },
+    {
+      "id": "HII1-18",
+      "statement": "No lawsuit on the policy may be brought until 60 days after proof of loss is furnished, or later than 3 years after proof of loss was required.",
+      "source": "njsa-17b-26-14",
+      "quote": "prior to the expiration of 60 days after written proof of loss has been furnished",
+      "items": [
+        {
+          "id": "HII1-18a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured sent written proof of loss 30 days ago and the claim is still unpaid. Can she sue the insurer on the policy yet?",
+          "options": [
+            "Yes, as soon as the insurer misses its own payment date",
+            "No, she has to wait until 60 days after sending proof of loss",
+            "No, she has to wait until 1 year after the date of loss",
+            "Yes, once 30 days have passed since she sent proof of loss"
+          ],
+          "answer": 1,
+          "explanation": "A suit can't be brought until 60 days after written proof of loss is furnished, and no later than 3 years after proof was required."
+        }
+      ]
+    },
+    {
+      "id": "HII1-19",
+      "statement": "A lawsuit on an individual health policy can't be brought later than 3 years after proof of loss was required to be furnished.",
+      "source": "njsa-17b-26-14",
+      "quote": "No such action shall be brought after the expiration of 3 years after the time written proof of loss is required to be furnished.",
+      "items": [
+        {
+          "id": "HII1-19a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What is the latest an insured can sue on an individual health policy, measured from when proof of loss was required?",
+          "options": [
+            "1 year",
+            "2 years",
+            "3 years",
+            "6 years"
+          ],
+          "answer": 2,
+          "explanation": "The legal actions provision allows suit no later than 3 years after the time written proof of loss is required.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HII1-20",
+      "statement": "Unless the insured names an irrevocable beneficiary, the insured can change the beneficiary or assign the policy without the beneficiary's consent.",
+      "source": "njsa-17b-26-15",
+      "quote": "the consent of the beneficiary or beneficiaries shall not be requisite to surrender or assignment of this policy or to any change of beneficiary",
+      "items": [
+        {
+          "id": "HII1-20a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insured named her sister as beneficiary on an accident policy, without making the designation irrevocable. She now wants to name her husband. Whose consent does she need?",
+          "options": [
+            "Her husband's, as the new beneficiary",
+            "The insurer's, after new underwriting",
+            "No one's; the right to change is hers",
+            "Her sister's, as the current beneficiary"
+          ],
+          "answer": 2,
+          "explanation": "Unless the designation is irrevocable, the right to change beneficiary belongs to the insured and the beneficiary's consent isn't needed."
+        }
+      ]
+    }
+  ]
+}

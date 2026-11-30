@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-92",
+    "detail": "picked \"No, because 2 years have passed and the mistake wasn't fraud\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-92",
+    "detail": "Source (a) is explicit: after 2 years from issue, non-fraudulent misstatements cannot be used to deny a claim for loss commencing after the 2-year period. Three years after issue with a claim starting this year fits squarely; D is fully supported.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-92",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-92",
+    "detail": "Options are similar in length and form (two Yes, two No). The stem's 'innocent' loosely pairs with D's 'wasn't fraud', but A is also a plausible 'No' and the deciding fact (2 years vs 1 year) requires knowledge of the provision. No strong cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HII1-03a",
+    "version": 4,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

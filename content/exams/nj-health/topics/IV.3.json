@@ -1,0 +1,77 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.3",
+  "facts": [
+    {
+      "id": "HIV3-01",
+      "statement": "Coverage for an unmarried dependent child who is incapable of self-sustaining employment because of intellectual disability or physical handicap doesn't end at the limiting age if proof is sent within 31 days of reaching that age.",
+      "source": "njsa-17b-26-2b",
+      "quote": "if the policyholder has within 31 days of such dependent's attainment of the limiting age submitted proof of such dependent's incapacity",
+      "items": [
+        {
+          "id": "HIV3-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A covered child with a physical handicap that began before age 19, and who can't support himself, is reaching the policy's limiting age. What must the parent do to keep his coverage?",
+          "options": [
+            "Send proof of his condition within 31 days of reaching the limit",
+            "Nothing, since coverage simply continues",
+            "Reapply for him at every renewal",
+            "Send proof of his condition by his 19th birthday"
+          ],
+          "answer": 0,
+          "explanation": "Coverage continues while the policy stays in force and the condition lasts, if proof of incapacity is submitted within 31 days of the child reaching the limiting age."
+        }
+      ]
+    },
+    {
+      "id": "HIV3-02",
+      "statement": "Individual policies that cover dependents on an expense incurred basis must cover a newborn from the moment of birth, including congenital defects and birth abnormalities.",
+      "source": "njsa-17b-26-2g",
+      "quote": "shall be payable with respect to a newly born child of that insured from the moment of birth",
+      "items": [
+        {
+          "id": "HIV3-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A family health policy covers dependents. When does coverage for the insured's newborn begin?",
+          "options": [
+            "At birth",
+            "30 days after birth",
+            "90 days after birth",
+            "At the next policy renewal"
+          ],
+          "answer": 0,
+          "explanation": "Benefits for children are payable for a newborn from the moment of birth, including care for congenital defects and birth abnormalities.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HIV3-03",
+      "statement": "If an extra premium is required for a child, the policy may require notice of the birth and the premium within 90 days for newborn coverage to continue past 90 days.",
+      "source": "njsa-17b-26-2g",
+      "quote": "must be furnished to the insurer within 90 days after the date of birth in order to have the coverage continue beyond such 90-day period",
+      "items": [
+        {
+          "id": "HIV3-03a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A policy charges an added premium for each child. To keep a newborn covered beyond the first weeks, by when may the policy require notice of the birth and payment?",
+          "options": [
+            "Within 10 days after birth",
+            "Within 31 days after birth",
+            "Within 90 days after birth",
+            "By the next policy anniversary"
+          ],
+          "answer": 2,
+          "explanation": "If a specific premium is required, the policy may require notice of birth and payment within 90 days for coverage to continue beyond 90 days.",
+          "optionStyle": "ordered"
+        }
+      ]
+    }
+  ]
+}
