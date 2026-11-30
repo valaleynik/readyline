@@ -102,7 +102,7 @@ L("II.1-05-family-riders", "II.1", 5, "Riders for the family",
   {"type": "cases", "part": "Apply it", "cases": [
     P("Sam becomes totally disabled when Leo is 10. Who pays Leo's premiums?", ["They're waived under the payor benefit", "Leo has to pay them"], 0,
       "Right. The payor benefit waives them.", "Not quite. The payor benefit waives the premiums.", ["II1-50"]),
-    P("Sam's policy has its own term coverage and also covers his wife through a rider. Is that allowed?", ["Yes, additional insureds can be covered", "No, a rider covers only the primary insured"], 0,
+    P("Sam's own life policy also covers his wife through a term rider. Is that allowed?", ["Yes, additional insureds can be covered", "No, a rider covers only the primary insured"], 0,
       "Right. Additional term benefits can cover the primary insured and additional insureds.", "Not quite. Additional insureds can be covered too.", ["II1-53"])]},
   {"type": "traps", "item": "II1-51a", "traps": [
     T(0, "Too young", "The specified age can't be earlier than 18."),
@@ -357,7 +357,7 @@ L("V.2-03-sales-words", "V.2", 3, "Consult, solicit, negotiate",
   {"type": "cases", "part": "Harder cases", "cases": [
     P("Does a producer license by itself let you commit an insurer to a risk?", ["No", "Yes"], 0,
       "Right. The license alone doesn't give that authority.", "Not quite. A license alone doesn't authorize representing or committing an insurer.", ["V2-13"]),
-    P("A bank trust officer who earns commissions on insurance advice. Is the exclusion still available?", ["No, the exclusion is for those paid no commission", "Yes, bank trust officers are always excluded"], 0,
+    P("A bank trust officer earns commissions on insurance advice. Is the exclusion still available to him?", ["No, the exclusion is for those paid no commission", "Yes, bank trust officers are always excluded"], 0,
       "Right. The exclusion covers those paid no commission.", "Not quite. The exclusion applies only when no commission is paid.", ["V2-10"])]},
   {"type": "check", "item": "V2-11a"},
   {"type": "check", "item": "V2-12a"},
