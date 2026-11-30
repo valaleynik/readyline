@@ -1,0 +1,704 @@
+[
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"She gets benefits regardless of fault, but generally can't sue the employer\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source states benefits regardless of fault and no civil action against employer except intentional acts; 'generally' covers the exception.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "C is clearly the longest option and the only hedged one ('generally'); D echoes 'partly at fault' from the stem, which is a reverse echo but still signals C by length/qualification.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"70% of her average weekly wage\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: temporary total benefits at 70% of average weekly wage, subject to SAWW max/min.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Four parallel percentages; no form or length cue. 85% is a plausible TDI-confusion distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"The employer or its insurance carrier\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: employer and/or insurance carrier can select the physician.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Options are parallel short noun phrases; no echo or length cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"It must carry coverage or be approved to self-insure\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: all NJ employers not covered by Federal programs must have coverage or be approved for self-insurance. Federal-program caveat not in option but irrelevant to stem.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Mild: A uses 'only' and C/D are exemption-type conditions, B echoes 'coverage' from stem; but options are similar length and form, not decisive.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"As a scheduled loss\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source lists hands as a scheduled loss for partial permanent disability.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Stem says 'permanent partial', which lets a test-taker drop A and B, but choosing between scheduled and non-scheduled requires the source.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"To make hiring people with prior impairments less risky for employers\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: SIF established to encourage employers to hire disabled workers; employer pays only the work-related part. D's 'less risky' is a fair paraphrase.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "D is much longer (about 68 chars vs 44-46) and differs in form ('To make ... for employers') from the parallel 'To pay/cover/reimburse' distractors.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"Workers' compensation\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "TDI source says TDI is for disability unrelated to work and job injuries go to Division of Workers' Compensation.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Single-term options of similar form; 'on the job' points to workers' comp only via general knowledge, not a word echo.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV7-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"Temporary Disability Insurance\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: TDI pays cash benefits for disability unrelated to work.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "B (Social Security disability) and A (unemployment) are not addressed by the source text; they are wrong in practice (SSDI requires long-term disability) but the source does not itself rule them out. D is ruled out (non-work injury).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Parallel program names; no length or echo cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"26 weeks\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: up to a maximum of 26 weeks.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Parallel numeric options; 26 is a middle value but not a reliable cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"By using the state's plan or buying one from an insurer\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: employers may choose a state plan or a private insurance company plan.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "B contains the absolute 'with no private option' directly contradicting A, and A is the inclusive 'either/or' option; C and D are implausible, so A stands out without content knowledge.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"Employees and businesses together\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: both workers and employers contribute.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "C and D are mirror-image absolutes ('alone, with no ... share') and B is the 'together' compromise option, a classic cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"$850\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "85% x $1,000 = $850, per source.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Parallel dollar amounts; $700 (70% WC rate) is a good confusion distractor.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "picked \"They are paid later, since the leave ran past three weeks\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "Source: waiting week paid retroactively once leave continues 22 days or more; 30 days qualifies and 'past three weeks' equals 22+ days. Minor: source says 'unpaid leave' while stem says 'out for 30 days'.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-109",
+    "detail": "D is somewhat longest and 30 days vs 'three weeks' is a numeric link, but options share parallel 'They ...' form and length differences are modest. Minor: stem says 'a worker' while B/C use 'she'.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

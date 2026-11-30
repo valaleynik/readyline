@@ -1,0 +1,218 @@
+[
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "picked \"Benefits despite fault, but no lawsuit\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Source: benefits are paid regardless of who was at fault, and in exchange the worker cannot bring a civil action against the employer (except intentional acts). C matches; the 'no lawsuit' wording omits the intentional-act exception but is acceptable at this level.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "B ('Benefits if a coworker caused the injury') is not false per the source, since benefits are paid regardless of who was at fault. It is wrong only because it implies a condition and does not address the worker's own fault. A stricter distractor would be clearly false (e.g. benefits reduced by her share of fault).",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Options are similar in length and form; 'fault' appears in both C and D, so word echo does not single out the key.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "picked \"To help disabled workers get hired\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Source states directly: 'The Second Injury Fund was established to encourage employers to hire disabled workers.'",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "All four options are parallel 'To ...' phrases of similar length with no stem echo or absolutes.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-06a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "picked \"Through the state plan or a private insurer\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Source: 'Employers may choose an insurance plan offered by the state or by a private insurance company.'",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Parallel 'Through ...' options of similar length; 'state' appears in both A and D, so no single echo cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-03a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "picked \"Workers and employers\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "Source: 'Both New Jersey workers and employers contribute to the cost of the temporary disability program.'",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-110",
+    "detail": "All options are two-party pairs; B is shortest, but not by a telling margin, and there is no stem echo or grammar cue.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HVII4-04a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]

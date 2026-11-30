@@ -1,0 +1,146 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.10",
+  "facts": [
+    {
+      "id": "HIV10-01",
+      "statement": "Workers' compensation is a no-fault program: injured employees receive benefits regardless of fault, and in exchange generally can't sue the employer except for intentional acts.",
+      "source": "njdol-wc-workers",
+      "quote": "In exchange for these benefits, the worker cannot bring a civil action against the employer",
+      "items": [
+        {
+          "id": "HIV10-01a",
+          "version": 3,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker is hurt on the job partly through her own carelessness. Under New Jersey workers' compensation, what is true?",
+          "options": [
+            "Benefits plus a pain-and-suffering suit",
+            "Benefits cut by her share of fault",
+            "Benefits despite fault, but no lawsuit",
+            "No benefits, since she was partly at fault"
+          ],
+          "answer": 2,
+          "explanation": "Workers' compensation is no-fault. In exchange for benefits, the worker can't bring a civil action against the employer except for intentional acts."
+        }
+      ]
+    },
+    {
+      "id": "HIV10-02",
+      "statement": "Under New Jersey workers' compensation, temporary total benefits begin when the worker is disabled more than seven days and pay 70% of the average weekly wage, within state minimum and maximum limits.",
+      "source": "njdol-wc-workers",
+      "quote": "will be eligible to receive temporary total benefits at a rate of 70% their average weekly wage",
+      "items": [
+        {
+          "id": "HIV10-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A New Jersey worker is out of work for three weeks after a job injury. At what rate are her temporary total disability benefits figured, before state limits?",
+          "options": [
+            "70% of her average weekly wage",
+            "85% of her average weekly wage",
+            "50% of her average weekly wage",
+            "100% of her average weekly wage"
+          ],
+          "answer": 0,
+          "explanation": "Temporary total benefits are 70% of the average weekly wage, between 20% and 75% of the statewide average weekly wage.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HIV10-03",
+      "statement": "Under New Jersey workers' compensation, the employer or its insurance carrier can select the physician who treats a work injury.",
+      "source": "njdol-wc-workers",
+      "quote": "the employer and/or their insurance carrier can select the physician(s) to treat injured workers",
+      "items": [
+        {
+          "id": "HIV10-03a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey workers' compensation, who generally chooses the doctor who treats an employee's work injury?",
+          "options": [
+            "The employer or its insurance carrier",
+            "The injured employee",
+            "The Division of Workers' Compensation",
+            "The employee's health insurer"
+          ],
+          "answer": 0,
+          "explanation": "Under New Jersey law, the employer and/or its insurance carrier can select the treating physician for work injuries."
+        }
+      ]
+    },
+    {
+      "id": "HIV10-04",
+      "statement": "All New Jersey employers not covered by federal programs must carry workers' compensation coverage or be approved to self-insure.",
+      "source": "njdol-wc-workers",
+      "quote": "have workers’ compensation coverage or be approved for self-insurance",
+      "items": [
+        {
+          "id": "HIV10-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A small New Jersey business with three employees asks whether it needs workers' compensation. What is the rule?",
+          "options": [
+            "It needs coverage only for hazardous jobs",
+            "It must carry coverage or be approved to self-insure",
+            "It is exempt until it has 10 employees",
+            "It may opt out if employees agree in writing"
+          ],
+          "answer": 1,
+          "explanation": "All New Jersey employers not covered by federal programs must have workers' compensation coverage or approved self-insurance."
+        }
+      ]
+    },
+    {
+      "id": "HIV10-05",
+      "statement": "For permanent partial disability, a scheduled loss involves arms, hands, fingers, legs, feet, toes, eyes, ears or teeth; other body areas like the back are non-scheduled.",
+      "source": "njdol-wc-workers",
+      "quote": "A \"scheduled\" loss is one involving arms, hands, fingers, legs, feet, toes, eyes, ears, or teeth.",
+      "items": [
+        {
+          "id": "HIV10-05a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker suffers a permanent partial loss of use of his hand in a job accident. How is the loss classified for workers' compensation?",
+          "options": [
+            "As a permanent total loss",
+            "As a temporary total loss",
+            "As a scheduled loss",
+            "As a non-scheduled loss"
+          ],
+          "answer": 2,
+          "explanation": "Losses involving arms, hands, fingers, legs, feet, toes, eyes, ears or teeth are scheduled. The back, heart or lungs are non-scheduled.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HIV10-06",
+      "statement": "The Second Injury Fund pays workers who are totally and permanently disabled by a work injury combined with a pre-existing disability, to encourage employers to hire disabled workers.",
+      "source": "njdol-wc-workers",
+      "quote": "The Second Injury Fund was established to encourage employers to hire disabled workers.",
+      "items": [
+        {
+          "id": "HIV10-06a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Why was New Jersey's Second Injury Fund established?",
+          "options": [
+            "To pay workers of uninsured employers",
+            "To cover injuries outside of work",
+            "To repay carriers for fraud losses",
+            "To help disabled workers get hired"
+          ],
+          "answer": 3,
+          "explanation": "The fund pays for total disability from a work injury combined with a pre-existing disability, so the employer pays only the work-related part. It exists to encourage hiring disabled workers."
+        }
+      ]
+    }
+  ]
+}

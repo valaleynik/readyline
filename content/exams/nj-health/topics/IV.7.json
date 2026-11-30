@@ -1,0 +1,30 @@
+{
+  "exam": "nj-health",
+  "topic": "IV.7",
+  "facts": [
+    {
+      "id": "HIV7-01",
+      "statement": "Temporary Disability Insurance covers nonoccupational disabilities; a worker disabled by a job-related injury or illness goes to workers' compensation.",
+      "source": "njdol-tdi-about",
+      "quote": "If you become disabled due to an injury or illness related to your job, contact the Division of Workers' Compensation.",
+      "items": [
+        {
+          "id": "HIV7-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A New Jersey warehouse worker injures his back lifting boxes on the job. Where does he turn for disability benefits?",
+          "options": [
+            "Workers' compensation",
+            "Temporary Disability Insurance",
+            "Medicare",
+            "Unemployment insurance"
+          ],
+          "answer": 0,
+          "explanation": "Job-related injuries are occupational and go to workers' compensation. Temporary Disability Insurance covers disabilities unrelated to work.",
+          "optionStyle": "category"
+        }
+      ]
+    }
+  ]
+}

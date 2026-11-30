@@ -1,0 +1,123 @@
+{
+  "exam": "nj-health",
+  "topic": "VII.4",
+  "facts": [
+    {
+      "id": "HVII4-02",
+      "statement": "New Jersey Temporary Disability Insurance benefits can be paid for up to 26 weeks, as certified by the healthcare provider.",
+      "source": "njdol-tdi-about",
+      "quote": "up to a maximum of 26 weeks",
+      "items": [
+        {
+          "id": "HVII4-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "What is the longest a New Jersey worker can collect Temporary Disability Insurance benefits for one disability?",
+          "options": [
+            "13 weeks",
+            "26 weeks",
+            "39 weeks",
+            "52 weeks"
+          ],
+          "answer": 1,
+          "explanation": "The healthcare provider certifies the recovery period, up to a maximum of 26 weeks.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII4-03",
+      "statement": "Employers may provide Temporary Disability Insurance through the state plan or a private insurance plan.",
+      "source": "njdol-tdi-about",
+      "quote": "Employers may choose an insurance plan offered by the state or by a private insurance company.",
+      "items": [
+        {
+          "id": "HVII4-03a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How may a New Jersey employer provide Temporary Disability Insurance for its employees?",
+          "options": [
+            "Through the state plan or a private insurer",
+            "Through a federal plan run by Social Security",
+            "Through each worker's own health insurance",
+            "Through a union fund that the state approves"
+          ],
+          "answer": 0,
+          "explanation": "Employers may choose the state plan or a plan from a private insurance company."
+        }
+      ]
+    },
+    {
+      "id": "HVII4-04",
+      "statement": "Both workers and employers pay for New Jersey's temporary disability program; workers contribute through paycheck deductions.",
+      "source": "njdol-tdi-about",
+      "quote": "Both New Jersey workers and employers contribute to the cost of the temporary disability program.",
+      "items": [
+        {
+          "id": "HVII4-04a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Who pays for New Jersey's state Temporary Disability Insurance program?",
+          "options": [
+            "Health insurers and employers",
+            "Workers and employers",
+            "Employers and the federal government",
+            "The state's general fund and workers"
+          ],
+          "answer": 1,
+          "explanation": "Both workers (through paycheck deductions) and employers contribute to the program's cost."
+        }
+      ]
+    },
+    {
+      "id": "HVII4-05",
+      "statement": "Temporary Disability Insurance pays 85% of the worker's average weekly wage, up to that year's maximum weekly benefit rate.",
+      "source": "njdol-tdi-about",
+      "quote": "Claimants are paid 85% of their average weekly wage",
+      "items": [
+        {
+          "id": "HVII4-05a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A New Jersey worker on Temporary Disability Insurance had an average weekly wage of $1,000. Assuming the state maximum doesn't apply, what is her weekly benefit?",
+          "options": [
+            "$600",
+            "$700",
+            "$850",
+            "$1,000"
+          ],
+          "answer": 2,
+          "explanation": "Benefits are 85% of the average weekly wage, up to the yearly maximum: 85% of $1,000 is $850.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII4-06",
+      "statement": "Temporary Disability Insurance has an unpaid waiting week; benefits start on the eighth day, and the first seven days are paid retroactively if the leave lasts 22 days or more.",
+      "source": "njdol-tdi-waiting",
+      "quote": "your unpaid leave continues for a total of 22 days or more",
+      "items": [
+        {
+          "id": "HVII4-06a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker on New Jersey Temporary Disability Insurance is out for 30 days. What happens with the first seven days (the waiting week)?",
+          "options": [
+            "They stay unpaid, since the waiting week is lost",
+            "They are paid if she was hospitalized first",
+            "They are paid by her employer instead of the state",
+            "They are paid later, since the leave ran past three weeks"
+          ],
+          "answer": 3,
+          "explanation": "Benefits start on day eight. The waiting week is paid retroactively once the leave lasts a total of 22 days or more."
+        }
+      ]
+    }
+  ]
+}

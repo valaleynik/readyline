@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-111",
+    "detail": "picked \"Benefits despite fault, but no lawsuit\"",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-111",
+    "detail": "Source states benefits are paid regardless of who was at fault and, in exchange, the worker cannot bring a civil action against the employer for pain and suffering (except intentional acts). C is fully supported. Minor nit: 'no lawsuit' is unqualified (source limits the bar to suits against the employer and excepts intentional acts), but the scenario is carelessness, so no competing answer arises.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-111",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-111",
+    "detail": "Options are similar in length and form; A and C both use a two-part structure. No stem word echo ('carelessness' is not repeated), no grammar mismatch. D's absolute reasoning is the only weak cue, and it does not single out C.",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-11-30"
+  },
+  {
+    "itemId": "HIV10-01a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-11-30"
+  }
+]
