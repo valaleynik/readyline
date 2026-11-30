@@ -38,13 +38,18 @@ function item(id: string, answer: 0 | 1 | 2 | 3, options = ["w", "x", "y", "z"])
 
 describe("live bank", () => {
   it("contains only verified items, each mapped to a blueprint topic", () => {
-    const { live, bank } = loadLiveBank();
     const verified = new Set(validateContent(root).verified);
-    expect(live.length).toBe(verified.size);
-    for (const it of live) {
-      expect(verified.has(it.key.split("@")[0]!)).toBe(true);
-      expect(bank.topicWeight.has(it.topic)).toBe(true);
+    const seen = new Set<string>();
+    for (const exam of ["nj-life", "nj-health"]) {
+      const { live, bank } = loadLiveBank(exam);
+      for (const it of live) {
+        const id = it.key.split("@")[0]!;
+        expect(verified.has(id)).toBe(true);
+        expect(bank.topicWeight.has(it.topic)).toBe(true);
+        seen.add(id);
+      }
     }
+    expect(seen.size).toBe(verified.size);
   });
 });
 
