@@ -11,7 +11,7 @@
     "rebalance": "tsx src/content/rebalance.ts",
     "review": "tsx src/content/review.ts",
     "coverage": "tsx src/content/bank.ts",
-    "export": "tsx src/content/export.ts",
+    "export": "tsx src/content/export.ts && python3 scripts/build-llms.py",
     "dev": "next dev web",
     "build": "next build web",
     "tokens": "node scripts/build-tokens.mjs"

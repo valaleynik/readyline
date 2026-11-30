@@ -10,7 +10,7 @@ const click = (p, t) => p.evaluate((t) => [...document.querySelectorAll("button"
 async function currentItem(p) { const stem = await p.$eval("#ss-stem", (e) => e.textContent); return byStem.get(stem); }
 for (const [w, tag] of [[1280, "desktop"], [390, "phone"]]) {
   const p = await b.newPage(); await p.setViewport({ width: w, height: w < 600 ? 844 : 900 });
-  await p.goto("http://localhost:3101/", { waitUntil: "networkidle0" });
+  await p.goto("http://localhost:3101/app", { waitUntil: "networkidle0" });
   await p.evaluate(() => { localStorage.clear(); localStorage.setItem("readyline.settings.v1", JSON.stringify({ onboardedAt: 1, baselineSkipped: true })); });
   await p.reload({ waitUntil: "networkidle0" });
   await click(p, "Start today's session"); await sleep(200);

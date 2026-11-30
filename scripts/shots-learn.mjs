@@ -9,7 +9,7 @@ const nextStep = (p) => p.evaluate(() => document.querySelector(".ls__next").cli
 const answerAll = (p) => p.evaluate(() => document.querySelectorAll(".ls-ch").forEach((g) => g.querySelectorAll("button")[0].click()));
 for (const [w, tag] of [[1280, "desktop"], [390, "phone"]]) {
   const p = await b.newPage(); await p.setViewport({ width: w, height: w < 600 ? 844 : 900 });
-  await p.goto("http://localhost:3101/", { waitUntil: "networkidle0" });
+  await p.goto("http://localhost:3101/app", { waitUntil: "networkidle0" });
   await p.evaluate(() => { localStorage.clear(); localStorage.setItem("readyline.settings.v1", JSON.stringify({ onboardedAt: 1, baselineSkipped: true })); });
   await p.reload({ waitUntil: "networkidle0" }); await sleep(300);
   await click(p, "Learn"); await sleep(300);

@@ -15,7 +15,7 @@ import AuthScreen, { friendlyAuthError, linkErrorFromUrl, type AuthApi } from ".
 import type { SupabaseClient } from "@supabase/supabase-js";
 
 function authApi(db: SupabaseClient): AuthApi {
-  const back = () => globalThis.location?.origin;
+  const back = () => (globalThis.location ? `${globalThis.location.origin}/app` : undefined);
   return {
     async signIn(email, password) {
       const { error } = await db.auth.signInWithPassword({ email, password });
@@ -122,7 +122,7 @@ export default function AuthGate({ data, view = "study" }: { data: ExportedBank;
   if (!session || !store) return <AuthScreen api={api!} linkError={initialLinkError} />;
   const accountLinks = (
     <>
-      {view === "agency" ? <a href="/">Study</a> : manages ? <a href="/agency">Agency dashboard</a> : null}
+      {view === "agency" ? <a href="/app">Study</a> : manages ? <a href="/agency">Agency dashboard</a> : null}
       <span>{session.user.email}</span>
       <button className="link" onClick={() => db.auth.signOut()}>
         Sign out

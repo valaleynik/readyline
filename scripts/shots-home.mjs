@@ -29,7 +29,7 @@ const cases = {
 for (const [w, tag] of [[1280, "desktop"], [390, "phone"]]) {
   for (const [name, c] of Object.entries(cases)) {
     const p = await b.newPage(); await p.setViewport({ width: w, height: w < 600 ? 844 : 900 });
-    await p.goto("http://localhost:3101/", { waitUntil: "networkidle0" });
+    await p.goto("http://localhost:3101/app", { waitUntil: "networkidle0" });
     await p.evaluate((c) => { localStorage.clear(); localStorage.setItem("readyline.events.v1", JSON.stringify(c.events)); localStorage.setItem("readyline.settings.v1", JSON.stringify(c.settings)); }, c);
     await p.reload({ waitUntil: "networkidle0" }); await sleep(400);
     if (name === "history" && tag === "desktop") {

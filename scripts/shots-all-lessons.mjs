@@ -11,7 +11,7 @@ for (const l of data.lessons.filter((x) => !only || x.id.startsWith(only))) {
   const p = await b.newPage(); await p.setViewport({ width: 390, height: 844 });
   p.on("pageerror", (e) => problems.push(`${l.id}: page error ${e.message}`));
   p.on("console", (m) => { if (m.type() === "error") problems.push(`${l.id}: console ${m.text()}`); });
-  await p.goto("http://localhost:3101/", { waitUntil: "networkidle0" });
+  await p.goto("http://localhost:3101/app", { waitUntil: "networkidle0" });
   await p.evaluate(() => { localStorage.clear(); localStorage.setItem("readyline.settings.v1", JSON.stringify({ onboardedAt: 1, baselineSkipped: true })); });
   await p.reload({ waitUntil: "networkidle0" }); await sleep(250);
   await p.evaluate(() => [...document.querySelectorAll("button")].find((x) => x.textContent.trim() === "Learn").click()); await sleep(250);

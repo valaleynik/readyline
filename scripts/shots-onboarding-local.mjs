@@ -16,7 +16,7 @@ const clickText = (p, t) => p.evaluate((t) => { const e=[...document.querySelect
 const shot = (p, n) => p.screenshot({ path: `${out}/${n}.png` });
 for (const [w, tag] of [[1280, "desktop"], [390, "phone"]]) {
   let p;
-  p = await page("http://localhost:3101/", w); await sleep(200); await shot(p, `3-date-${tag}`);
+  p = await page("http://localhost:3101/app", w); await sleep(200); await shot(p, `3-date-${tag}`);
   const d = new Date(Date.now() + 45 * 864e5); const v = `${d.getFullYear()}-${String(d.getMonth()+1).padStart(2,"0")}-${String(d.getDate()).padStart(2,"0")}`;
   await p.evaluate((v) => { const i=document.querySelector('input[type="date"]'); const set=Object.getOwnPropertyDescriptor(HTMLInputElement.prototype,"value").set; set.call(i,v); i.dispatchEvent(new Event("input",{bubbles:true})); }, v);
   await sleep(200); await shot(p, `4-date-picked-${tag}`);

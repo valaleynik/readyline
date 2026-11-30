@@ -1,0 +1,39 @@
+/** Numbers and samples for the public website, read from the same bank the app uses so they never drift. */
+import data from "../data/bank.json";
+import type { SampleQuestion } from "../components/marketing/HeroQuestion";
+
+interface BankShape {
+  blueprint: { scoredItems: number; passPercent: number; timeMinutes: number;
+    sections: { code: string; name: string; items: number; topics: { code: string; name: string }[] }[] };
+  items: { id: string; stem: string; options: string[]; answer: number; explanation: string; factId: string }[];
+  facts: Record<string, { citation: string; quote: string }>;
+  lessons: unknown[];
+}
+const bank = data as unknown as BankShape;
+
+export const SITE_URL = "https://www.readylineprep.com";
+export const counts = {
+  lessons: bank.lessons.length,
+  questions: bank.items.length,
+  facts: new Set(bank.items.map((i) => i.factId)).size,
+  sources: new Set(Object.values(bank.facts).map((f) => f.citation)).size,
+};
+export const blueprint = bank.blueprint;
+
+const SAMPLE_LAW =
+  "Where the insured and the beneficiary in a policy of life or accident insurance have died and there is no sufficient evidence that they have died otherwise than simultaneously, the proceeds of the policy shall be distributed as if the insured had survived the beneficiary.";
+
+export function sampleQuestion(): SampleQuestion {
+  const item = bank.items.find((i) => i.id === "II2-85a");
+  if (!item) throw new Error("sample question II2-85a is missing from the bank");
+  const fact = bank.facts[item.factId];
+  return {
+    stem: item.stem,
+    options: item.options,
+    answer: item.answer,
+    explanation: item.explanation,
+    citation: fact.citation,
+    title: "Uniform Simultaneous Death Law",
+    lawText: SAMPLE_LAW.replace(fact.quote, `[[${fact.quote}]]`),
+  };
+}
