@@ -1,0 +1,100 @@
+{
+  "exam": "nj-health",
+  "topic": "VII.7",
+  "facts": [
+    {
+      "id": "HVII7-01",
+      "statement": "New Jersey small employer plans must offer continued coverage to employees terminated for a reason other than cause, or whose hours drop below 25.",
+      "source": "njsa-17b-27a-27",
+      "quote": "whose hours of employment were reduced to less than 25",
+      "items": [
+        {
+          "id": "HVII7-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker at a New Jersey small employer has his hours cut from 40 to 20 a week and loses eligibility for the group plan. Under state law, what must the plan offer him?",
+          "options": [
+            "A refund of his past contributions",
+            "Continued coverage under the plan",
+            "A conversion to an individual policy only",
+            "Nothing, since he is still employed"
+          ],
+          "answer": 1,
+          "explanation": "Small employer plans must offer continued coverage to employees terminated other than for cause, or whose hours are reduced below 25."
+        }
+      ]
+    },
+    {
+      "id": "HVII7-02",
+      "statement": "Under New Jersey small employer continuation, the written election must be made within 30 days of the qualifying event.",
+      "source": "njsa-17b-27a-27",
+      "quote": "shall make a written election for continued coverage within 30 days of a qualifying event",
+      "items": [
+        {
+          "id": "HVII7-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey's small employer continuation law, how long does a qualified beneficiary have to make a written election?",
+          "options": [
+            "30 days",
+            "45 days",
+            "60 days",
+            "90 days"
+          ],
+          "answer": 0,
+          "explanation": "The employee, spouse or dependent child must make a written election within 30 days of the qualifying event.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII7-03",
+      "statement": "New Jersey small employer continuation generally lasts up to 18 months, or 36 months for a spouse or child who loses coverage because of the employee's death or divorce or the child aging out.",
+      "source": "njsa-17b-27a-27",
+      "quote": "shall not exceed 18 months from the qualifying event",
+      "items": [
+        {
+          "id": "HVII7-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A former employee of a New Jersey small employer elects state continuation after being let go without cause. Generally, how long can it last?",
+          "options": [
+            "12 months",
+            "18 months",
+            "36 months",
+            "Until age 65"
+          ],
+          "answer": 1,
+          "explanation": "State small employer continuation generally can't exceed 18 months. A spouse or dependent child losing coverage because of death, divorce or aging out can continue for 36 months.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HVII7-04",
+      "statement": "New Jersey's small employer continuation law doesn't apply to someone who is a qualified beneficiary under federal COBRA.",
+      "source": "njsa-17b-27a-27",
+      "quote": "shall not apply to any person who is a qualified beneficiary for the purposes of continuation of coverage",
+      "items": [
+        {
+          "id": "HVII7-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A worker leaves a 60-employee New Jersey company that is subject to federal COBRA. Which continuation rules apply to him?",
+          "options": [
+            "Federal COBRA, not the state small employer law",
+            "The state small employer law, not COBRA",
+            "Both, and he picks the longer one",
+            "Neither, since he left voluntarily"
+          ],
+          "answer": 0,
+          "explanation": "The state small employer continuation section doesn't apply to anyone who is a qualified beneficiary under federal COBRA."
+        }
+      ]
+    }
+  ]
+}

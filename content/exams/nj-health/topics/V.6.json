@@ -1,0 +1,29 @@
+{
+  "exam": "nj-health",
+  "topic": "V.6",
+  "facts": [
+    {
+      "id": "HV6-01",
+      "statement": "A rider added after issue that reduces or eliminates coverage needs the insured's signed acceptance, unless it carries out the insured's written request, a reserved right, or removes Medicare duplication.",
+      "source": "njac-11-4-16-8a2",
+      "quote": "which reduce or eliminate benefits or coverage in the policy shall require signed acceptance by the insured",
+      "items": [
+        {
+          "id": "HV6-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "At renewal, an insurer attaches a rider removing coverage for back conditions from an existing policy. The insured never asked for it, the policy reserves no such right, and it isn't removing a Medicare duplication. What does New Jersey require before the rider takes effect?",
+          "options": [
+            "The producer's signature alone",
+            "Approval from the insured's doctor",
+            "The insured's written sign-off",
+            "Notice in the next premium bill"
+          ],
+          "answer": 2,
+          "explanation": "Riders added after issue that reduce or eliminate coverage need the insured's signed acceptance, except to carry out the insured's written request, exercise a reserved right, or remove Medicare duplication."
+        }
+      ]
+    }
+  ]
+}

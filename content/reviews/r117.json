@@ -1,0 +1,56 @@
+[
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-117",
+    "detail": "picked \"Factual-type questions\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-117",
+    "detail": "Source (c) states factual-type questions shall be used whenever possible to ascertain past and present health; answer fully supported.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-117",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-117",
+    "detail": "Options are parallel in form and length; no stem word echo in the key. Minor note: 'factual' is intuitively appealing as the common-sense choice, but opinion-type is a plausible source-based distractor.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 3,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  }
+]

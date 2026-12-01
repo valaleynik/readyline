@@ -1,0 +1,148 @@
+{
+  "exam": "nj-health",
+  "topic": "I.5",
+  "facts": [
+    {
+      "id": "HI5-01",
+      "statement": "Federal COBRA continuation doesn't apply to a group health plan for a year if the employers maintaining it normally employed fewer than 20 employees in the previous year.",
+      "source": "usc-29-1161",
+      "quote": "normally employed fewer than 20 employees on a typical business day during the preceding calendar year",
+      "items": [
+        {
+          "id": "HI5-01a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An employer normally had 12 employees last year. Does federal COBRA continuation apply to its group health plan this year?",
+          "options": [
+            "No, COBRA's small-employer exception applies",
+            "Yes, COBRA applies to every group plan",
+            "Yes, once an employee asks for it",
+            "No, unless the plan is self-insured"
+          ],
+          "answer": 0,
+          "explanation": "COBRA doesn't apply for a year if the employer normally had fewer than 20 employees on a typical business day in the prior year."
+        }
+      ]
+    },
+    {
+      "id": "HI5-02",
+      "statement": "COBRA continuation after termination of employment or reduced hours lasts up to 18 months.",
+      "source": "usc-29-1162-2a",
+      "quote": "the date which is 18 months after the date of the qualifying event",
+      "items": [
+        {
+          "id": "HI5-02a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An employee is laid off and elects COBRA continuation. For how long, at most, must the coverage generally be available?",
+          "options": [
+            "12 months",
+            "18 months",
+            "29 months",
+            "36 months"
+          ],
+          "answer": 1,
+          "explanation": "For termination or reduction of hours, COBRA coverage generally runs 18 months from the qualifying event.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI5-03",
+      "statement": "COBRA continuation for qualifying events other than termination, reduced hours or employer bankruptcy, such as an employee's death or divorce, lasts up to 36 months.",
+      "source": "usc-29-1162-2a",
+      "quote": "the date which is 36 months after the date of the qualifying event",
+      "items": [
+        {
+          "id": "HI5-03a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A covered employee dies, and his spouse elects COBRA continuation. For how long, at most, must coverage generally be available to her?",
+          "options": [
+            "12 months",
+            "18 months",
+            "24 months",
+            "36 months"
+          ],
+          "answer": 3,
+          "explanation": "Qualifying events other than termination or reduced hours, such as death or divorce, allow up to 36 months.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI5-04",
+      "statement": "The premium for COBRA continuation can't exceed 102 percent of the applicable premium.",
+      "source": "usc-29-1162-3",
+      "quote": "shall not exceed 102 percent of the applicable premium for such period",
+      "items": [
+        {
+          "id": "HI5-04a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A former employee on COBRA asks what the most is that the plan can charge him for continuation coverage. What is the general limit?",
+          "options": [
+            "100% of the applicable premium",
+            "102% of the applicable premium",
+            "110% of the applicable premium",
+            "125% of the applicable premium"
+          ],
+          "answer": 1,
+          "explanation": "COBRA premiums generally can't exceed 102 percent of the applicable premium, and may be paid monthly.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI5-05",
+      "statement": "The COBRA election period lasts at least 60 days, ending no earlier than 60 days after coverage ends or the notice date, whichever is later.",
+      "source": "usc-29-1165a1",
+      "quote": "is of at least 60 days’ duration",
+      "items": [
+        {
+          "id": "HI5-05a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "After losing group coverage, how long does a qualified beneficiary have, at minimum, to elect COBRA continuation?",
+          "options": [
+            "30 days",
+            "45 days",
+            "60 days",
+            "90 days"
+          ],
+          "answer": 2,
+          "explanation": "The election period is at least 60 days, ending no earlier than 60 days after coverage ends or the notice is received, whichever is later.",
+          "optionStyle": "ordered"
+        }
+      ]
+    },
+    {
+      "id": "HI5-06",
+      "statement": "COBRA qualifying events include the employee's death, termination (except for gross misconduct) or reduced hours, divorce or legal separation, Medicare entitlement, and a child losing dependent status.",
+      "source": "usc-29-1163",
+      "quote": "(4) The covered employee becoming entitled to benefits under title XVIII",
+      "items": [
+        {
+          "id": "HI5-06a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which of these is a COBRA qualifying event for a covered employee?",
+          "options": [
+            "The employee switching plans at open enrollment",
+            "The employee becoming entitled to Medicare",
+            "The employee taking an unpaid vacation week",
+            "The employee moving to another state"
+          ],
+          "answer": 1,
+          "explanation": "COBRA qualifying events include the employee's death, termination (except for gross misconduct) or reduced hours, divorce or legal separation, Medicare entitlement, and a child losing dependent status."
+        }
+      ]
+    }
+  ]
+}

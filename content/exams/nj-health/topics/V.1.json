@@ -1,0 +1,52 @@
+{
+  "exam": "nj-health",
+  "topic": "V.1",
+  "facts": [
+    {
+      "id": "HV1-01",
+      "statement": "If the insurer changes or amends a health insurance application, the applicant must sign an acceptance of the change.",
+      "source": "njac-11-4-16-7",
+      "quote": "If the insurer makes any changes or amendments to the application, signed acceptance by the applicant is required.",
+      "items": [
+        {
+          "id": "HV1-01a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An underwriter corrects an answer on a client's health insurance application before issuing the policy. What does New Jersey require?",
+          "options": [
+            "A new application with a new date",
+            "The applicant has to sign off on the change",
+            "Nothing, since underwriters may fix errors",
+            "The producer's initials next to the change"
+          ],
+          "answer": 1,
+          "explanation": "Any change or amendment the insurer makes to the application requires the applicant's signed acceptance."
+        }
+      ]
+    },
+    {
+      "id": "HV1-02",
+      "statement": "A health insurance application can't require the applicant to agree that any untrue answer material to the risk voids the contract, or state that the applicant withheld nothing.",
+      "source": "njac-11-4-16-7",
+      "quote": "Require the applicant to agree that an untrue or false answer material to the risk shall render the contract void",
+      "items": [
+        {
+          "id": "HV1-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Which statement may NOT appear on a New Jersey individual health insurance application?",
+          "options": [
+            "Coverage applied for: individual major medical",
+            "I authorize the release of my medical records",
+            "Any wrong answer affecting the risk cancels this policy",
+            "My answers are true to the best of my knowledge"
+          ],
+          "answer": 2,
+          "explanation": "Application forms can't require the applicant to agree that an untrue answer material to the risk renders the contract void, or state that nothing was withheld."
+        }
+      ]
+    }
+  ]
+}

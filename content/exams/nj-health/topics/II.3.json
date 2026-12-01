@@ -142,6 +142,99 @@
           "explanation": "New Jersey requires results language: an unexpected injury counts even if the act causing it was intentional and ordinary. An accidental means test is not allowed."
         }
       ]
+    },
+    {
+      "id": "HII3-07",
+      "statement": "Any preexisting condition limitation must appear as a separate paragraph labeled \"Pre-existing Condition Limitation.\"",
+      "source": "njac-11-4-16-8a8",
+      "quote": "shall be labelled as \"Pre-existing Condition Limitation\"",
+      "items": [
+        {
+          "id": "HII3-07a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "How must a preexisting condition limitation appear in an individual health policy?",
+          "options": [
+            "In a rider attached after the policy is issued",
+            "In a separate paragraph with its own label",
+            "In the definitions section of the policy",
+            "In the policy's schedule of benefits page"
+          ],
+          "answer": 1,
+          "explanation": "A preexisting condition limitation must be a separate paragraph labeled \"Pre-existing Condition Limitation.\""
+        }
+      ]
+    },
+    {
+      "id": "HII3-08",
+      "statement": "A New Jersey health policy can't make benefits depend on the insured being house or home confined.",
+      "source": "njac-11-4-16-5f",
+      "quote": "No policy shall include a provision which predicates payment of benefits on the insured being house or home confined.",
+      "items": [
+        {
+          "id": "HII3-08a",
+          "version": 2,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "A disability policy says benefits are payable only while the insured is confined to the home. Is that allowed in New Jersey?",
+          "options": [
+            "Yes, if disclosed in the outline",
+            "No, unless the insured is over 65",
+            "No, that condition is prohibited",
+            "Yes, for disability income policies"
+          ],
+          "answer": 2,
+          "explanation": "No New Jersey health policy may condition payment of benefits on the insured being house or home confined."
+        }
+      ]
+    },
+    {
+      "id": "HII3-09",
+      "statement": "Accident policies can't have probationary or waiting periods; other policies may use up to six months only for listed conditions like hernia or tonsils, and not for emergency treatment.",
+      "source": "njac-11-4-16-5g",
+      "quote": "Accident policies shall not contain probationary or waiting periods.",
+      "items": [
+        {
+          "id": "HII3-09a",
+          "version": 1,
+          "kind": "scenario",
+          "difficulty": 0,
+          "stem": "An insurer wants to add a 30-day waiting period to its accident only policy. Is that allowed in New Jersey?",
+          "options": [
+            "Yes, a 30-day wait is permitted",
+            "Yes, up to six months is permitted",
+            "No, unless the insured agrees in writing",
+            "No, accident coverage can't include one"
+          ],
+          "answer": 3,
+          "explanation": "Accident policies can't contain probationary or waiting periods. Sickness coverage may use up to six months for certain listed conditions."
+        }
+      ]
+    },
+    {
+      "id": "HII3-10",
+      "statement": "A health policy may use a waiting period of up to six months for certain conditions such as hernia, reproductive organ disorders, varicose veins, adenoids, appendix and tonsils, except for emergency treatment and newborns.",
+      "source": "njac-11-4-16-5g",
+      "quote": "not to exceed six months for specified diseases or conditions",
+      "items": [
+        {
+          "id": "HII3-10a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "A sickness policy has a waiting period for hernia treatment. What is the longest it can be under New Jersey rules?",
+          "options": [
+            "30 days",
+            "90 days",
+            "Six months",
+            "One year"
+          ],
+          "answer": 2,
+          "explanation": "A waiting period for listed conditions such as hernia can't exceed six months, and doesn't apply to emergency treatment or newborns.",
+          "optionStyle": "ordered"
+        }
+      ]
     }
   ]
 }

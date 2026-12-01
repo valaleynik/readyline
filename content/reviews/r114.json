@@ -1,0 +1,542 @@
+[
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"No, COBRA's small-employer exception applies\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Source 1161(b): exception if employer normally employed fewer than 20 employees in preceding calendar year; 12 < 20, so A is fully supported.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Mild cue: B uses absolute 'every', and A names an 'exception' that a guesser might favor, but options are similar in length and form; still requires knowing the size threshold.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"18 months\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Layoff is a termination under 1163(2); 1162(2)(A)(i) gives 18 months. 'Generally' properly excludes the multiple-event 36-month extension.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Parallel numeric options with no form cues.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"36 months\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Death is 1163(1), not (2) or (6); 1162(2)(A)(iv) gives 36 months.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Parallel numeric options with no form cues.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"102% of the applicable premium\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "1162(3)(A): premium shall not exceed 102 percent of the applicable premium.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Parallel percentage options; no cues.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"60 days\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "1165(a)(1)(B): election period is of at least 60 days' duration. Stem says 'at minimum', matching source.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Parallel numeric options; 45 days appears in a different source section (premium) but not this one.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-05a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"One fired for gross misconduct\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "1163(2): termination other than by reason of gross misconduct, or reduction of hours, is a qualifying event; A, C, D all remain qualifying events.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "B is the only option describing employee wrongdoing; a test-taker with no insurance knowledge would intuitively pick misconduct as the reason to forfeit a benefit.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"Continued coverage under the plan\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Source a(1): plan shall offer continued coverage to employee whose hours were reduced to less than 25; 20 < 25. Minor note: subsection f excludes COBRA-qualified beneficiaries, and the stem does not give employer headcount, but no option turns on that.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Mild: C contains 'only' and A (refund) is implausible to a layperson, but B and D remain plausible to a guesser; B echoes 'plan' from stem weakly.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"30 days\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Source a(3): written election within 30 days of a qualifying event.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Parallel numeric options; no cues.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"18 months\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Source g: continuation shall not exceed 18 months from the qualifying event; 36-month exception applies only to spouse/dependent for death, divorce, or loss of dependent status, not the employee's termination.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "D differs in form ('Until age 65') but is a distractor, not the key; no cue toward B.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-03a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "picked \"Federal COBRA, not the state small employer law\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Source f: state section does not apply to a person who is a qualified beneficiary under federal COBRA (29 U.S.C. 1161 et seq.).",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-114",
+    "detail": "Mild: A echoes 'federal COBRA' from the stem and A/B are mirror images, which narrows to two, but a guesser cannot tell which of the pair is correct without the source.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HVII7-04a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  }
+]

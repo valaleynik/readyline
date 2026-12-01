@@ -1,0 +1,596 @@
+[
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"The employee becoming entitled to Medicare\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "Options are parallel in form and length; no stem echo or absolute-word cue points to B.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HI5-06a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"As its own labeled paragraph\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "A and C both use the absolute 'only', and D ('on the application, not the policy') contradicts the stem's 'appear in an individual health policy', so B is the only option left by elimination.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"No, home confinement can't be a condition of benefits\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "C is the longest option and the only one that gives a rule-style reason. It echoes the stem's 'confined to the home' and 'benefits'.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"No, accident coverage can't include one\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "D echoes 'accident' from the stem, but every option repeats the yes/no framing and B is a plausible lure from the sickness six-month rule. The cue is weak.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-09a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"Six months\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "The options are four parallel time periods with no form cue.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-10a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"The applicant has to sign off on the change\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "The options are similar in length (B, C and D are nearly equal) and nothing in the wording points to B.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"Any wrong answer affecting the risk cancels this policy\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "Minor: the source does not address B (authorization to release medical records); it is correct only because the prohibited list leaves it out. C says 'cancels' where the source says 'render the contract void', which is close enough.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "The options are parallel quoted statements, and 'Any' in C is not a distractor cue because C is the key.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV1-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"They reflect what the applicant honestly knows and believes\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "C is clearly the longest option and the only one with soft, reasonable wording ('honestly knows and believes'). D's harsh 'void the policy' is easy to reject on common sense.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"Have you been treated for alcohol or drug use?\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "D is the only objective, history-based question, but telling factual questions from opinion questions is the concept being tested. A matches the source's prohibited example word for word, so knowing the source still matters.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-02a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"At application with a signed receipt, or with the policy\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "Minor: the source requires 'acknowledgment of receipt or certification of delivery ... provided to the insurer'; 'signed receipt' is a narrower paraphrase but acceptable.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "B is the longest option and the only compound one with two alternatives joined by 'or'. C uses the absolute 'Only' and D has a conditional qualifier, so B stands out as the qualified, complete answer.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "picked \"The rider cuts coverage and wasn't requested\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-115",
+    "detail": "D ('adds a benefit') contradicts the stem's premise of a rider that removes coverage, so it can be eliminated without knowledge. C is the only option that paraphrases the stem ('removes coverage' becomes 'cuts coverage').",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 1,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  }
+]

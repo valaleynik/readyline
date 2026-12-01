@@ -1,0 +1,53 @@
+{
+  "exam": "nj-health",
+  "topic": "V.2",
+  "facts": [
+    {
+      "id": "HV2-01",
+      "statement": "Health applications should use factual-type questions whenever possible to learn the applicant's past and present health; opinion questions must say answers are to the best of the applicant's knowledge and belief.",
+      "source": "njac-11-4-16-7",
+      "quote": "Factual-type questions shall be used whenever possible to ascertain the past and present health of a proposed insured.",
+      "items": [
+        {
+          "id": "HV2-01a",
+          "version": 3,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "Under New Jersey rules, which type of question should a health insurance application use whenever possible to learn about an applicant's past and present health?",
+          "options": [
+            "Lifestyle-type questions",
+            "Family-type questions",
+            "Factual-type questions",
+            "Opinion-type questions"
+          ],
+          "answer": 2,
+          "explanation": "Factual-type questions are to be used whenever possible. If opinion-type questions are used, answers are stated to the best of the applicant's knowledge and belief.",
+          "optionStyle": "category"
+        }
+      ]
+    },
+    {
+      "id": "HV2-02",
+      "statement": "Questions about alcohol and drug abuse must rely on specific criteria like treatment, driving records or work attendance, not questions like \"Do you use alcohol or drugs to excess.\"",
+      "source": "njac-11-4-16-7",
+      "quote": "Questions such as \"Do you use alcohol or drugs to excess\" shall not be used.",
+      "items": [
+        {
+          "id": "HV2-02a",
+          "version": 1,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "An insurer wants to ask health applicants about substance abuse. Which type of question does New Jersey allow?",
+          "options": [
+            "Do you use alcohol or drugs to excess?",
+            "Would others say you drink too much?",
+            "Do you consider your drinking a problem?",
+            "Have you been treated for alcohol or drug use?"
+          ],
+          "answer": 3,
+          "explanation": "Substance abuse questions must be based on specific criteria such as treatment, driving records or work attendance, not opinions like using to excess."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "exam": "nj-health",
+  "topic": "V.5",
+  "facts": [
+    {
+      "id": "HV5-01",
+      "statement": "For most individual health policies, the outline of coverage is delivered either with the policy or at application with an acknowledgment of receipt sent to the insurer.",
+      "source": "njac-11-4-16-8b1",
+      "quote": "Delivered to the applicant at the time application is made and acknowledgment of receipt",
+      "items": [
+        {
+          "id": "HV5-01a",
+          "version": 2,
+          "kind": "recall",
+          "difficulty": 0,
+          "stem": "When may a producer give a client the outline of coverage for an individual health policy that isn't Medicare supplement?",
+          "options": [
+            "With the first bill, or by email at issue",
+            "With the policy, or at application with a receipt",
+            "At the first claim, or at the first renewal",
+            "After the free look ends, or upon request"
+          ],
+          "answer": 1,
+          "explanation": "The outline of coverage is delivered either with the policy, or at the time of application with acknowledgment of receipt provided to the insurer."
+        }
+      ]
+    }
+  ]
+}

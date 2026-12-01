@@ -1,0 +1,272 @@
+[
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "picked \"In a separate paragraph with its own label\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "Options are parallel 'In a/the ...' phrases of similar length; no word echo from the stem and no absolute words. B is only marginally longer.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-07a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "picked \"No, that condition is prohibited\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "Mild cue only: C is the sole unqualified answer while A, B, D each add a condition, but two Yes and two No options are balanced and lengths are similar, so a naive taker cannot reliably pick C.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HII3-08a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "picked \"Answers reflect what the person honestly thinks is true\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": false,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "C is the longest option and semantically echoes the stem's opinion wording ('consider yourself' -> 'honestly thinks'), while A, B, D introduce unrelated concepts (doctor confirmation, warranties, free look). A careful reader can infer C from the stem alone.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV2-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "picked \"With the policy, or at application with a receipt\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "All four options share the same 'X, or Y' form and similar length. B's 'with the policy' and 'at application' are plausible-sounding, but there is no direct stem echo or grammar cue. Minor note: the source frames delivery by the insurer with acknowledgment provided to the insurer, not specifically by a producer, but the answer remains supported.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV5-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "blind_solve",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "picked \"The insured's written sign-off\"",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "ambiguity",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "no second defensible option",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "distractor",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "all distractors clearly wrong",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "testwise",
+    "passed": true,
+    "reviewer": "agent:blind-reviewer-116",
+    "detail": "Options are short and parallel. A contains 'alone', an absolute-ish word that weakens it slightly, but C is not distinguished by length or by stem echo, and the stem's 'never asked for it' does not directly point to C.",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "citation",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "exact source quote and cited explanation",
+    "at": "2026-12-01"
+  },
+  {
+    "itemId": "HV6-01a",
+    "version": 2,
+    "check": "dedupe",
+    "passed": true,
+    "reviewer": "validator",
+    "detail": "no stem above 0.8 similarity",
+    "at": "2026-12-01"
+  }
+]
