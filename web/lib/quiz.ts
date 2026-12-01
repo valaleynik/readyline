@@ -25,7 +25,8 @@ function seats(sections: Section[], size: number): Map<string, number> {
   const raw = sections.map((s) => ({ code: s.code, exact: (s.items / total) * size }));
   const out = new Map(raw.map((r) => [r.code, Math.max(1, Math.floor(r.exact))]));
   let left = size - [...out.values()].reduce((a, b) => a + b, 0);
-  for (const r of [...raw].sort((a, b) => (b.exact % 1) - (a.exact % 1))) {
+  // Leftover seats go to the sections furthest below their exact share.
+  for (const r of [...raw].sort((a, b) => b.exact - out.get(b.code)! - (a.exact - out.get(a.code)!))) {
     if (left <= 0) break;
     out.set(r.code, out.get(r.code)! + 1);
     left--;

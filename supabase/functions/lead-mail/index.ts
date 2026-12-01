@@ -3,9 +3,24 @@
 // <define:EXAM>
 var define_EXAM_default = { scoredItems: 83, passPercent: 70, timeMinutes: 210, sections: [{ code: "I", name: "Types of Policies", items: 9 }, { code: "II", name: "Policy Riders, Provisions, Options, and Exclusions", items: 21 }, { code: "III", name: "Completing the Application, Underwriting, and Delivering the Policy", items: 12 }, { code: "IV", name: "Taxes, Retirement, and Other Insurance Concepts", items: 8 }, { code: "V", name: "New Jersey Laws, Rules, and Regulations Common to Life, Accident and Health, Property, and Casualty Insurance", items: 25 }, { code: "VI", name: "New Jersey Laws, Rules, and Regulations Pertinent to Life Insurance", items: 8 }] };
 
+// <define:QUIZ>
+var define_QUIZ_default = [{ id: "I1-02a", stem: "Which of these is NOT a form of permanent life insurance?", options: ["Whole life", "Universal life", "Level term", "Variable universal life"], answer: 2, explanation: "Universal life, variable universal life and whole life are permanent insurance. Term insurance covers only a set term.", citation: "NJ DOBI, Consumer Information: Life Insurance" }, { id: "II1-13b", stem: "What does a long-term care rider on a life policy let the insured do?", options: ["Take the cash value tax-free at 65 to pay for care", "Draw on part of the death benefit to pay for care", "Skip premiums while getting care in a hospital", "Double the death benefit if death occurs in a care facility"], answer: 1, explanation: "A long-term care rider lets the insured use part of the death benefit for long-term care, usually once the insured can't perform certain activities of daily living.", citation: "NAIC Consumer Guide: Life Insurance Riders" }, { id: "II2-05a", stem: "Under the entire contract provision, the contract between the insurer and the policyowner consists of:", options: ["The policy, plus the producer's sales materials", "The policy, plus the application if a copy is attached", "The policy, plus the insurer's bylaws", "The application alone"], answer: 1, explanation: "N.J.S.A. 17B:25-5 makes the policy, with the application if a copy is attached or endorsed when issued, the entire contract. Outside documents such as bylaws or sales materials are not part of it.", citation: "N.J.S.A. 17B:25-5" }, { id: "II3-01a", stem: "A life policy excludes death while piloting a private aircraft. Five years after issue, the insured dies piloting his own plane. Under New Jersey law, the insurer may:", options: ["Not deny, since the policy is now incontestable", "Deny only if the exclusion was in a separate rider", "Not deny, since exclusions lapse after 2 years", "Deny the claim under the aviation exclusion"], answer: 3, explanation: "N.J.S.A. 17B:25-16 provides that an incontestable clause bars only contests of the policy's validity. The insurer may still rely at any time on policy provisions that exclude or restrict coverage.", citation: "N.J.S.A. 17B:25-16" }, { id: "III1-06b", stem: "A 15-year-old in New Jersey wants to contract for life insurance on his mother, in whom he has an insurable interest. May he?", options: ["No, a minor can insure his own life but no one else's", "Yes, at 15 he may insure someone he has an insurable interest in", "No, he has to be at least 18 to contract for insurance", "Yes, if a court-appointed guardian signs the application too"], answer: 1, explanation: "A minor at least 15 years old may contract for insurance on his own life or on the life of someone in whom he has an insurable interest.", citation: "N.J.S.A. 17B:24-2" }, { id: "IV1-02b", stem: "An owner who alone has the right to change the beneficiary wants to assign her policy to a lender. Who must sign the assignment?", options: ["The owner and the beneficiary", "The owner and the insurer", "The owner alone", "The owner and the lender's attorney"], answer: 2, explanation: "When the owner alone can change the beneficiary, the policy may be assigned by an assignment executed by the owner alone.", citation: "N.J.S.A. 17B:24-4" }, { id: "V1-10a", stem: "Under the McCarran-Ferguson Act, the business of insurance is subject mainly to:", options: ["Federal laws on insurance regulation and taxation", "NAIC model laws on insurance regulation", "SEC rules on insurance registration", "State laws on insurance regulation and taxation"], answer: 3, explanation: "The Act leaves regulation and taxation of insurance to the states.", citation: "15 U.S.C. 1012" }, { id: "V2-04b", stem: "Under New Jersey's definition, a provision added to a life policy that keeps it from lapsing if the insured becomes totally and permanently disabled is:", options: ["Part of the life insurance", "A separate disability income policy", "Health insurance requiring its own license", "An annuity benefit"], answer: 0, explanation: "New Jersey defines life insurance to include disability waiver-type provisions added to a life policy, along with accidental death and dismemberment benefits.", citation: "N.J.S.A. 17B:17-3" }, { id: "V3-06a", stem: "In which languages must New Jersey offer the producer examination and its registration materials?", options: ["English only", "English, Spanish and Portuguese", "Any language the applicant requests", "English and Spanish"], answer: 3, explanation: "N.J.S.A. 17:22A-31 requires the commissioner to offer the examination and registration materials in English and Spanish.", citation: "N.J.S.A. 17:22A-31" }, { id: "VI1-01a", stem: "In New Jersey, credit life insurance insures the life of:", options: ["The lender, against the borrower's default", "The collateral that secures the loan", "The borrower on a particular loan", "The borrower's income while disabled"], answer: 2, explanation: "N.J.S.A. 17B:29-2 defines credit life insurance as insurance on the life of a debtor in connection with a specific loan or other credit transaction.", citation: "N.J.S.A. 17B:29-2" }];
+
 // supabase/functions/lead-mail/emails.ts
 var SITE = "https://www.readylineprep.com";
 var DELAY_DAYS = [0, 2, 3, 5];
+function review(lead) {
+  const byId = new Map(define_QUIZ_default.map((q) => [q.id, q]));
+  const out = [];
+  (lead.quiz ?? []).forEach((id, i) => {
+    const q = byId.get(id);
+    if (!q) return;
+    const a = lead.answers?.[i];
+    const chose = a !== void 0 && a >= 0 && a < q.options.length ? q.options[a] ?? null : null;
+    out.push({ n: out.length + 1, stem: q.stem, chose, correct: q.options[q.answer] ?? "", right: a === q.answer, explanation: q.explanation, citation: q.citation });
+  });
+  return out;
+}
 var link = (path, step) => `${SITE}${path}${path.includes("?") ? "&" : "?"}utm_source=email&utm_medium=email&utm_campaign=quiz_followup&utm_content=step${step}`;
 var sectionName = (code) => define_EXAM_default.sections.find((s) => s.code === code)?.name ?? code;
 var biggest = () => [...define_EXAM_default.sections].sort((a, b) => b.items - a.items)[0];
@@ -13,12 +28,18 @@ function compose(lead, step) {
   const weak = lead.weak.slice(0, 3).map(sectionName);
   if (step === 0) {
     const score = lead.score !== null && lead.total ? `${lead.score} of ${lead.total}` : "your score";
+    const items = review(lead);
     return {
-      subject: `Your NJ Life quiz results: ${score}`,
+      subject: "Your answer review and NJ Life Study Toolkit",
       lines: [
         "Hi,",
         `Thanks for taking the Readyline practice quiz. You got ${score}. The exam's passing score is ${define_EXAM_default.passPercent}%.`,
         weak.length ? `The sections to work on first: ${weak.join(", ")}.` : "You didn't miss a section on this sample, which is a good sign. Ten questions is a small sample, so the next step is confirming it across every topic.",
+        { heading: "Your free study toolkit" },
+        "How the exam is built, the key numbers to memorize (deadlines, ages, dollar limits) and a 14-day study plan. Save it as a PDF to keep it handy.",
+        { link: link("/study-toolkit", 0), label: "Open the NJ Life Study Toolkit" },
+        ...items.length ? [{ heading: "Your answer review" }, ...items.map((r) => ({ review: r }))] : [],
+        { heading: "Ready for the whole exam?" },
         "The full course has a short lesson for every topic, adaptive practice that focuses on what you miss, and a pass prediction once it has enough of your answers to be sure. It's free during the beta.",
         { link: link("/app?signup", 0), label: "Create your free account" },
         "Over the next two weeks I'll send three more short emails on how the exam works and how to study for it."
@@ -63,14 +84,22 @@ function compose(lead, step) {
   };
 }
 var esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+var reviewText = (r) => [`${r.n}. ${r.stem}`, r.right ? `You got it: ${r.correct}` : `You chose: ${r.chose ?? "no answer"}. Correct answer: ${r.correct}`, r.explanation, `Source: ${r.citation}`].join("\n");
+var lineText = (l) => typeof l === "string" ? l : "link" in l ? `${l.label}: ${l.link}` : "heading" in l ? l.heading.toUpperCase() : reviewText(l.review);
+function lineHtml(l) {
+  if (typeof l === "string") return `<p style="margin:0 0 16px">${esc(l)}</p>`;
+  if ("link" in l)
+    return `<p style="margin:0 0 20px"><a href="${esc(l.link)}" style="display:inline-block;background:#1F4FD8;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">${esc(l.label)}</a></p>`;
+  if ("heading" in l) return `<h2 style="margin:28px 0 12px;font-size:19px;line-height:1.3">${esc(l.heading)}</h2>`;
+  const r = l.review;
+  const verdict = r.right ? `<span style="color:#0B7457;font-weight:600">You got it:</span> ${esc(r.correct)}` : `<span style="color:#C4314B;font-weight:600">You chose:</span> ${esc(r.chose ?? "no answer")}<br><span style="font-weight:600">Correct answer:</span> ${esc(r.correct)}`;
+  return `<div style="margin:0 0 18px;padding:14px 16px;border:1px solid #E3E8F2;border-radius:10px"><p style="margin:0 0 8px;font-weight:600">${r.n}. ${esc(r.stem)}</p><p style="margin:0 0 8px">${verdict}</p><p style="margin:0 0 6px">${esc(r.explanation)}</p><p style="margin:0;font-size:13px;color:#5B6680">${esc(r.citation)}</p></div>`;
+}
 function render(e, unsubscribeUrl, address) {
-  const footer = `You're getting this because you took the Readyline practice quiz and asked for study emails. Unsubscribe: ${unsubscribeUrl}
-Readyline, ${address}`;
-  const text = [...e.lines.map((l) => typeof l === "string" ? l : `${l.label}: ${l.link}`), "", "Val at Readyline", "", footer].join("\n\n");
-  const body = e.lines.map(
-    (l) => typeof l === "string" ? `<p style="margin:0 0 16px">${esc(l)}</p>` : `<p style="margin:0 0 20px"><a href="${esc(l.link)}" style="display:inline-block;background:#1F4FD8;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">${esc(l.label)}</a></p>`
-  ).join("");
-  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#0E1A33"><div style="max-width:560px;margin:0 auto">${body}<p style="margin:0 0 32px">Val at Readyline</p><p style="font-size:13px;color:#5B6680;border-top:1px solid #E3E8F2;padding-top:16px">You're getting this because you took the Readyline practice quiz and asked for study emails. <a href="${esc(unsubscribeUrl)}" style="color:#5B6680">Unsubscribe</a>.<br>Readyline, ${esc(address)}</p></div></body></html>`;
+  const notice = "You're getting this because you took the Readyline practice quiz and asked for study emails.";
+  const footer = `Readyline, ${address}. ${notice} Unsubscribe: ${unsubscribeUrl}`;
+  const text = [...e.lines.map(lineText), "Val at Readyline", "", footer].join("\n\n");
+  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#0E1A33"><div style="max-width:560px;margin:0 auto">${e.lines.map(lineHtml).join("")}<p style="margin:8px 0 32px">Val at Readyline</p><p style="font-size:13px;color:#5B6680;border-top:1px solid #E3E8F2;padding-top:16px">Readyline, ${esc(address)}. ${esc(notice)} <a href="${esc(unsubscribeUrl)}" style="color:#5B6680">Unsubscribe</a>.</p></div></body></html>`;
   return { html, text };
 }
 
@@ -94,7 +123,7 @@ async function sendDue() {
   if (!RESEND || !ADDRESS) throw new Error("RESEND_API_KEY and MAILING_ADDRESS must be set before follow-up emails can go out");
   const now = (/* @__PURE__ */ new Date()).toISOString();
   const due = await rest(
-    `leads?select=id,email,score,total,weak,token,step&unsubscribed_at=is.null&step=lt.${DELAY_DAYS.length}&next_at=lte.${now}&order=next_at&limit=50`
+    `leads?select=id,email,score,total,weak,token,step,quiz,answers&unsubscribed_at=is.null&step=lt.${DELAY_DAYS.length}&next_at=lte.${now}&order=next_at&limit=50`
   );
   let sent = 0;
   let failed = 0;

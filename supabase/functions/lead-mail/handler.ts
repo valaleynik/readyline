@@ -29,7 +29,7 @@ async function sendDue(): Promise<{ sent: number; failed: number }> {
   if (!RESEND || !ADDRESS) throw new Error("RESEND_API_KEY and MAILING_ADDRESS must be set before follow-up emails can go out");
   const now = new Date().toISOString();
   const due: Lead[] = await rest(
-    `leads?select=id,email,score,total,weak,token,step&unsubscribed_at=is.null&step=lt.${DELAY_DAYS.length}&next_at=lte.${now}&order=next_at&limit=50`,
+    `leads?select=id,email,score,total,weak,token,step,quiz,answers&unsubscribed_at=is.null&step=lt.${DELAY_DAYS.length}&next_at=lte.${now}&order=next_at&limit=50`,
   );
   let sent = 0;
   let failed = 0;

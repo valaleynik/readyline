@@ -163,3 +163,24 @@
 .ws-quiz__miss { color: var(--brand-rose); }
 .ws-quiz__table td:first-child { white-space: normal; width: auto; font: 600 16px/1.4 var(--font-sans); }
 .ws-quiz__table td:last-child { white-space: nowrap; }
+
+/* study toolkit */
+.ws-kit { max-width: 760px; padding-top: clamp(32px, 6vw, 72px); padding-bottom: clamp(56px, 8vw, 96px); }
+.ws-kit h1 { font: 700 clamp(30px, 4vw, 44px)/1.12 var(--font-display); }
+.ws-kit h2 { font: 700 clamp(22px, 2.6vw, 28px)/1.2 var(--font-display); margin-top: 48px; }
+.ws-kit h3 { font: 600 17px var(--font-sans); margin-top: 24px; }
+.ws-kit p, .ws-kit li { line-height: 1.6; }
+.ws-kit > section > p { margin-top: 10px; }
+.ws-kit ul { margin: 10px 0 0; padding-left: 20px; display: grid; gap: 8px; }
+.ws-kit__cite { display: block; font-size: 13px; color: var(--ink-muted); }
+.ws-kit__print { margin-top: 20px; }
+.ws-kit .ws-table td:first-child { white-space: normal; }
+@media print {
+  .ws-head, .ws-foot, .ws-kit__print, .ws-quiz__next { display: none !important; }
+  .ws-kit { padding: 0; max-width: none; }
+  .ws-kit h2 { break-after: avoid; }
+  .ws-kit__group, .ws-table tr { break-inside: avoid; }
+}
+.ws-quiz__gets { margin: 0 0 20px; padding-left: 20px; display: grid; gap: 10px; line-height: 1.55; }
+.ws-kit .ws-kit__plan td:first-child { white-space: nowrap; width: 6.5em; font: 600 16px var(--font-sans); }
+.ws-kit .ws-kit__plan td:last-child { text-align: left; width: auto; font-weight: 400; }

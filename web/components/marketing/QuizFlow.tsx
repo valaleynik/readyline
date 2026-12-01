@@ -42,7 +42,7 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
     const f = new FormData(e.currentTarget);
     const email = String(f.get("email") ?? "").trim();
     if (f.get("consent") !== "on") {
-      setGate({ kind: "error", message: "Check the box to agree to the emails, or skip this and create a free account below." });
+      setGate({ kind: "error", message: "Check the box so we can send the emails, or skip this and create a free account below." });
       return;
     }
     const db = supabase();
@@ -59,8 +59,10 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       weak: weak.map((s) => s.code),
       source: getSource(),
       ref: getRef(),
+      quiz: questions.map((q) => q.id),
+      answers: answers.map((a) => a ?? -1),
     });
-    // 23505: this email already signed up. Show the review anyway; the follow-up emails were already scheduled.
+    // 23505: this email already signed up; its emails were already scheduled.
     if (error && error.code !== "23505") {
       setGate({ kind: "error", message: "That didn't go through. Check the email address and try again." });
       return;
@@ -173,13 +175,27 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       <p className="ws-fine">Ten questions can't measure readiness precisely. Treat this as a first look, not a prediction.</p>
 
       {gate.kind === "done" ? (
-        <Review questions={questions} answers={answers} />
+        <div className="ws-quiz__gate" role="status">
+          <h2>Check your inbox</h2>
+          <p>
+            Your answer review and the NJ Life Study Toolkit are on the way. It usually takes a few minutes. If it isn't there in
+            15, check your spam or promotions folder.
+          </p>
+        </div>
       ) : (
         <div className="ws-quiz__gate">
-          <h2>See which answers you missed, and why</h2>
-          <p>
-            Get the full answer review with the law behind each question, plus an email with the sections to study first.
-          </p>
+          <h2>Get your answer review and a free study toolkit</h2>
+          <p>We'll email you two things you can keep and come back to:</p>
+          <ul className="ws-quiz__gets">
+            <li>
+              <strong>Your answer review.</strong> Every question with the right answer, why it's right, and the New Jersey law it
+              comes from.
+            </li>
+            <li>
+              <strong>The NJ Life Exam Study Toolkit.</strong> How the exam is built, the key numbers to memorize (deadlines, ages,
+              dollar limits) and a 14-day study plan.
+            </li>
+          </ul>
           <form className="ws-form" onSubmit={capture}>
             <label>
               Email
@@ -188,8 +204,8 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
             <label className="ws-check">
               <input name="consent" type="checkbox" />
               <span>
-                Email me my results and up to four study emails over the next two weeks. I can unsubscribe anytime. See the{" "}
-                <a href="/privacy">privacy policy</a>.
+                Email me my answer review and toolkit, plus up to three short study emails over the next two weeks. I can unsubscribe
+                anytime. See the <a href="/privacy">privacy policy</a>.
               </span>
             </label>
             {gate.kind === "error" ? (
@@ -199,7 +215,7 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
             ) : null}
             <div>
               <button type="submit" className="ws-btn ws-btn--go" disabled={gate.kind === "sending"}>
-                {gate.kind === "sending" ? "Saving..." : "Show my answer review"}
+                {gate.kind === "sending" ? "Sending..." : "Email me my review and toolkit"}
               </button>
             </div>
           </form>
@@ -214,26 +230,5 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
         </a>
       </div>
     </section>
-  );
-}
-
-function Review({ questions, answers }: { questions: QuizQuestion[]; answers: (number | null)[] }) {
-  return (
-    <ol className="ws-quiz__review" aria-label="Answer review">
-      {questions.map((q, i) => {
-        const right = answers[i] === q.answer;
-        return (
-          <li key={q.id}>
-            <p className="ws-quiz__rstem">{q.stem}</p>
-            <p className={right ? "ws-quiz__ok" : "ws-quiz__miss"}>
-              {right ? "You got it: " : `You chose “${q.options[answers[i] ?? 0]}.” The answer is `}
-              <strong>{q.options[q.answer]}</strong>
-            </p>
-            <p>{q.explanation}</p>
-            <p className="ws-q__cite">{q.citation}</p>
-          </li>
-        );
-      })}
-    </ol>
   );
 }

@@ -1,5 +1,6 @@
 import { beforeAll, describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { sampleQuiz } from "../web/lib/quiz";
 
 beforeAll(() => {
   const bp = JSON.parse(readFileSync("web/data/bank.json", "utf8")).blueprint;
@@ -9,9 +10,12 @@ beforeAll(() => {
     timeMinutes: bp.timeMinutes,
     sections: bp.sections.map((s: { code: string; name: string; items: number }) => ({ code: s.code, name: s.name, items: s.items })),
   };
+  (globalThis as Record<string, unknown>).QUIZ = sampleQuiz();
 });
 
-const lead = { id: 1, email: "a@example.com", score: 6, total: 10, weak: ["V", "II"], token: "00000000-0000-0000-0000-000000000000", step: 0 };
+const quiz = sampleQuiz();
+const answers = quiz.map((q, i) => (i === 0 ? q.answer : (q.answer + 1) % q.options.length));
+const lead = { id: 1, email: "a@example.com", score: 1, total: 10, weak: ["V", "II"], token: "00000000-0000-0000-0000-000000000000", step: 0, quiz: quiz.map((q) => q.id), answers };
 
 describe("quiz follow-up emails", () => {
   it("has one email per step, each with a link and no em dashes", async () => {
@@ -41,5 +45,31 @@ describe("quiz follow-up emails", () => {
     const { html } = render({ subject: "x", lines: ["<b>&"] }, "https://x.test/u?a=1&b=2", "<addr>");
     expect(html).toContain("&lt;b&gt;&amp;");
     expect(html).not.toContain("<addr>");
+  });
+
+  it("puts every quiz question, the right answer and its source in the first email, with the toolkit link", async () => {
+    const { compose, render } = await import("../supabase/functions/lead-mail/emails");
+    const { html, text } = render(compose(lead, 0), "https://x.test/u", "1 Main St, Princeton, NJ 08540");
+    expect(text).toContain("/study-toolkit");
+    for (const q of quiz) {
+      expect(text).toContain(q.stem);
+      expect(text).toContain(q.options[q.answer]);
+      expect(text).toContain(q.citation);
+    }
+    expect(text).toContain("You got it:");
+    expect((text.match(/Correct answer:/g) ?? []).length).toBe(9);
+    expect(html).toContain("Your answer review");
+  });
+
+  it("skips the review for questions no longer in the quiz", async () => {
+    const { review } = await import("../supabase/functions/lead-mail/emails");
+    expect(review({ ...lead, quiz: ["gone-1", quiz[2]!.id], answers: [0, quiz[2]!.answer] })).toHaveLength(1);
+  });
+});
+
+describe("built lead-mail function", () => {
+  it("bakes in the same quiz the website shows (rebuild with scripts/build-functions.mjs if this fails)", () => {
+    const built = readFileSync("supabase/functions/lead-mail/index.ts", "utf8");
+    for (const q of sampleQuiz()) expect(built).toContain(`id: "${q.id}"`);
   });
 });

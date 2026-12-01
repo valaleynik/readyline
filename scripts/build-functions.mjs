@@ -20,11 +20,17 @@ const EXAM = {
   timeMinutes: bp.timeMinutes,
   sections: bp.sections.map((s) => ({ code: s.code, name: s.name, items: s.items })),
 };
+// ...and the sample quiz, so the answer review email shows the exact questions the page asked.
+await build({
+  entryPoints: ["web/lib/quiz.ts"], bundle: true, format: "esm", platform: "node", outfile: "/tmp/readyline-quiz.mjs", logLevel: "silent",
+});
+const { sampleQuiz } = await import(`/tmp/readyline-quiz.mjs?${Date.now()}`);
+const QUIZ = sampleQuiz().map((q) => ({ id: q.id, stem: q.stem, options: q.options, answer: q.answer, explanation: q.explanation, citation: q.citation }));
 await build({
   ...common,
   minify: false,
   entryPoints: ["supabase/functions/lead-mail/handler.ts"],
   outfile: "supabase/functions/lead-mail/index.ts",
-  define: { EXAM: JSON.stringify(EXAM) },
+  define: { EXAM: JSON.stringify(EXAM), QUIZ: JSON.stringify(QUIZ) },
 });
 console.log("built supabase/functions/lead-mail/index.ts");
