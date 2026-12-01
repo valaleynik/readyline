@@ -18,7 +18,6 @@ import {
   taughtFacts,
   type LessonRecord,
   type Mastery,
-  type Ring,
 } from "../../src/learn/progress";
 import type { StudySettings } from "../../src/session/plan";
 
@@ -80,25 +79,37 @@ export function LearnTab({
   const weakest = [...rings].sort((a, b) => b.examItems * (1 - b.fill) - a.examItems * (1 - a.fill))[0];
   void events;
 
+  const doneCount = lessons.filter((l) => records[l.id]?.doneAt).length;
+  const minutesLeft = open.reduce((m, l) => m + lessonMinutes(l), 0);
+  const left = minutesLeft >= 90 ? `about ${Math.round(minutesLeft / 60)} hours` : `about ${minutesLeft} minutes`;
+  const openChapter = feature ? chapterOf(feature.topic) : bank.blueprint.sections[0]?.code;
+
   return (
     <div className="lt">
-      <p className="rl-overline">Learn</p>
-      <h1 className="lt__title">Learn the material</h1>
-      <p className="rl-muted lt__lede">
-        Lessons built only from laws, regulations and official insurance guides, never from exam-prep sites. Take them in any order. What you learn here joins your
-        daily reviews.
-      </p>
+      <header className="lt-head">
+        <h1 className="lt__title">Learn the material</h1>
+        <p className="lt-head__sum">
+          {doneCount === 0
+            ? `${lessons.length} short lessons, ${left} in all. Take them in any order.`
+            : doneCount === lessons.length
+              ? `All ${lessons.length} lessons done. Your daily reviews keep them fresh.`
+              : `${doneCount} of ${lessons.length} lessons done, ${left} to go.`}
+        </p>
+        {doneCount > 0 && <div className="lt-head__bar" role="progressbar" aria-label="Lessons done" aria-valuemin={0} aria-valuemax={lessons.length} aria-valuenow={doneCount}>
+          <span style={{ width: `${(100 * doneCount) / Math.max(1, lessons.length)}%` }} />
+        </div>}
+      </header>
 
       {feature && (
         <section className="lt-next" aria-labelledby="lt-next">
-          <p className="rl-overline">{inProgress ? "Pick up where you left off" : "Suggested next"}</p>
+          <p className="rl-overline">{inProgress ? "Pick up where you left off" : doneCount === 0 ? "Start here" : "Suggested next"}</p>
           <h2 id="lt-next" className="lt-next__title">
             {feature.title}
           </h2>
           <p className="lt-next__why">
             {inProgress
               ? `Step ${records[feature.id]!.step + 1} of ${lessonSteps(feature).length}.`
-              : weakest && weakest.code === chapterOf(feature.topic)
+              : weakest && weakest.code === chapterOf(feature.topic) && doneCount > 0
                 ? `Chapter ${weakest.code} is your biggest gap right now: ${weakest.examItems} exam questions, ${Math.round(weakest.fill * 100)}% mastered.`
                 : `Chapter ${chapterOf(feature.topic)}, ${data.topicNames[feature.topic]}. About ${lessonMinutes(feature)} minutes.`}
           </p>
@@ -108,83 +119,102 @@ export function LearnTab({
         </section>
       )}
 
-      <div className="lt-rings" role="list" aria-label="Chapters">
-        {rings.map((r) => (
-          <a key={r.code} role="listitem" className="lt-ring" href={`#ch-${r.code}`}>
-            <RingSvg fill={r.fill} />
-            <span className="lt-ring__code">{r.code}</span>
-            <span className="lt-ring__pct">{Math.round(r.fill * 100)}%</span>
-          </a>
-        ))}
-      </div>
-
+      <h2 className="lt-chapters">Chapters</h2>
       {bank.blueprint.sections.map((sec) => {
         const ring = rings.find((r) => r.code === sec.code)!;
+        const chLessons = lessons.filter((l) => chapterOf(l.topic) === sec.code);
+        const chDone = chLessons.filter((l) => records[l.id]?.doneAt).length;
+        const soon = sec.topics.filter((t) => !lessons.some((l) => l.topic === t.code));
         return (
-          <section key={sec.code} id={`ch-${sec.code}`} className="lt-ch" aria-labelledby={`ch-${sec.code}-t`}>
-            <div className="lt-ch__head">
-              <RingSvg fill={ring.fill} size={48} />
-              <div>
-                <p className="rl-overline">
-                  Chapter {sec.code} · {sec.items} exam questions
+          <details key={sec.code} id={`ch-${sec.code}`} className="lt-ch" open={sec.code === openChapter}>
+            <summary className="lt-ch__head">
+              <span className="lt-ch__ring">
+                <RingSvg fill={ring.fill} size={52} stroke={5} />
+                <span className="lt-ch__code">{sec.code}</span>
+              </span>
+              <span className="lt-ch__text">
+                <span className="lt-ch__title">{sec.name}</span>
+                <span className="lt-ch__counts">
+                  <span>{chDone === chLessons.length && chLessons.length > 0 ? "All lessons done" : `${chDone} of ${chLessons.length} lessons done`}</span>
+                  <span>{Math.round(ring.fill * 100)}% mastered</span>
+                  <span className="lt-ch__q">{sec.items} exam questions</span>
+                </span>
+              </span>
+              <svg className="lt-ch__chev" width="20" height="20" viewBox="0 0 20 20" aria-hidden="true">
+                <path d="M5 7.5l5 5 5-5" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" />
+              </svg>
+            </summary>
+            <div className="lt-ch__body">
+              {sec.topics
+                .filter((t) => lessons.some((l) => l.topic === t.code))
+                .map((t) => (
+                  <div key={t.code} className="lt-topic">
+                    <p className="lt-topic__name">
+                      <span className="lt-topic__code">{t.code}</span> {t.name}
+                    </p>
+                    <ul className="lt-list">
+                      {lessons
+                        .filter((l) => l.topic === t.code)
+                        .map((l) => {
+                          const rec = records[l.id];
+                          const st = rec?.doneAt ? "done" : rec ? "progress" : "new";
+                          return (
+                            <li key={l.id}>
+                              <button className={`lt-row lt-row--${st}`} onClick={() => onOpen(l.id)}>
+                                <StatusIcon st={st} />
+                                <span className="lt-row__main">
+                                  <span className="lt-row__title">{l.title}</span>
+                                  <span className="lt-row__meta">
+                                    {st === "progress"
+                                      ? `In progress, step ${rec!.step + 1} of ${lessonSteps(l).length}`
+                                      : st === "done"
+                                        ? `Done. ${lessonMinutes(l)} min to review`
+                                        : `${lessonMinutes(l)} min`}
+                                  </span>
+                                </span>
+                                <svg className="lt-row__go" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true">
+                                  <path d="M6 3.5l4.5 4.5L6 12.5" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round" />
+                                </svg>
+                              </button>
+                            </li>
+                          );
+                        })}
+                    </ul>
+                  </div>
+                ))}
+              {soon.length > 0 && (
+                <p className="lt-soon">
+                  <strong>Coming soon:</strong> {soon.map((t) => t.name).join(", ")}
                 </p>
-                <h2 id={`ch-${sec.code}-t`} className="lt-ch__title">
-                  {sec.name}
-                </h2>
-                <p className="lt-ch__counts">
-                  <MasteryCounts r={ring} />
-                </p>
-              </div>
+              )}
             </div>
-            {sec.topics
-              .filter((t) => lessons.some((l) => l.topic === t.code))
-              .map((t) => (
-                <div key={t.code} className="lt-topic">
-                  <p className="lt-topic__name">
-                    {t.code} {t.name}
-                  </p>
-                  {lessons
-                    .filter((l) => l.topic === t.code)
-                    .map((l) => {
-                      const rec = records[l.id];
-                      const st = rec?.doneAt ? "done" : rec ? "progress" : "new";
-                      return (
-                        <button key={l.id} className="lt-row" onClick={() => onOpen(l.id)}>
-                          <span className="lt-row__main">
-                            <span className="lt-row__title">{l.title}</span>
-                            <span className="lt-row__meta">
-                              {l.facts.length} facts · about {lessonMinutes(l)} minutes
-                            </span>
-                          </span>
-                          <span className={`lt-tag lt-tag--${st}`}>{st === "done" ? "Done" : st === "progress" ? "In progress" : "New"}</span>
-                        </button>
-                      );
-                    })}
-                </div>
-              ))}
-            {sec.topics.some((t) => !lessons.some((l) => l.topic === t.code)) && (
-              <p className="lt-soon">
-                <strong>Coming soon:</strong>{" "}
-                {sec.topics
-                  .filter((t) => !lessons.some((l) => l.topic === t.code))
-                  .map((t) => t.name)
-                  .join(" · ")}
-              </p>
-            )}
-          </section>
+          </details>
         );
       })}
     </div>
   );
 }
 
-function MasteryCounts({ r }: { r: Ring }) {
-  const parts: string[] = [];
-  if (r.counts.ready) parts.push(`${r.counts.ready} exam-ready`);
-  if (r.counts.solid) parts.push(`${r.counts.solid} solid`);
-  if (r.counts.learning) parts.push(`${r.counts.learning} learning`);
-  if (r.counts.seen) parts.push(`${r.counts.seen} seen`);
-  return <>{parts.length ? `${parts.join(" · ")} of ${r.facts} facts` : `${r.facts} facts, none started`}</>;
+function StatusIcon({ st }: { st: "done" | "progress" | "new" }) {
+  if (st === "done")
+    return (
+      <svg className="lt-ico lt-ico--done" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="11" />
+        <path d="M7 12.5l3.2 3.2L17 9" fill="none" stroke="#fff" strokeWidth="2.2" strokeLinecap="round" strokeLinejoin="round" />
+      </svg>
+    );
+  if (st === "progress")
+    return (
+      <svg className="lt-ico lt-ico--progress" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+        <circle cx="12" cy="12" r="10" fill="none" strokeWidth="2" />
+        <path d="M12 2a10 10 0 0 1 0 20z" />
+      </svg>
+    );
+  return (
+    <svg className="lt-ico lt-ico--new" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true">
+      <circle cx="12" cy="12" r="10" fill="none" strokeWidth="2" />
+    </svg>
+  );
 }
 
 export function RingSvg({ fill, size = 56, stroke = 6 }: { fill: number; size?: number; stroke?: number }) {
