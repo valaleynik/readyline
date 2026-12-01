@@ -126,37 +126,60 @@ describe("agency screens", () => {
     cleanup();
   });
 
-  it("manager: code, seats, one row per learner with status", async () => {
-    const { render, screen, cleanup } = await import("@testing-library/react");
+  it("manager: pipeline, needs-you queue, roster, invite and target dates", async () => {
+    const { render, screen, fireEvent, act, cleanup, within } = await import("@testing-library/react");
     const AgencyDashboard = (await import("../web/components/AgencyDashboard")).default;
-    const base = { email: null, joinedAt: "", examAt: null, daysLeft: null, factsSeen: 0, factsTotal: 325, answers: 0, answersThisWeek: 0, lastActive: null, passChance: null, passChanceNeed: 100, mocks: [], result: null };
     const t = Date.now();
+    const base = { email: null, joinedAt: new Date(t - 20 * 86_400_000).toISOString(), examAt: null, daysLeft: null, factsSeen: 0, factsTotal: 325, answers: 0, answersThisWeek: 0, lastActive: null, passChance: null, passChanceNeed: 100, mocks: [], result: null, targetAt: null, sections: [], topics: [], daily: Array(14).fill(0) };
     const learners = [
       { ...base, userId: "1", email: "new@x.com", planStatus: "no_date" as const },
-      { ...base, userId: "2", email: "ok@x.com", planStatus: "on_track" as const, answers: 400, lastActive: t, factsSeen: 200, passChance: 0.75, mocks: [{ at: t, score: 64, total: 83 }] },
+      { ...base, userId: "2", email: "ok@x.com", planStatus: "on_track" as const, examAt: t + 40 * 86_400_000, daysLeft: 40, answers: 400, lastActive: t, factsSeen: 200, passChance: 0.85, mocks: [{ at: t, score: 64, total: 83 }] },
       { ...base, userId: "3", email: "gone@x.com", planStatus: "on_track" as const, answers: 50, lastActive: t - 10 * 86_400_000 },
       { ...base, userId: "4", email: "done@x.com", planStatus: "past" as const, answers: 900, lastActive: t, result: { takenAt: t, passed: true, score: 80 } },
     ];
+    const targets: [string, number | null][] = [];
     render(
       <AgencyDashboard
         load={async () => ({ agencies: [{ id: "o1", name: "Acme", seats: 4, joinCode: "RDY-AAAA-BBBB", learners }] })}
+        blueprint={data.blueprint}
         onRotate={async () => null}
         onRemove={async () => null}
+        onTarget={async (_o, uid, at) => (targets.push([uid, at]), null)}
       />,
     );
     expect(await screen.findByText("RDY-AAAA-BBBB")).not.toBeNull();
-    expect(screen.getByText("4 of 4")).not.toBeNull();
-    expect(screen.getByText(/Full/)).not.toBeNull();
-    for (const s of ["Not started", "On track", "Inactive", "Passed"]) expect(screen.getByText(s)).not.toBeNull();
-    expect(screen.getByText("about 75%")).not.toBeNull();
+    expect(screen.getByText(/All seats are taken/)).not.toBeNull();
+    // the queue names who needs the manager and why, with an email ready
+    const queue = screen.getByRole("heading", { name: "Needs you this week" }).parentElement!;
+    expect(within(queue).getByText(/hasn't started/)).not.toBeNull();
+    expect(within(queue).getByText("No studying in 10 days.")).not.toBeNull();
+    const mail = within(queue).getAllByText("Email them")[0]!.getAttribute("href")!;
+    expect(mail.startsWith("mailto:")).toBe(true);
+    expect(within(queue).getByText(/Ready to book the exam/)).not.toBeNull();
+    // pipeline counts and pass rate
+    expect(screen.getByRole("button", { name: /1\s*Passed/ })).not.toBeNull();
+    expect(screen.getByText("Pass rate, 1 of 1")).not.toBeNull();
+    for (const s of ["Not started", "Inactive", "Passed", "Ready to book"]) expect(screen.getAllByText(s).length).toBeGreaterThan(0);
+    expect(screen.getByText("85%")).not.toBeNull();
     expect(screen.getByText("64/83")).not.toBeNull();
+    // filter the roster by stage
+    await act(async () => { fireEvent.click(screen.getByRole("button", { name: /1\s*Not started/ })); });
+    const table = screen.getByRole("table");
+    expect(within(table).getAllByRole("row").length).toBe(2);
+    // open a row, set a target date
+    await act(async () => { fireEvent.click(within(table).getByRole("button", { name: /new@x.com/ })); });
+    const input = screen.getByLabelText("Target exam date");
+    fireEvent.change(input, { target: { value: "2030-03-15" } });
+    await act(async () => { fireEvent.click(screen.getByText("Save date")); });
+    expect(targets).toEqual([["1", new Date("2030-03-15T12:00:00").getTime()]]);
+    expect(await screen.findByText(/Target date set to Mar 15/)).not.toBeNull();
     cleanup();
   });
 
   it("shows the server's refusal instead of a blank page", async () => {
     const { render, screen, cleanup } = await import("@testing-library/react");
     const AgencyDashboard = (await import("../web/components/AgencyDashboard")).default;
-    render(<AgencyDashboard load={async () => ({ error: "You don't manage an agency." })} onRotate={async () => null} onRemove={async () => null} />);
+    render(<AgencyDashboard load={async () => ({ error: "You don't manage an agency." })} blueprint={data.blueprint} onRotate={async () => null} onRemove={async () => null} onTarget={async () => null} />);
     expect(await screen.findByText("You don't manage an agency.")).not.toBeNull();
     cleanup();
   });

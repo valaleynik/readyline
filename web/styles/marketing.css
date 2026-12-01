@@ -207,3 +207,8 @@
 .ws-quiz__gets { margin: 0 0 20px; padding-left: 20px; display: grid; gap: 10px; line-height: 1.55; }
 .ws-kit .ws-kit__plan td:first-child { white-space: nowrap; width: 6.5em; font: 600 16px var(--font-sans); }
 .ws-kit .ws-kit__plan td:last-child { text-align: left; width: auto; font-weight: 400; }
+
+.ws-sample-bar { background: var(--action-tint); border-bottom: 1px solid var(--hairline); }
+.ws-sample-bar .ws-wrap { display: flex; flex-wrap: wrap; gap: 12px 24px; align-items: center; justify-content: space-between; padding-top: 12px; padding-bottom: 12px; }
+.ws-sample-bar p { margin: 0; font-size: 15px; color: var(--ink); }
+.ws-sample { padding-top: 40px; padding-bottom: 72px; }

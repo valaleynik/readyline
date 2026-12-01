@@ -50,7 +50,7 @@ export default function Privacy() {
           <p>
             <strong>If you join an agency</strong> with a join code, that agency's managers can see your email address and a summary of
             your progress: whether you're on track for your exam date, how much of the material you've covered, how many questions you've
-            answered, your mock exam scores, your pass chance once it's shown, and the exam result you report. They can't see your
+            answered, your mock exam scores, your pass chance once it's shown, the exam result you report, the share of questions you got right in each exam section and topic over the last 30 days, and how many questions you answered each day. Managers can also set a target exam date that you'll see in the app. They can't see your
             individual answers. If you leave the agency, they stop seeing anything new.
           </p>
           <p>

@@ -6,6 +6,8 @@ export interface Membership {
   orgId: string;
   orgName: string;
   role: "manager" | "learner";
+  /** the agency's target exam date for this learner (epoch ms) */
+  targetAt?: number | null;
 }
 
 export interface AgencyView {
@@ -26,12 +28,13 @@ export interface Account {
 }
 
 export async function loadMemberships(db: SupabaseClient, userId: string): Promise<Membership[]> {
-  const { data, error } = await db.from("memberships").select("org_id, role, organizations(name)").eq("user_id", userId);
+  const { data, error } = await db.from("memberships").select("org_id, role, target_at, organizations(name)").eq("user_id", userId);
   if (error) return [];
-  return (data as unknown as { org_id: string; role: "manager" | "learner"; organizations: { name: string } | null }[]).map((m) => ({
+  return (data as unknown as { org_id: string; role: "manager" | "learner"; target_at: string | null; organizations: { name: string } | null }[]).map((m) => ({
     orgId: m.org_id,
     orgName: m.organizations?.name ?? "Your agency",
     role: m.role,
+    targetAt: m.target_at ? Date.parse(m.target_at) : null,
   }));
 }
 
@@ -66,5 +69,10 @@ export async function rotateCode(db: SupabaseClient, orgId: string): Promise<str
 
 export async function removeLearner(db: SupabaseClient, orgId: string, userId: string): Promise<string | null> {
   const { error } = await db.from("memberships").delete().eq("org_id", orgId).eq("user_id", userId).eq("role", "learner");
+  return error ? error.message : null;
+}
+
+export async function setTarget(db: SupabaseClient, orgId: string, userId: string, at: number | null): Promise<string | null> {
+  const { error } = await db.rpc("set_learner_target", { org: orgId, learner: userId, target: at === null ? null : new Date(at).toISOString() });
   return error ? error.message : null;
 }

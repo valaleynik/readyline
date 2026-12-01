@@ -11,7 +11,7 @@ import StudyApp from "./StudyApp";
 import AgencyDashboard from "./AgencyDashboard";
 import { SiteHeader } from "./brand";
 import { supabase, syncedStore } from "../lib/sync";
-import { joinAgency, leaveAgency, loadDashboard, loadMemberships, removeLearner, rotateCode, type Account, type Membership } from "../lib/agency";
+import { joinAgency, leaveAgency, loadDashboard, loadMemberships, removeLearner, rotateCode, setTarget, type Account, type Membership } from "../lib/agency";
 import type { ExportedBank } from "../../src/content/export";
 import AuthScreen, { friendlyAuthError, linkErrorFromUrl, type AuthApi } from "./AuthScreen";
 import type { SupabaseClient } from "@supabase/supabase-js";
@@ -157,10 +157,12 @@ export default function AuthGate({ data, view = "study" }: { data: ExportedBank;
       {view === "agency" ? (
         <div className="app">
           <SiteHeader>{accountLinks}</SiteHeader>
-          <main className="main">
+          <main className="main main--wide">
             {manages ? (
               <AgencyDashboard
                 load={loadTeam}
+                blueprint={data.blueprint}
+                onTarget={(org, uid, at) => setTarget(db, org, uid, at)}
                 onRotate={(org) => rotateCode(db, org)}
                 onRemove={(org, uid) => removeLearner(db, org, uid)}
               />

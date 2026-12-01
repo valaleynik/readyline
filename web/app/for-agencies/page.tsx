@@ -20,6 +20,14 @@ export default function ForAgencies() {
             Your hires study on their own schedule. You see one dashboard with each agent's progress, mock exam scores
             and pass chance, so you know who needs a nudge before they book the New Jersey Life exam.
           </p>
+          <div className="ws-ctas">
+            <a href="/for-agencies/sample" className="ws-btn ws-btn--go">
+              See a sample dashboard
+            </a>
+          </div>
+          <p className="ws-fine">
+            Fictional agents, the real dashboard. Ready to start? <a href="#request" className="ws-link">Request agency access</a>.
+          </p>
         </div>
       </section>
 
@@ -39,10 +47,10 @@ export default function ForAgencies() {
               </p>
             </li>
             <li>
-              <h3>You watch the dashboard</h3>
+              <h3>The dashboard tells you who needs you</h3>
               <p>
-                For each agent: on track or behind for their exam date, how much of the material they've covered,
-                latest mock score, pass chance and exam result.
+                Each week it lists who's stalled, behind or not ready for a close exam date, with an email ready to send.
+                It shows who's ready to book, and the topics the whole team keeps missing.
               </p>
             </li>
           </ol>
@@ -56,7 +64,7 @@ export default function ForAgencies() {
           </div>
           <div className="ws-prose">
             <p>
-              The dashboard shows summaries: status, coverage, scores and pass chance. Individual answers stay private to
+              The dashboard shows summaries: status, coverage, accuracy by exam section, scores and pass chance. Individual answers stay private to
               the agent, which keeps practice honest. People guess less when nobody is grading every miss.
             </p>
             <p>

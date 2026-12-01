@@ -165,9 +165,17 @@ export function AgencyBox({ account }: { account: Account }) {
       <div className="mockBox">
         <div className="chanceTitle">Agency</div>
         <p className="chanceNote">
-          Linked to {linked.orgName}. They can see your progress summary (exam date, pace, pass chance, mock scores), not your
-          individual answers.
+          Linked to {linked.orgName}. They can see your progress summary (exam date, pace, pass chance, mock scores, accuracy by
+          section), not your individual answers.
         </p>
+        {linked.targetAt ? (
+          <p className="chanceNote">
+            <strong>
+              {linked.orgName} would like you ready for the exam by{" "}
+              {new Date(linked.targetAt).toLocaleDateString("en-US", { month: "long", day: "numeric" })}.
+            </strong>
+          </p>
+        ) : null}
         {error && <p className="error">{error}</p>}
         <button
           className="link"

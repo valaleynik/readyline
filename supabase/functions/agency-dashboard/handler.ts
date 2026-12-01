@@ -65,8 +65,8 @@ Deno.serve(async (req) => {
 
     const [orgs, members, data] = await Promise.all([
       rest<{ id: string; name: string; seats: number; join_code: string }[]>(`organizations?select=id,name,seats,join_code&id=in.${ids}`),
-      rest<{ org_id: string; user_id: string; email: string | null; joined_at: string }[]>(
-        `memberships?select=org_id,user_id,email,joined_at&role=eq.learner&org_id=in.${ids}&order=joined_at`,
+      rest<{ org_id: string; user_id: string; email: string | null; joined_at: string; target_at: string | null }[]>(
+        `memberships?select=org_id,user_id,email,joined_at,target_at&role=eq.learner&org_id=in.${ids}&order=joined_at`,
       ),
       loadBank(),
     ]);
@@ -105,7 +105,7 @@ Deno.serve(async (req) => {
         }));
         return {
           orgId: m.org_id,
-          ...learnerSummary(data, bank, { userId: m.user_id, email: m.email, joinedAt: m.joined_at }, evs, st, rs, now),
+          ...learnerSummary(data, bank, { userId: m.user_id, email: m.email, joinedAt: m.joined_at, targetAt: m.target_at ? Date.parse(m.target_at) : null }, evs, st, rs, now),
         };
       }),
     );
