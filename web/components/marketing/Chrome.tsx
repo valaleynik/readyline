@@ -9,14 +9,15 @@ export const NAV = [
   { href: "/for-agencies", label: "For agencies" },
 ];
 
-export function SiteHeader() {
+/** focus: logo only, for pages built around one task (the quiz) */
+export function SiteHeader({ focus = false }: { focus?: boolean }) {
   return (
     <header className="ws-head">
       <div className="ws-wrap">
         <a href="/" className="ws-logo" aria-label="Readyline home">
           <img src="/brand/readyline-logo.svg" alt="Readyline" width={100} height={26} />
         </a>
-        <SiteNav links={NAV} />
+        {!focus && <SiteNav links={NAV} />}
       </div>
     </header>
   );
@@ -45,11 +46,11 @@ export function SiteFooter() {
   );
 }
 
-export function Site({ children }: { children: ReactNode }) {
+export function Site({ children, focus = false }: { children: ReactNode; focus?: boolean }) {
   return (
     <div className="ws">
       <AuthHashRedirect />
-      <SiteHeader />
+      <SiteHeader focus={focus} />
       <main id="main">{children}</main>
       <SiteFooter />
     </div>

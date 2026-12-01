@@ -381,6 +381,7 @@ export default function StudyApp({
             onMock={beginMock}
             onOpenMock={(id) => setView({ kind: "mockDone", id })}
             onLearn={() => setView({ kind: "learn" })}
+            onOpenLesson={(id) => setView({ kind: "lesson", id })}
           />
         )}
         {(view.kind === "question" || view.kind === "feedback") && prog && (

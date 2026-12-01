@@ -200,6 +200,8 @@ a { color: inherit; text-underline-offset: 4px; }
 .hm-today .rl-overline, .hm-today .hm-today__sub { color: var(--ink-inverse-muted); }
 .hm-today .rl-btn--secondary { color: var(--ink-inverse); border-color: var(--ink-inverse-muted); }
 .hm-today .rl-btn--secondary:hover { background: rgba(255,255,255,0.08); }
+.hm-today__alt { display: block; margin-top: 14px; background: none; border: 0; padding: 4px 0; color: var(--ink-inverse-muted); font: 500 15px var(--font-sans); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }
+.hm-today__alt:hover { color: var(--ink-inverse); }
 .hm-today--done { background: var(--surface); color: var(--ink); }
 .hm-today.hm-today--done .rl-overline, .hm-today.hm-today--done .hm-today__sub { color: var(--ink-muted); }
 .hm-today__title { margin: 8px 0; font: 700 31px/36px var(--font-display); letter-spacing: -0.03em; text-wrap: balance; }

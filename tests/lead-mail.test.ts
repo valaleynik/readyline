@@ -35,7 +35,8 @@ describe("quiz follow-up emails", () => {
   it("names the weak sections and the real pass mark in the first email", async () => {
     const { compose } = await import("../supabase/functions/lead-mail/emails");
     const bp = JSON.parse(readFileSync("web/data/bank.json", "utf8")).blueprint;
-    const lines = compose(lead, 0).lines.filter((l): l is string => typeof l === "string").join(" ");
+    const { render } = await import("../supabase/functions/lead-mail/emails");
+    const lines = render(compose(lead, 0), "https://x.test/u", "addr").text;
     expect(lines).toContain(`${bp.passPercent}%`);
     for (const code of lead.weak) expect(lines).toContain(bp.sections.find((s: { code: string }) => s.code === code).name);
   });

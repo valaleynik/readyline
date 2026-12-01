@@ -14,7 +14,13 @@ export interface Lead {
 export const DELAY_DAYS = [0, 2, 3, 5];
 
 export interface ReviewItem { n: number; stem: string; chose: string | null; correct: string; right: boolean; explanation: string; citation: string }
-export type Line = string | { link: string; label: string } | { heading: string } | { review: ReviewItem };
+export type Line =
+  | string
+  | { link: string; label: string }
+  | { heading: string }
+  | { review: ReviewItem }
+  | { list: string[] }
+  | { callout: string; sub: string };
 export interface Email { subject: string; lines: Line[] }
 
 /** The lead's own quiz, question by question. Questions no longer in the quiz are skipped. */
@@ -47,10 +53,11 @@ export function compose(lead: Lead, step: number): Email {
       subject: "Your answer review and NJ Life Study Toolkit",
       lines: [
         "Hi,",
-        `Thanks for taking the Readyline practice quiz. You got ${score}. The exam's passing score is ${EXAM.passPercent}%.`,
-        weak.length
-          ? `The sections to work on first: ${weak.join(", ")}.`
-          : "You didn't miss a section on this sample, which is a good sign. Ten questions is a small sample, so the next step is confirming it across every topic.",
+        "Thanks for taking the Readyline practice quiz. Here's how you did.",
+        { callout: `You got ${score}`, sub: `The exam's passing score is ${EXAM.passPercent}%.` },
+        ...(weak.length
+          ? ["Work on these sections first:", { list: weak } as Line]
+          : ["You didn't miss a section on this sample, which is a good sign. Ten questions is a small sample, so the next step is confirming it across every topic."]),
         { heading: "Your free study toolkit" },
         "How the exam is built, the key numbers to memorize (deadlines, ages, dollar limits) and a 14-day study plan. Save it as a PDF to keep it handy.",
         { link: link("/study-toolkit", 0), label: "Open the NJ Life Study Toolkit" },
@@ -69,7 +76,7 @@ export function compose(lead: Lead, step: number): Email {
       lines: [
         "Hi,",
         `The New Jersey Life Producer exam has ${EXAM.scoredItems} scored questions, a ${EXAM.timeMinutes}-minute time limit and a ${EXAM.passPercent}% passing score. The questions are split across ${EXAM.sections.length} sections:`,
-        ...EXAM.sections.map((s) => `${s.name}: ${s.items} questions`),
+        { list: EXAM.sections.map((s) => `${s.name}: ${s.items} questions`) },
         `The biggest section is ${big.name}, with ${big.items} questions. Plan your time the same way the exam does: more hours where the questions are.`,
         { link: link("/nj-life-exam", 1), label: "See every topic in each section" },
       ],
@@ -106,13 +113,27 @@ const reviewText = (r: ReviewItem) =>
   [`${r.n}. ${r.stem}`, r.right ? `You got it: ${r.correct}` : `You chose: ${r.chose ?? "no answer"}. Correct answer: ${r.correct}`, r.explanation, `Source: ${r.citation}`].join("\n");
 
 const lineText = (l: Line) =>
-  typeof l === "string" ? l : "link" in l ? `${l.label}: ${l.link}` : "heading" in l ? l.heading.toUpperCase() : reviewText(l.review);
+  typeof l === "string"
+    ? l
+    : "link" in l
+      ? `${l.label}: ${l.link}`
+      : "heading" in l
+        ? l.heading.toUpperCase()
+        : "list" in l
+          ? l.list.map((x) => `- ${x}`).join("\n")
+          : "callout" in l
+            ? `${l.callout}. ${l.sub}`
+            : reviewText(l.review);
 
 function lineHtml(l: Line): string {
   if (typeof l === "string") return `<p style="margin:0 0 16px">${esc(l)}</p>`;
   if ("link" in l)
     return `<p style="margin:0 0 20px"><a href="${esc(l.link)}" style="display:inline-block;background:#1F4FD8;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">${esc(l.label)}</a></p>`;
-  if ("heading" in l) return `<h2 style="margin:28px 0 12px;font-size:19px;line-height:1.3">${esc(l.heading)}</h2>`;
+  if ("heading" in l) return `<h2 style="margin:32px 0 12px;font-size:19px;line-height:1.3">${esc(l.heading)}</h2>`;
+  if ("list" in l)
+    return `<ul style="margin:0 0 20px;padding:0 0 0 20px">${l.list.map((x) => `<li style="margin:0 0 6px">${esc(x)}</li>`).join("")}</ul>`;
+  if ("callout" in l)
+    return `<div style="margin:0 0 20px;padding:18px 20px;background:#F3F5FA;border-radius:12px"><p style="margin:0;font-size:26px;line-height:1.2;font-weight:700">${esc(l.callout)}</p><p style="margin:6px 0 0;color:#5B6680">${esc(l.sub)}</p></div>`;
   const r = l.review;
   const verdict = r.right
     ? `<span style="color:#0B7457;font-weight:600">You got it:</span> ${esc(r.correct)}`
@@ -124,6 +145,6 @@ export function render(e: Email, unsubscribeUrl: string, address: string): { htm
   const notice = "You're getting this because you took the Readyline practice quiz and asked for study emails.";
   const footer = `Readyline, ${address}. ${notice} Unsubscribe: ${unsubscribeUrl}`;
   const text = [...e.lines.map(lineText), "Val at Readyline", "", footer].join("\n\n");
-  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#0E1A33"><div style="max-width:560px;margin:0 auto">${e.lines.map(lineHtml).join("")}<p style="margin:8px 0 32px">Val at Readyline</p><p style="font-size:13px;color:#5B6680;border-top:1px solid #E3E8F2;padding-top:16px">Readyline, ${esc(address)}. ${esc(notice)} <a href="${esc(unsubscribeUrl)}" style="color:#5B6680">Unsubscribe</a>.</p></div></body></html>`;
+  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#0E1A33"><div style="max-width:560px;margin:0 auto"><p style="margin:0 0 28px;font-size:20px;font-weight:700;letter-spacing:-0.01em">ready<span style="background:#1F4FD8;color:#ffffff;border-radius:5px;padding:0 5px;margin-left:2px">line</span><span style="color:#0FA77E">.</span></p>${e.lines.map(lineHtml).join("")}<p style="margin:8px 0 32px">Val at Readyline</p><p style="font-size:13px;color:#5B6680;border-top:1px solid #E3E8F2;padding-top:16px">Readyline, ${esc(address)}. ${esc(notice)} <a href="${esc(unsubscribeUrl)}" style="color:#5B6680">Unsubscribe</a>.</p></div></body></html>`;
   return { html, text };
 }

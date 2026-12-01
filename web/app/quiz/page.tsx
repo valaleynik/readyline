@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function QuizPage() {
   return (
-    <Site>
+    <Site focus>
       <div className="ws-wrap ws-quiz-wrap">
         <QuizFlow questions={sampleQuiz()} passPercent={quizPassPercent} scoredItems={quizScoredItems} />
       </div>

@@ -3,6 +3,7 @@
  * Home: a briefing, not a dashboard. One dominant action (today), then calm context:
  * the study grid, the exam, readiness, the mock exam. Detail stays folded until asked for.
  */
+import { lessonMinutes } from "../../src/learn/schema";
 import { useEffect, useMemo, useRef, useState } from "react";
 import type { Bank } from "../../src/engine/bank";
 import type { AnswerEvent, LearnerState } from "../../src/engine/types";
@@ -40,6 +41,7 @@ export default function Home({
   onMock,
   onOpenMock,
   onLearn,
+  onOpenLesson,
 }: {
   data: ExportedBank;
   state: LearnerState;
@@ -55,6 +57,8 @@ export default function Home({
   onMock: () => void;
   onOpenMock: (id: string) => void;
   onLearn?: () => void;
+  /** open one lesson directly (the first one, for someone who just signed up) */
+  onOpenLesson?: (id: string) => void;
 }) {
   const rings = chapterRings(state, bank, taughtFacts(settings), Date.now());
   const now = Date.now();
@@ -67,6 +71,7 @@ export default function Home({
   const [manual, setManual] = useState(false);
   const lessonsDone = Object.values(settings.lessons ?? {}).filter((l) => l.doneAt).length;
   const fresh = state.answers === 0 && lessonsDone === 0;
+  const firstLesson = (data.lessons ?? []).find((l) => !settings.lessons?.[l.id]);
 
   return (
     <div className="hm">
@@ -78,6 +83,24 @@ export default function Home({
       <p className="rl-overline">{fmtDay(now, { weekday: "long", month: "long", day: "numeric" })}</p>
       <h1 className="t-h3 hm__hello">{greet}</h1>
 
+      {fresh && bStatus !== "needed" && firstLesson && onOpenLesson ? (
+        <section className="hm-today" aria-labelledby="hm-today">
+          <p className="rl-overline">Your first lesson</p>
+          <h2 id="hm-today" className="hm-today__title">
+            {firstLesson.title}
+          </h2>
+          <p className="hm-today__sub">
+            About {lessonMinutes(firstLesson)} minutes. You'll meet a client with a real problem, learn the rule behind it, then try two quick
+            questions.
+          </p>
+          <button className="rl-btn rl-btn--primary hm-today__go" onClick={() => onOpenLesson(firstLesson.id)} autoFocus>
+            Start your first lesson
+          </button>
+          <button className="hm-today__alt" onClick={onStart}>
+            Or go straight to practice questions
+          </button>
+        </section>
+      ) : (
       <TodayCard
         t={t}
         baseline={bStatus}
@@ -86,18 +109,6 @@ export default function Home({
         onBaseline={onBaseline}
         onSkipBaseline={() => onSettings({ ...settings, baselineSkipped: true })}
       />
-
-      {fresh && onLearn && (
-        <section className="rl-card hm-first" aria-labelledby="hm-first">
-          <p className="rl-overline" id="hm-first">New here?</p>
-          <h2 className="hm-first__title">Start with a lesson</h2>
-          <p className="hm-first__sub">
-            Lessons teach each rule through a client story before you practice it. The first one takes about five minutes.
-          </p>
-          <button className="rl-btn rl-btn--secondary" onClick={onLearn}>
-            Open the lessons
-          </button>
-        </section>
       )}
 
       {!fresh && <StudyGrid
@@ -144,6 +155,7 @@ export default function Home({
       {account && <AgencyBox account={account} />}
       {account?.invite && <InviteBox invite={account.invite} />}
       {!ask &&
+        !fresh &&
         (manual ? (
           <ResultForm title="Report your exam result" onSave={(r) => (onReport(r), setManual(false))} onLater={() => setManual(false)} />
         ) : (
@@ -220,7 +232,7 @@ function TodayCard({
   const sessionMinutes = Math.max(1, Math.round((Math.min(t.newLeft + t.due, MAX_PER_SESSION) * SECONDS_PER_QUESTION) / 60));
   return (
     <section className="hm-today" aria-labelledby="hm-today">
-      <p className="rl-overline">{resuming ? "Today · keep going" : "Today"}</p>
+      <p className="rl-overline">{resuming ? "Today, keep going" : "Today"}</p>
       <h2 id="hm-today" className="hm-today__title">
         {parts.length ? parts.join(" and ") : "A few questions to finish"}
       </h2>

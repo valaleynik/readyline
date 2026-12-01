@@ -119,6 +119,15 @@ def main():
     og += f'<rect x="0" y="606" width="1200" height="24" fill="{COBALT}"/><rect x="0" y="606" width="216" height="24" fill="{MINT}"/>'
     render("web/og-image-1200x630.png", 1200, 630, og, bg="#FFFFFF")
 
+    # link preview for the free quiz (shared referral links point here)
+    q = logo(80, 72, 300, dark=True)
+    q += text(80, 300, 72, "How ready are you", fill="#FFFFFF")
+    q += text(80, 384, 72, "for the NJ Life exam?", fill="#FFFFFF")
+    q += text(80, 470, 32, "Take the free 10-question quiz. About five minutes.", weight=500, fill="#B7C0D8")
+    for i in range(10):
+        q += f'<rect x="{80 + i * 54}" y="532" width="46" height="10" rx="5" fill="{MINT if i < 3 else "#2A3557"}"/>'
+    render("web/quiz-og-1200x630.png", 1200, 630, q, bg=MIDNIGHT)
+
     open(os.path.join(OUT, "COLORS.txt"), "w").write(
         "Readyline brand colors\n\n"
         f"Midnight (text, wordmark)  {MIDNIGHT}\nCobalt (primary, 'line' box)  {COBALT}\nMint (accent dot, on track)  {MINT}\n"

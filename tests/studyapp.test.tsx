@@ -21,7 +21,7 @@ describe("study loop UI", () => {
     const store = memStore();
     render(<StudyApp data={data} store={store} />);
     fireEvent.click(await screen.findByText("Skip it"));
-    fireEvent.click(await screen.findByText("Start today's session"));
+    fireEvent.click(await screen.findByText(/^(Start today's session|Or go straight to practice questions)$/));
     let answered = 0;
     for (let i = 0; i < 80; i++) {
       if (screen.queryByText("Today's list is clear") || screen.queryByText("That's enough for one sitting")) break;
@@ -60,7 +60,7 @@ describe("study loop UI", () => {
   it("submit stays disabled until an option is chosen", async () => {
     render(<StudyApp data={data} store={memStore()} />);
     fireEvent.click(await screen.findByText("Skip it"));
-    fireEvent.click(await screen.findByText("Start today's session"));
+    fireEvent.click(await screen.findByText(/^(Start today's session|Or go straight to practice questions)$/));
     expect((screen.getByText("I'm sure") as HTMLButtonElement).disabled).toBe(true);
   });
 
@@ -108,7 +108,7 @@ describe("study loop UI with a synced store", () => {
     };
     render(<StudyApp data={data} store={store} />);
     fireEvent.click(await screen.findByText("Skip it"));
-    fireEvent.click(await screen.findByText("Start today's session"));
+    fireEvent.click(await screen.findByText(/^(Start today's session|Or go straight to practice questions)$/));
     fireEvent.click(screen.getAllByRole("button").filter((b) => b.classList.contains("rl-option"))[0]!);
     await act(async () => { fireEvent.click(screen.getByText("I'm sure")); });
     await act(async () => { await new Promise((r) => setTimeout(r, 50)); });
@@ -147,7 +147,8 @@ describe("exam result UI", () => {
   });
 
   it("'I took the exam' works without a date, and rejects a bad score", async () => {
-    const store = withSettings({ baselineSkipped: true });
+    // hidden on a brand-new account; shown once they've started
+    const store = withSettings({ baselineSkipped: true, lessons: { started: { doneAt: 1, facts: [] } } } as never);
     render(<StudyApp data={data} store={store as unknown as EventStore} />);
     expect(screen.queryByText("How did the exam go?")).toBeNull();
     fireEvent.click(await screen.findByText("I took the exam"));

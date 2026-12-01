@@ -84,7 +84,7 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
             Start the quiz
           </button>
         </div>
-        <p className="ws-fine">Every question is checked against New Jersey insurance law.</p>
+        <p className="ws-fine">You see your score by section at the end. Every question is checked against New Jersey insurance law.</p>
       </section>
     );
   }
@@ -144,7 +144,7 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       ? `A strong start. On this sample you're above the passing line. The real exam has ${scoredItems} scored questions, so the next step is confirming it across every topic.`
       : pct >= passPercent
         ? "Right around the passing line. A focused plan on your weaker sections is what moves you safely past it."
-        : "Below the passing line for now, which is normal before studying. The sections below show where to start.";
+        : "Below the passing line for now, which is normal before studying.";
 
   return (
     <section className="ws-quiz" aria-labelledby="result-title">
@@ -154,6 +154,53 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       <p className="ws-lede">
         The exam's passing score is {passPercent}%. {verdict}
       </p>
+      {gate.kind === "done" ? (
+        <div className="ws-quiz__gate" role="status">
+          <h2>Check your inbox</h2>
+          <p>
+            Your answer review and the NJ Life Study Toolkit are on the way. It usually takes a few minutes. If it isn't there in
+            15, check your spam or promotions folder.
+          </p>
+        </div>
+      ) : (
+        <div className="ws-quiz__gate">
+          <h2>See what you missed, and why</h2>
+          <p>We'll email you two things to keep:</p>
+          <ul className="ws-quiz__gets">
+            <li>
+              <strong>Your answer review:</strong> every question with the right answer and the New Jersey law behind it.
+            </li>
+            <li>
+              <strong>The NJ Life Study Toolkit:</strong> the key numbers to memorize and a 14-day study plan.
+            </li>
+          </ul>
+          <form className="ws-form" onSubmit={capture}>
+            <label>
+              Email
+              <input name="email" type="email" required maxLength={254} autoComplete="email" />
+            </label>
+            <label className="ws-check">
+              <input name="consent" type="checkbox" />
+              <span>
+                Send me the review and toolkit, plus up to 3 short study emails over the next 2 weeks. Unsubscribe anytime.{" "}
+                <a href="/privacy">Privacy policy</a>.
+              </span>
+            </label>
+            {gate.kind === "error" ? (
+              <p className="ws-form-note ws-form-note--err" role="alert">
+                {gate.message}
+              </p>
+            ) : null}
+            <div>
+              <button type="submit" className="ws-btn ws-btn--go" disabled={gate.kind === "sending"}>
+                {gate.kind === "sending" ? "Sending..." : "Email me my review and toolkit"}
+              </button>
+            </div>
+          </form>
+        </div>
+      )}
+
+      <h2 className="ws-quiz__h2">By section</h2>
       <table className="ws-table ws-quiz__table">
         <thead>
           <tr>
@@ -174,61 +221,24 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       </table>
       <p className="ws-fine">Ten questions can't measure readiness precisely. Treat this as a first look, not a prediction.</p>
 
+
       {gate.kind === "done" ? (
-        <div className="ws-quiz__gate" role="status">
-          <h2>Check your inbox</h2>
-          <p>
-            Your answer review and the NJ Life Study Toolkit are on the way. It usually takes a few minutes. If it isn't there in
-            15, check your spam or promotions folder.
-          </p>
+        <div className="ws-quiz__next">
+          <h2>Keep going with the full course</h2>
+          <p>Lessons, adaptive practice and a pass prediction for the whole exam. Free during the beta.</p>
+          <a className="ws-btn ws-btn--go" href="/app?signup" onClick={() => track("signup_started", { from: "quiz" })}>
+            Create a free account
+          </a>
         </div>
       ) : (
-        <div className="ws-quiz__gate">
-          <h2>Get your answer review and a free study toolkit</h2>
-          <p>We'll email you two things you can keep and come back to:</p>
-          <ul className="ws-quiz__gets">
-            <li>
-              <strong>Your answer review.</strong> Every question with the right answer, why it's right, and the New Jersey law it
-              comes from.
-            </li>
-            <li>
-              <strong>The NJ Life Exam Study Toolkit.</strong> How the exam is built, the key numbers to memorize (deadlines, ages,
-              dollar limits) and a 14-day study plan.
-            </li>
-          </ul>
-          <form className="ws-form" onSubmit={capture}>
-            <label>
-              Email
-              <input name="email" type="email" required maxLength={254} autoComplete="email" />
-            </label>
-            <label className="ws-check">
-              <input name="consent" type="checkbox" />
-              <span>
-                Email me my answer review and toolkit, plus up to three short study emails over the next two weeks. I can unsubscribe
-                anytime. See the <a href="/privacy">privacy policy</a>.
-              </span>
-            </label>
-            {gate.kind === "error" ? (
-              <p className="ws-form-note ws-form-note--err" role="alert">
-                {gate.message}
-              </p>
-            ) : null}
-            <div>
-              <button type="submit" className="ws-btn ws-btn--go" disabled={gate.kind === "sending"}>
-                {gate.kind === "sending" ? "Sending..." : "Email me my review and toolkit"}
-              </button>
-            </div>
-          </form>
-        </div>
+        <p className="ws-quiz__skip">
+          Rather skip the email?{" "}
+          <a className="ws-link" href="/app?signup" onClick={() => track("signup_started", { from: "quiz" })}>
+            Create a free account
+          </a>{" "}
+          and start the full course.
+        </p>
       )}
-
-      <div className="ws-quiz__next">
-        <h2>Keep going with the full course</h2>
-        <p>Lessons, adaptive practice and a pass prediction for the whole exam. Free during the beta.</p>
-        <a className="ws-btn ws-btn--go" href="/app?signup" onClick={() => track("signup_started", { from: "quiz" })}>
-          Create a free account
-        </a>
-      </div>
     </section>
   );
 }
