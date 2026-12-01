@@ -30,10 +30,13 @@ export default function Privacy() {
             <li><strong>Usage counts:</strong> Vercel Web Analytics counts page visits and a few steps, like creating an account or finishing a lesson. It uses no cookies and doesn't identify you.</li>
           </ul>
           <p>
-            We don't collect payment details, and we don't use advertising cookies or cross-site trackers. If we start advertising on Meta
-            (Facebook and Instagram), we'll update this policy before turning on Meta's measurement pixel, and we won't load it for
-            browsers that send a Global Privacy Control signal. The app saves your sign-in and a copy of
-            your study data in your browser's local storage so it works quickly and offline.
+            We don't collect payment details. We advertise on Meta (Facebook and Instagram), so our website loads Meta's pixel. It tells
+            Meta which of our pages you visit and when you finish a step, like signing up for the quiz emails or creating an account, and
+            Meta may use a cookie to connect that to your Meta account. That lets us show our ads to people likely to find Readyline useful
+            and count what the ads lead to. We don't send Meta your email address, your quiz answers or your study progress. We don't
+            load the pixel for browsers that send a Global Privacy Control signal: turning that on is how you opt out of this targeted
+            advertising. The app saves your sign-in and a copy of your study data in your browser's local storage so it works quickly and
+            offline.
           </p>
 
           <h2>Why we use it</h2>
@@ -58,7 +61,8 @@ export default function Privacy() {
             States), Vercel (website hosting and analytics) and Resend (account and study emails). They may use it only to provide their service to us.
           </p>
           <p>
-            We don't sell or rent your personal information, and we don't share it for advertising. We'll disclose information if the law
+            We don't sell or rent your personal information. Apart from the Meta pixel described above, which you can turn off with Global
+            Privacy Control, we don't share it for advertising. We'll disclose information if the law
             requires it.
           </p>
 

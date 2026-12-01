@@ -40,4 +40,4 @@ export function sampleQuestion(): SampleQuestion {
 
 /** Inbox for privacy, deletion and support requests. Needs inbound forwarding set up on the domain. */
 export const CONTACT_EMAIL = "support@readylineprep.com";
-export const LEGAL_UPDATED = "November 30, 2026";
+export const LEGAL_UPDATED = "December 1, 2026";

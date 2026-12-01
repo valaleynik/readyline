@@ -6,7 +6,8 @@ import { captureSource } from "./attribution";
  * Runs on every page: records where the visitor came from, and loads the Meta pixel only when
  * NEXT_PUBLIC_META_PIXEL_ID is set (ads running) and the browser hasn't sent a Global Privacy Control signal.
  */
-const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID;
+/** Meta pixel "Readyline" (ad account 2579714372389710). Not a secret; the env var overrides it. Production builds only. */
+const PIXEL_ID = process.env.NEXT_PUBLIC_META_PIXEL_ID || (process.env.NODE_ENV === "production" ? "2282651322317733" : undefined);
 
 export default function SiteScripts() {
   useEffect(() => {
