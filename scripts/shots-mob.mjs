@@ -1,0 +1,13 @@
+import puppeteer from "puppeteer-core";
+const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox"], headless: "new" });
+const p = await b.newPage();
+await p.setViewport({ width: 390, height: 844 });
+await p.goto("http://localhost:3101/nj-life-exam", { waitUntil: "networkidle0" });
+await p.click(".ws-menu summary");
+await p.screenshot({ path: "/tmp/mob-menu.png" });
+await p.setViewport({ width: 1440, height: 900 });
+await p.goto("http://localhost:3101/", { waitUntil: "networkidle0" });
+await (await p.$$(".ws-q__opt"))[0].click();
+const card = await p.$(".ws-q");
+await card.screenshot({ path: "/tmp/hero-answered.png" });
+await b.close();

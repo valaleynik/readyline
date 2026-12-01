@@ -46,14 +46,15 @@ export default function Home() {
           <div>
             <h1>Pass the New Jersey Life exam knowing you were ready.</h1>
             <p className="ws-lede">
-              Short story lessons, daily practice that brings back what you're about to forget, and a pass chance that
-              only appears once your answers back it up. Every question is traced to New Jersey insurance law.
+              Short lessons, a daily review that brings back what you're about to forget, and a pass prediction you can
+              trust. Every question is traced to New Jersey insurance law.
             </p>
             <div className="ws-ctas">
               <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
-              <a href="/quiz" className="ws-btn ws-btn--plain">Take the free 10-question quiz</a>
             </div>
-            <p className="ws-fine">Free during the beta. No card needed.</p>
+            <p className="ws-fine">
+              Free during the beta. No card needed. Not sure yet? <a href="/quiz" className="ws-link">Try the free quiz</a>.
+            </p>
           </div>
           <HeroQuestion q={sampleQuestion()} />
         </div>
@@ -61,7 +62,7 @@ export default function Home() {
 
       <section className="ws-sec" aria-labelledby="how">
         <div className="ws-wrap">
-          <h2 id="how">Three things, every day you study</h2>
+          <h2 id="how">How studying works</h2>
           <ol className="ws-steps">
             <li>
               <h3>Learn it through a story</h3>
@@ -91,7 +92,7 @@ export default function Home() {
       <section className="ws-sec ws-sec--tint" aria-labelledby="built">
         <div className="ws-wrap ws-split">
           <div>
-            <h2 id="built">Built from the law, then checked by someone who didn't write it</h2>
+            <h2 id="built">Built from the law, checked by a second reviewer</h2>
             <p className="ws-intro">
               Prep books paraphrase other prep books. Readyline starts from the statute or regulation itself, quotes
               the exact sentence each answer rests on, and shows it to you after every question.
@@ -101,7 +102,6 @@ export default function Home() {
             <li><b>{counts.questions}</b><span>practice questions, each linked to the sentence of law it tests</span></li>
             <li><b>{counts.facts}</b><span>rules from New Jersey and federal law, regulations and official insurance guides</span></li>
             <li><b>{counts.lessons}</b><span>lessons, one for every part of the exam outline</span></li>
-            <li><b>0</b><span>questions copied from exam-prep sites</span></li>
           </ul>
         </div>
       </section>
@@ -119,7 +119,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="ws-sec ws-sec--tint" aria-labelledby="faq">
+      <section className="ws-sec" aria-labelledby="faq">
         <div className="ws-wrap">
           <h2 id="faq">Questions people ask first</h2>
           <div className="ws-faq">

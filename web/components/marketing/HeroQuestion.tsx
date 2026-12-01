@@ -50,6 +50,14 @@ export default function HeroQuestion({ q }: { q: SampleQuestion }) {
                 {after}&rdquo;
               </p>
             </div>
+            <div className="ws-q__next">
+              <a href="/quiz" className="ws-btn ws-btn--light ws-btn--sm">
+                Try 9 more in the free quiz
+              </a>
+              <button type="button" className="ws-q__again" onClick={() => setPicked(null)}>
+                Try this one again
+              </button>
+            </div>
           </>
         ) : null}
       </div>
