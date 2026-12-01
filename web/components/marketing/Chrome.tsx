@@ -9,6 +9,7 @@ export function SiteHeader() {
           <img src="/brand/readyline-logo.svg" alt="Readyline" width={100} height={26} />
         </a>
         <nav className="ws-nav" aria-label="Main">
+          <a href="/quiz" className="ws-hide-sm">Free quiz</a>
           <a href="/nj-life-exam" className="ws-hide-sm">The exam</a>
           <a href="/for-agencies" className="ws-hide-sm">For agencies</a>
           <a href="/app" className="ws-signin">Sign in</a>

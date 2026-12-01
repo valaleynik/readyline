@@ -51,7 +51,7 @@ export default function Home() {
             </p>
             <div className="ws-ctas">
               <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
-              <a href="/nj-life-exam" className="ws-btn ws-btn--plain">See what's on the exam</a>
+              <a href="/quiz" className="ws-btn ws-btn--plain">Take the free 10-question quiz</a>
             </div>
             <p className="ws-fine">Free during the beta. No card needed.</p>
           </div>

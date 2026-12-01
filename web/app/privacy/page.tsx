@@ -23,12 +23,16 @@ export default function Privacy() {
           <ul>
             <li><strong>Your account:</strong> your email address and a password. The password is stored only as a secure hash by our authentication provider; we never see it.</li>
             <li><strong>Your studying:</strong> the questions you answer, whether you got them right, how sure you said you were, and when. Also the lessons you finish, your exam date, your mock exams, your weekly goal, and the exam result you report.</li>
+            <li><strong>Quiz signups:</strong> if you ask for your quiz results by email, your email address, your quiz score and the sections you missed, and where you came from (campaign tags in the link, or the site that sent you).</li>
+            <li><strong>Referrals:</strong> if you sign up with a friend's invite link, we record that their link brought you. They see only how many people joined with their link, never who.</li>
             <li><strong>Agency requests:</strong> if you fill in the agency form, your name, work email, agency name, the number of agents and your message.</li>
             <li><strong>Technical basics:</strong> our hosting provider keeps standard server logs (such as IP address, browser type and the page requested) to run and secure the site.</li>
             <li><strong>Usage counts:</strong> Vercel Web Analytics counts page visits and a few steps, like creating an account or finishing a lesson. It uses no cookies and doesn't identify you.</li>
           </ul>
           <p>
-            We don't collect payment details, and we don't use advertising cookies or cross-site trackers. The app saves your sign-in and a copy of
+            We don't collect payment details, and we don't use advertising cookies or cross-site trackers. If we start advertising on Meta
+            (Facebook and Instagram), we'll update this policy before turning on Meta's measurement pixel, and we won't load it for
+            browsers that send a Global Privacy Control signal. The app saves your sign-in and a copy of
             your study data in your browser's local storage so it works quickly and offline.
           </p>
 
@@ -36,7 +40,8 @@ export default function Privacy() {
           <ul>
             <li>To run your account and sync your progress across devices.</li>
             <li>To schedule your reviews, pick questions, and estimate your pass chance. These run on your own answers.</li>
-            <li>To send account emails: confirming your address and resetting your password. We don't send marketing email without asking you first.</li>
+            <li>To send account emails: confirming your address and resetting your password.</li>
+            <li>To send study emails only if you ask for them on the quiz: your results and up to four short emails over about two weeks. Every one has an unsubscribe link.</li>
             <li>To answer agency requests and set up agencies.</li>
             <li>To fix problems and improve the questions and lessons, using answer data in aggregate.</li>
           </ul>
@@ -50,7 +55,7 @@ export default function Privacy() {
           </p>
           <p>
             <strong>Service providers</strong> process data for us to run Readyline: Supabase (database and sign-in, hosted in the United
-            States), Vercel (website hosting and analytics) and Resend (account emails). They may use it only to provide their service to us.
+            States), Vercel (website hosting and analytics) and Resend (account and study emails). They may use it only to provide their service to us.
           </p>
           <p>
             We don't sell or rent your personal information, and we don't share it for advertising. We'll disclose information if the law

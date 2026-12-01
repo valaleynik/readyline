@@ -29,6 +29,7 @@ Readyline is independent and is not affiliated with PSI or the New Jersey Depart
 ## Pages
 
 - [Home](https://www.readylineprep.com/): what Readyline is, a sample question with its legal source, and common questions.
+- [Free practice quiz](https://www.readylineprep.com/quiz): 10 questions across all six exam sections with a score by section. No account needed.
 - [The NJ Life exam](https://www.readylineprep.com/nj-life-exam): the six exam sections, the topics in each and how many questions each has.
 - [For agencies](https://www.readylineprep.com/for-agencies): team join codes, the agency dashboard and how to request access.
 """

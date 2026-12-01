@@ -13,6 +13,7 @@ import "../styles/marketing.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Analytics } from "@vercel/analytics/next";
+import SiteScripts from "../components/marketing/SiteScripts";
 
 export const metadata: Metadata = {
   title: { default: "Readyline: NJ Life Producer exam prep", template: "%s · Readyline" },
@@ -31,6 +32,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
       <body>
         {children}
         <Analytics />
+        <SiteScripts />
       </body>
     </html>
   );

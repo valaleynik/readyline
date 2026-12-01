@@ -7,6 +7,7 @@ import { passChance, type CheckName } from "../../src/session/passchance";
 import { calibration } from "../../src/session/daily";
 import { newResult, type ExamResult } from "../../src/session/results";
 import type { Account } from "../lib/agency";
+import { track } from "./marketing/track";
 import { toInput } from "../lib/words";
 
 const pct = (x: number) => `${Math.round(x * 100)}%`;
@@ -200,5 +201,41 @@ export function AgencyBox({ account }: { account: Account }) {
         {busy ? "Joining..." : "Join"}
       </button>
     </form>
+  );
+}
+
+export function InviteBox({ invite }: { invite: { link: string; count: number | null } }) {
+  const [copied, setCopied] = useState(false);
+  return (
+    <div className="mockBox">
+      <div className="chanceTitle">Invite a friend</div>
+      <p className="chanceNote">
+        Studying with someone? Send them your link. Everyone who joins with it gets early access to Accident and Health prep when it
+        launches, and so do you.
+      </p>
+      <div className="inviteRow">
+        <input readOnly value={invite.link} aria-label="Your invite link" onFocus={(e) => e.currentTarget.select()} />
+        <button
+          className="secondary"
+          type="button"
+          onClick={async () => {
+            try {
+              await navigator.clipboard.writeText(invite.link);
+              setCopied(true);
+              track("referral_link_copied");
+            } catch {
+              setCopied(false);
+            }
+          }}
+        >
+          {copied ? "Copied" : "Copy link"}
+        </button>
+      </div>
+      {invite.count ? (
+        <p className="chanceNote">
+          {invite.count} {invite.count === 1 ? "person has" : "people have"} joined with your link.
+        </p>
+      ) : null}
+    </div>
   );
 }

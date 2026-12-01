@@ -135,3 +135,29 @@
 .ws-legal li + li { margin-top: 6px; }
 .ws-legal strong { color: var(--ink); font-weight: 600; }
 .ws-legal p + ul, .ws-legal ul + p { margin-top: 14px; }
+
+/* sample quiz */
+.ws-quiz-wrap { padding-top: clamp(32px, 6vw, 72px); padding-bottom: clamp(56px, 8vw, 96px); }
+.ws-quiz { max-width: 720px; }
+.ws-quiz h1 { font: 700 clamp(30px, 4vw, 44px)/1.12 var(--font-display); letter-spacing: -0.01em; }
+.ws-quiz h2 { font: 700 clamp(22px, 2.6vw, 28px)/1.2 var(--font-display); }
+.ws-quiz .ws-lede { margin-top: 14px; }
+.ws-quiz__bar { height: 6px; border-radius: 3px; background: var(--hairline); margin-bottom: 20px; overflow: hidden; }
+.ws-quiz__bar span { display: block; height: 100%; background: var(--action); }
+@media (prefers-reduced-motion: no-preference) { .ws-quiz__bar span { transition: width 200ms ease-out; } }
+.ws-q__opt[data-state="chosen"] { border-color: #fff; background: rgba(255,255,255,0.14); box-shadow: inset 0 0 0 1px #fff; }
+.ws-q__opt:focus-visible { outline: 3px solid var(--brand-mint); outline-offset: 2px; }
+.ws-quiz__nav { display: flex; justify-content: space-between; gap: 12px; margin-top: 20px; }
+.ws-quiz__nav .ws-btn:disabled { opacity: 0.45; cursor: not-allowed; }
+.ws-quiz__table { max-width: 560px; }
+.ws-quiz__gate { margin-top: 40px; padding: clamp(22px, 3vw, 32px); border-radius: 16px; background: var(--surface); border: 1px solid var(--hairline); }
+.ws-quiz__gate > p { margin: 10px 0 20px; color: var(--ink-muted); }
+.ws-form .ws-check { display: flex; gap: 10px; align-items: flex-start; font: 400 15px/1.5 var(--font-sans); }
+.ws-form .ws-check input { width: 20px; height: 20px; margin-top: 2px; flex: none; }
+.ws-quiz__next { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+.ws-quiz__next p { margin: 10px 0 20px; color: var(--ink-muted); }
+.ws-quiz__review { margin: 40px 0 0; padding-left: 22px; display: grid; gap: 28px; }
+.ws-quiz__review li p { margin-top: 6px; line-height: 1.55; }
+.ws-quiz__rstem { font-weight: 600; }
+.ws-quiz__ok { color: var(--ontrack-ink); }
+.ws-quiz__miss { color: var(--brand-rose); }

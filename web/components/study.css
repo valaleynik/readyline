@@ -154,3 +154,6 @@ form .dateField { margin-bottom: 16px; }
 .pill.warn { background: var(--warn-bg); color: var(--ink); }
 .pill.bad { background: var(--bad-bg); color: var(--bad); }
 .pill.muted { background: var(--panel); color: var(--muted); }
+
+.inviteRow { display: flex; gap: 8px; margin: 10px 0 6px; }
+.inviteRow input { flex: 1; min-width: 0; padding: 10px 12px; border: 1px solid var(--hairline); border-radius: 8px; font: 400 14px var(--font-sans); background: var(--canvas, #fff); }

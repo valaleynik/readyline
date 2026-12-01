@@ -90,7 +90,10 @@ export default function ExamGuide() {
               the New Jersey law it comes from. Free during the beta.
             </p>
           </div>
-          <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
+          <div className="ws-ctas" style={{ marginTop: 0 }}>
+            <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
+            <a href="/quiz" className="ws-btn ws-btn--plain">Take the free quiz</a>
+          </div>
         </div>
       </section>
     </Site>

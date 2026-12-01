@@ -21,6 +21,8 @@ export interface Account {
   memberships: Membership[];
   join(code: string): Promise<string | null>;
   leave(orgId: string): Promise<string | null>;
+  /** This learner's referral link and how many people have signed up with it (null while loading). */
+  invite?: { link: string; count: number | null };
 }
 
 export async function loadMemberships(db: SupabaseClient, userId: string): Promise<Membership[]> {

@@ -4,6 +4,7 @@
  * study area on the synced store for that user. Without it: the study area on local storage.
  */
 import { track } from "./marketing/track";
+import { clearRef, getRef } from "./marketing/attribution";
 import { useEffect, useMemo, useState } from "react";
 import type { Session } from "@supabase/supabase-js";
 import StudyApp from "./StudyApp";
@@ -90,6 +91,22 @@ export default function AuthGate({ data, view = "study" }: { data: ExportedBank;
   useEffect(() => {
     void refreshMemberships();
   }, [refreshMemberships]);
+  // Referrals: credit whoever invited this new account (once), and show this learner their own link.
+  const [referrals, setReferrals] = useState<number | null>(null);
+  useEffect(() => {
+    if (!db || !userId || !session) return;
+    const ref = getRef();
+    const mine = userId.replace(/-/g, "").slice(0, 8);
+    const isNew = Date.now() - new Date(session.user.created_at).getTime() < 7 * 864e5;
+    if (ref && ref !== mine && isNew) void db.from("referrals").insert({ code: ref }).then(() => clearRef());
+    else if (ref) clearRef();
+    void db.rpc("my_referral_count").then(({ data }) => setReferrals(typeof data === "number" ? data : 0));
+  }, [db, userId, session]);
+  const invite = useMemo(
+    () => (userId ? { link: `https://www.readylineprep.com/quiz?ref=${userId.replace(/-/g, "").slice(0, 8)}`, count: referrals } : undefined),
+    [userId, referrals],
+  );
+
   const account: Account | undefined = useMemo(
     () =>
       db && userId
@@ -105,9 +122,10 @@ export default function AuthGate({ data, view = "study" }: { data: ExportedBank;
               await refreshMemberships();
               return e;
             },
+            invite,
           }
         : undefined,
-    [db, userId, memberships, refreshMemberships],
+    [db, userId, memberships, refreshMemberships, invite],
   );
   const loadTeam = useMemo(() => () => loadDashboard(db!), [db]);
   const manages = memberships.some((m) => m.role === "manager");

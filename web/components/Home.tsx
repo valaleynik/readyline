@@ -18,7 +18,7 @@ import { examDateFromInput } from "../../src/session/onboarding";
 import type { Account } from "../lib/agency";
 import { paceLine, planLine, toInput } from "../lib/words";
 import { whenLabel } from "./Session";
-import { AgencyBox, CalibrationGrid, PassChanceCard, ResultBanner, ResultForm } from "./Panels";
+import { AgencyBox, InviteBox, CalibrationGrid, PassChanceCard, ResultBanner, ResultForm } from "./Panels";
 import { RingSvg } from "./Learn";
 import { DEFAULT_WEEKLY_GOAL, chapterRings, studyDaysThisWeek, taughtFacts } from "../../src/learn/progress";
 
@@ -142,6 +142,7 @@ export default function Home({
         </details>
       )}
       {account && <AgencyBox account={account} />}
+      {account?.invite && <InviteBox invite={account.invite} />}
       {!ask &&
         (manual ? (
           <ResultForm title="Report your exam result" onSave={(r) => (onReport(r), setManual(false))} onLater={() => setManual(false)} />
