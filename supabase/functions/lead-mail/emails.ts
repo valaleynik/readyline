@@ -18,7 +18,7 @@ const biggest = () => [...EXAM.sections].sort((a, b) => b.items - a.items)[0]!;
 
 /** The four follow-up emails. Plain, short, and every number comes from the exam blueprint. */
 export function compose(lead: Lead, step: number): Email {
-  const weak = lead.weak.map(sectionName);
+  const weak = lead.weak.slice(0, 3).map(sectionName);
   if (step === 0) {
     const score = lead.score !== null && lead.total ? `${lead.score} of ${lead.total}` : "your score";
     return {

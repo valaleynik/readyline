@@ -10,7 +10,7 @@ var link = (path, step) => `${SITE}${path}${path.includes("?") ? "&" : "?"}utm_s
 var sectionName = (code) => define_EXAM_default.sections.find((s) => s.code === code)?.name ?? code;
 var biggest = () => [...define_EXAM_default.sections].sort((a, b) => b.items - a.items)[0];
 function compose(lead, step) {
-  const weak = lead.weak.map(sectionName);
+  const weak = lead.weak.slice(0, 3).map(sectionName);
   if (step === 0) {
     const score = lead.score !== null && lead.total ? `${lead.score} of ${lead.total}` : "your score";
     return {

@@ -161,3 +161,5 @@
 .ws-quiz__rstem { font-weight: 600; }
 .ws-quiz__ok { color: var(--ontrack-ink); }
 .ws-quiz__miss { color: var(--brand-rose); }
+.ws-quiz__table td:first-child { white-space: normal; width: auto; font: 600 16px/1.4 var(--font-sans); }
+.ws-quiz__table td:last-child { white-space: nowrap; }
