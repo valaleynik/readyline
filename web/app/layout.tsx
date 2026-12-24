@@ -14,6 +14,7 @@ import "../styles/base.css";
 import "../components/study.css";
 import "../styles/marketing.css";
 import "../styles/home.css";
+import "../styles/business.css";
 import "../components/agency.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
