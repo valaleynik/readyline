@@ -20,16 +20,18 @@ export default function HeroQuestion({ q }: { q: SampleQuestion }) {
   return (
     <section className="ws-q" aria-label="Try a practice question">
       <div className="ws-q__top">
-        <span>Try a real practice question</span>
-        <span>Policy provisions</span>
+        <span>Practice question</span>
+        <span>Fill in one bubble</span>
       </div>
+      <div className="ws-q__body">
       <p className="ws-q__stem">{q.stem}</p>
       <div className="ws-q__opts">
         {q.options.map((o, i) => {
           const state = !done ? undefined : i === q.answer ? "right" : i === picked ? "picked" : "dim";
           return (
             <button key={o} type="button" className="ws-q__opt" data-state={state} disabled={done} onClick={() => setPicked(i)}>
-              {o}
+              <span className="ws-bubble" aria-hidden="true">{"ABCD"[i]}</span>
+              <span>{o}</span>
             </button>
           );
         })}
@@ -60,6 +62,7 @@ export default function HeroQuestion({ q }: { q: SampleQuestion }) {
             </div>
           </>
         ) : null}
+      </div>
       </div>
     </section>
   );

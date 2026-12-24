@@ -9,13 +9,29 @@ export const NAV = [
   { href: "/for-agencies", label: "For agencies" },
 ];
 
+/** The site wordmark: three scanner timing marks and the name, set in the headline face. */
+export function Wordmark() {
+  return (
+    <>
+      <span className="ws-logo__marks" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+      </span>
+      <span className="ws-logo__word">
+        ready<b>line</b>
+      </span>
+    </>
+  );
+}
+
 /** focus: logo only, for pages built around one task (the quiz) */
 export function SiteHeader({ focus = false }: { focus?: boolean }) {
   return (
     <header className="ws-head">
       <div className="ws-wrap">
         <a href="/" className="ws-logo" aria-label="Readyline home">
-          <img src="/brand/readyline-logo.svg" alt="Readyline" width={100} height={26} />
+          <Wordmark />
         </a>
         {!focus && <SiteNav links={NAV} />}
       </div>
@@ -28,8 +44,8 @@ export function SiteFooter() {
     <footer className="ws-foot">
       <div className="ws-wrap">
         <p>
-          Readyline is independent study software. It isn't affiliated with PSI or the New Jersey Department of Banking and
-          Insurance.
+          Readyline is independent exam prep. It doesn't replace the prelicensing course New Jersey requires, and it isn't
+          affiliated with PSI or the New Jersey Department of Banking and Insurance.
         </p>
         <nav aria-label="Footer">
           {NAV.map((l) => (

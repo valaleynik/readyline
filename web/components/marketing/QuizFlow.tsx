@@ -105,6 +105,7 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
             </span>
             <span>{q.sectionName}</span>
           </div>
+          <div className="ws-q__body">
           <p className="ws-q__stem">{q.stem}</p>
           <div className="ws-q__opts" role="radiogroup" aria-label="Answer choices">
             {q.options.map((o, j) => (
@@ -117,9 +118,11 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
                 data-state={picked === j ? "chosen" : undefined}
                 onClick={() => pick(i, j)}
               >
-                {o}
+                <span className="ws-bubble" aria-hidden="true">{"ABCD"[j]}</span>
+                <span>{o}</span>
               </button>
             ))}
+          </div>
           </div>
         </div>
         <div className="ws-quiz__nav">

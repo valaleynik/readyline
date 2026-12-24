@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { Site } from "../components/marketing/Chrome";
 import HeroQuestion from "../components/marketing/HeroQuestion";
+import SheetStrip from "../components/marketing/SheetStrip";
 import { counts, sampleQuestion, SITE_URL } from "../lib/site";
 
 export const metadata: Metadata = {
@@ -59,6 +60,8 @@ export default function Home() {
           <HeroQuestion q={sampleQuestion()} />
         </div>
       </section>
+
+      <SheetStrip />
 
       <section className="ws-sec" aria-labelledby="how">
         <div className="ws-wrap">
@@ -133,7 +136,7 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="ws-sec" aria-labelledby="start">
+      <section className="ws-sec ws-sec--ink" aria-labelledby="start">
         <div className="ws-wrap ws-band">
           <div>
             <h2 id="start">Start with one lesson tonight</h2>
