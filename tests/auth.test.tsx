@@ -53,13 +53,24 @@ describe("accounts", () => {
   });
 
   it("an email that already has an account goes back to sign in with a hint", async () => {
-    const { api } = fakeApi();
+    const { api, calls } = fakeApi();
     render(<AuthScreen api={api} initialMode="signup" />);
     type("Email", "taken@x.com");
     type("Password", "a good long one");
     await press("Create account");
+    expect(calls).toEqual(["signUp taken@x.com", "signIn taken@x.com"]);
     expect(screen.getByRole("heading", { name: "Sign in" })).not.toBeNull();
-    expect(screen.getByText(/already exists/)).not.toBeNull();
+    expect(screen.getByText(/already have an account/)).not.toBeNull();
+  });
+
+  it("an existing account with the right password just signs in from the create-account form", async () => {
+    const { api, calls } = fakeApi();
+    render(<AuthScreen api={api} initialMode="signup" />);
+    type("Email", "taken@x.com");
+    type("Password", "right-password");
+    await press("Create account");
+    expect(calls).toEqual(["signUp taken@x.com", "signIn taken@x.com"]);
+    expect(screen.queryByText(/already have an account/)).toBeNull();
   });
 
   it("signing in before confirming offers to resend the confirmation", async () => {

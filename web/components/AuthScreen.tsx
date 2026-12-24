@@ -218,8 +218,16 @@ export default function AuthScreen({
             void run(async () => {
               const r = await api.signUp(em, password);
               if (r.exists) {
+                // They already have an account: try the password they just typed before asking again.
+                const s = await api.signIn(em, password);
+                if (!s.error && !s.unconfirmed) return;
+                if (s.unconfirmed) {
+                  go("confirm");
+                  setInfo("Confirm your email first. We can send the link again.");
+                  return;
+                }
                 go("signin");
-                setError("An account with this email already exists. Sign in, or reset your password.");
+                setError("You already have an account with this email. Enter your password to sign in, or reset it below.");
               } else if (r.error) setError(r.error);
               else {
                 go("confirm");
