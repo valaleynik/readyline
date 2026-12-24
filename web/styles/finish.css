@@ -1,0 +1,90 @@
+/* The finish: a quieter take on the answer-sheet identity, loaded after every other stylesheet.
+   Kept: the deep green ink, condensed Archivo headlines, Atkinson body, the layouts, and bubbles only where they
+   mean something (answer choices, the wordmark, filled-in progress). Dropped: ruled paper, timing marks, margin
+   lines, bubble lattices, tilted cards, hard offset shadows and rubber stamps. */
+.ws, .app {
+  --paper: #F5F8F3;
+  --sheet: #FFFFFF;
+  --rule: #DFE8DF;
+  --rule-strong: #BED0C1;
+  --r-sm: 8px;
+  --r-md: 12px;
+  --r-lg: 16px;
+  --lift: 0 1px 2px rgba(18, 64, 44, 0.05), 0 10px 30px -16px rgba(18, 64, 44, 0.22);
+  --lift-hover: 0 2px 4px rgba(18, 64, 44, 0.06), 0 18px 40px -18px rgba(18, 64, 44, 0.3);
+}
+.app { --radius-sm: 8px; --radius-md: 10px; --radius-lg: 14px; }
+
+/* plain paper: no rules, no timing marks, no lattice, no margin lines */
+.ws, .app { background-image: none; }
+.ws::before, .app::before, .hx-hero::before, .bz-sheet::before, .ws .ws-sample .ag::before, .app .si__form::before { content: none; display: none; }
+html:has(.app), body:has(.app) { background: #F5F8F3; }
+
+/* buttons: rounded, flat, no offset block and no bubble glyph */
+.ws .ws-btn { border-radius: var(--r-sm); box-shadow: none; }
+.ws .ws-btn:active:not(:disabled) { transform: translateY(1px); }
+.ws .ws-btn--go::before { content: none; }
+.ws .ws-btn--go, .ws .ws-btn--sm { box-shadow: none; }
+.ws .ws-btn--light, .ws .ws-sec--ink .ws-btn--go, .ws .hx-close .ws-btn--go, .ws .ws-sample-bar .ws-btn--go { box-shadow: none; }
+.ws .ws-btn--plain, .ws .bz-btn--line { border-width: 1.5px; }
+.app .rl-btn { border-radius: var(--radius-md); }
+.app .rl-btn--primary, .app .rl-btn--primary:hover:not(:disabled), .app .rl-btn--primary:active:not(:disabled) { box-shadow: none; transform: none; }
+.app .hm-today .rl-btn--primary, .app .lt-next .rl-btn--primary, .app .rl-card--dark .rl-btn--primary,
+.app .hm-today .rl-btn--primary:hover, .app .lt-next .rl-btn--primary:hover, .app .hm-today.hm-today--done .rl-btn--primary { box-shadow: none; }
+.app .rl-btn--secondary { border-width: 1.5px; }
+
+/* cards: white, hairline border, soft lift; nothing tilted */
+.ws .ws-q, .ws .hx-tile, .ws .hx-stagger li, .ws .hx-card, .ws .bz-sheet, .ws .ws-quiz__gate, .ws .ws-menu__panel {
+  border: 1px solid var(--rule-strong); border-radius: var(--r-lg); box-shadow: var(--lift); }
+.ws .bz-sheet { background-image: none; padding: 22px 26px 24px; }
+.ws .ws-q { overflow: hidden; }
+.ws .ws-q__top { border-bottom: 1px solid var(--rule); background: #F0F5EF; }
+.ws .hx-hero__sheet, .ws .hx-hero__sheet:hover, .ws .hx-hero__sheet:focus-within { transform: none; }
+.ws .hx-tile:hover, .ws .hx-stagger li:hover { transform: translateY(-3px); box-shadow: var(--lift-hover); }
+.ws .hx-tile::after { content: none; }
+.ws .hx-stagger li:nth-child(3) { border-color: var(--ink); }
+.ws .hx-stats, .ws .hx-agency-card { border: 1px solid var(--rule-strong); border-radius: var(--r-lg); overflow: hidden; }
+.ws .hx-stats > div { border-right-color: var(--rule); border-right-width: 1px; }
+@media (max-width: 560px) { .ws .hx-stats > div { border-bottom: 1px solid var(--rule); } }
+
+/* tables and the dashboard: hairlines and rounded frames instead of heavy ink rules */
+.ws .bz-ledger, .ws .ws-table { border: 1px solid var(--rule-strong); border-radius: var(--r-md); border-collapse: separate; border-spacing: 0; overflow: hidden; }
+.ws .bz-ledger tbody th { border-right: 1px solid var(--rule); }
+.ws .bz-ledger tbody tr:nth-child(even) { background: #F6F9F5; }
+.ws .ws-sample .ag { border: 1px solid var(--rule-strong); border-radius: var(--r-lg); box-shadow: var(--lift); padding: 28px 32px 32px; }
+@media (max-width: 720px) { .ws .ws-sample .ag { padding: 20px 16px 24px; } }
+.ws .ws-sample .ag h2 { border-bottom: 1px solid var(--rule-strong); }
+.ws .ws-sample .ag-pipe { border: 1px solid var(--rule-strong); border-radius: var(--r-md); overflow: hidden; }
+.ws .ws-sample .ag-table { border: 1px solid var(--rule-strong); border-radius: var(--r-md); border-collapse: separate; border-spacing: 0; overflow: hidden; }
+.ws .ws-sample .ag-invite { border: 1px dashed var(--rule-strong); border-radius: var(--r-md); }
+
+/* labels: small tinted tags, upright */
+.ws .bz-stamp, .ws .ws-sample .ag-level, .ws .ws-sample .ag-table .pill, .app .rl-badge {
+  transform: none; border: 0; border-radius: 6px; padding: 4px 8px; font: 700 12px/1.2 var(--text); font-stretch: 100%; }
+.ws .bz-stamp--1, .ws .ws-sample .ag-level--1, .ws .ws-sample .ag-table .pill.bad, .app .rl-badge--behind { background: #FBE7E1; color: var(--pencil-ink); }
+.ws .bz-stamp--2, .ws .ws-sample .ag-level--2, .ws .ws-sample .ag-table .pill.warn { background: #E7EFE7; color: var(--ink); }
+.ws .bz-stamp--3, .ws .ws-sample .ag-level--3, .ws .ws-sample .ag-table .pill.muted, .app .rl-badge--neutral { background: #EEF2ED; color: var(--ink-muted); }
+.ws .bz-stamp--0, .ws .ws-sample .ag-level--0, .ws .ws-sample .ag-table .pill.good, .app .rl-badge--ontrack { background: var(--mark-tint); color: var(--mark-green); }
+.app .rl-badge--ready { background: var(--ink); color: var(--paper); }
+
+/* app surfaces */
+.app .rl-header, .ws .ws-head { border-bottom: 1px solid var(--rule-strong); }
+.app .rl-card { border: 1px solid var(--rule); box-shadow: var(--lift); }
+.app .rl-card--dark, .app .hm-today, .app .lt-next, .app .si__proof { box-shadow: none; border-radius: var(--radius-lg); }
+.app .hm-today--done { border: 1px solid var(--rule-strong); box-shadow: var(--lift); }
+.app .si__form { background-image: none; border: 1px solid var(--rule-strong); border-radius: var(--radius-lg); box-shadow: var(--lift); padding: 32px; }
+@media (max-width: 720px) { .app .si__form { padding: 24px 20px; } }
+.app .rl-option { border: 1px solid var(--rule-strong); }
+.app .rl-input { border: 1px solid var(--rule-strong); border-radius: var(--radius-md); }
+.app .rl-input:focus { border-color: var(--ink); }
+.app .rl-readyline, .app .rl-readyline__fill, .app .ss-bar__track, .app .ob__bar, .app .hm-bar, .app .mk-progress { border-radius: 999px; }
+/* Today / Learn: a simple underlined switch */
+.app .tabs { border-bottom: 1px solid var(--rule-strong); }
+.app .tabs__t { border: 0; border-radius: 0; background: transparent; margin-bottom: -1px; font: 700 16px/1 var(--text); font-stretch: 100%; }
+.app .tabs__t.on { background: transparent; border: 0; box-shadow: inset 0 -3px 0 var(--ink); }
+
+/* section dividers: hairlines, not heavy ink rules */
+.ws .bz-hero, .ws .hx-hero--page { border-bottom: 1px solid var(--rule-strong); }
+.ws .hx-sec--sheet { border-top: 1px solid var(--rule); border-bottom: 1px solid var(--rule); }
+.ws .ws-foot { border-top: 1px solid var(--rule-strong); }
+.ws .hx-sections, .ws .bz-steps { border-top-width: 1px; border-top-color: var(--rule-strong); }

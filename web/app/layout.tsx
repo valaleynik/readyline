@@ -10,6 +10,7 @@ import "../styles/home.css";
 import "../styles/business.css";
 import "../components/agency.css";
 import "../styles/app.css";
+import "../styles/finish.css";
 import type { Metadata, Viewport } from "next";
 import type { ReactNode } from "react";
 import { Analytics } from "@vercel/analytics/next";
