@@ -1,0 +1,128 @@
+/* The study app and the sign-in screen, in the site's notebook: pale form-green paper with faint rules,
+   ink-green type, sheets with a red margin line, answer choices as bubbles you fill in with a #2 pencil.
+   The palette and fonts come from the shared .ws/.app block in marketing.css. Calmer than the website:
+   no poster type here, because people spend hours in it. */
+.app {
+  --radius-sm: 2px;
+  --radius-md: 3px;
+  --radius-lg: 4px;
+  --field: var(--sheet);
+  --on-action: var(--paper);
+  --neutral-tint: #E3ECE1;
+  --ink-inverse: #F3F8F0;
+  --margin-line: #E7A79A;
+  /* study.css aliases resolve at :root, so point them at this palette again */
+  --bg: var(--canvas);
+  --panel: var(--neutral-tint);
+  --muted: var(--ink-muted);
+  --line: var(--hairline);
+  --accent: var(--action);
+  --accent-ink: var(--on-action);
+  --good: var(--ontrack-ink);
+  --good-bg: var(--ontrack-tint);
+  --bad: var(--behind-ink);
+  --bad-bg: var(--behind-tint);
+  --warn-bg: var(--behind-tint);
+  background-color: var(--paper);
+  background-image: repeating-linear-gradient(to bottom, transparent 0 39px, rgba(143, 178, 154, 0.2) 39px 40px);
+  color: var(--ink);
+  font-family: var(--text);
+  position: relative;
+}
+/* timing marks down the left edge, as on the website */
+.app::before { content: ""; position: absolute; left: 0; top: 64px; bottom: 0; width: 10px; pointer-events: none; opacity: 0.7;
+  background: repeating-linear-gradient(to bottom, transparent 0 22px, var(--graphite) 22px 30px, transparent 30px 40px) left top / 10px 40px repeat-y; }
+@media (max-width: 720px) { .app::before { width: 5px; background-size: 5px 40px; } }
+
+/* header */
+.app .rl-header { background: var(--paper); border-bottom: 2px solid var(--ink); }
+.app .rl-header__nav { color: var(--ink-muted); font-size: 14px; }
+.app .ws-logo__word { font-size: 24px; }
+.app .ws-logo__marks i { height: 16px; width: 5px; }
+.app .ws-logo__marks { grid-template-columns: repeat(3, 5px); }
+
+/* type: headings in condensed Archivo, reading text stays in Atkinson */
+.app :where(h1, h2, h3) { font-family: var(--display); font-stretch: 72%; font-weight: 800; letter-spacing: -0.005em; color: inherit; }
+.app :where(.ob__title, .lt__title, .si__title, .au__title, .hm-today__title, .rl-big, .mk__title, .ls__h1, .lt-next__title, .mk-score__num) {
+  font-family: var(--display); font-stretch: 70%; font-weight: 800; letter-spacing: -0.005em; }
+.app .hm-today__title { font-size: clamp(32px, 3.6vw, 42px); line-height: 1; }
+.app .rl-big { font-size: 34px; line-height: 1; }
+.app .ob__title, .app .lt__title, .app .si__title, .app .au__title { font-size: clamp(34px, 4.2vw, 48px); line-height: 0.98; }
+.app .rl-overline { font-weight: 700; }
+
+/* buttons: ink, square, with a graphite offset like a stamped block */
+.app .rl-btn { border-radius: var(--radius-sm); }
+.app .rl-btn--primary { background: var(--ink); color: var(--paper); box-shadow: 4px 4px 0 var(--graphite); transition: transform 0.12s ease, box-shadow 0.12s ease, background 0.12s ease; }
+.app .rl-btn--primary:hover:not(:disabled) { background: #0B2E1F; transform: translate(-1px, -1px); box-shadow: 5px 5px 0 var(--graphite); }
+.app .rl-btn--primary:active:not(:disabled) { transform: translate(3px, 3px); box-shadow: 1px 1px 0 var(--graphite); }
+.app .rl-btn--primary:disabled { box-shadow: none; }
+.app .rl-btn--secondary { background: var(--sheet); border: 2px solid var(--ink); }
+.app .rl-btn--secondary:hover { background: var(--mark-tint); }
+.app .rl-btn--ghost { text-decoration-color: var(--pencil); text-decoration-thickness: 2px; }
+
+/* cards are sheets of paper */
+.app .rl-card { background: var(--sheet); border: 1.5px solid var(--rule-strong); box-shadow: 3px 3px 0 rgba(18, 64, 44, 0.08); }
+.app .rl-card--dark, .app .hm-today, .app .lt-next, .app .si__proof { background: var(--ink); color: var(--ink-inverse); border: 0; box-shadow: 6px 6px 0 var(--graphite); }
+.app .hm-today--done { background: var(--sheet); color: var(--ink); border: 2px solid var(--ink); box-shadow: 4px 4px 0 rgba(18, 64, 44, 0.12); }
+.app .hm-today .rl-btn--primary, .app .lt-next .rl-btn--primary, .app .rl-card--dark .rl-btn--primary { background: var(--paper); color: var(--ink); box-shadow: 4px 4px 0 var(--pencil); }
+.app .hm-today .rl-btn--primary:hover, .app .lt-next .rl-btn--primary:hover { background: #fff; box-shadow: 5px 5px 0 var(--pencil); }
+.app .hm-today.hm-today--done .rl-btn--primary { background: var(--ink); color: var(--paper); box-shadow: 4px 4px 0 var(--graphite); }
+
+/* badges become small stamps */
+.app .rl-badge { border-radius: 2px; background: transparent; border: 1.5px solid currentColor; font: 800 13px/18px var(--display); font-stretch: 80%; padding: 2px 7px; }
+.app .rl-badge--ready { background: var(--ink); color: var(--paper); border-color: var(--ink); }
+
+/* answer choices: bubbles you fill in */
+.app .rl-option { background: var(--sheet); border: 1.5px solid var(--rule-strong); border-radius: var(--radius-md); font-weight: 400; }
+.app .rl-option:hover:not(:disabled) { border-color: var(--ink); }
+.app .rl-option__key { width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--graphite); color: var(--graphite); font: 800 14px/1 var(--display); font-stretch: 85%; background: transparent; transition: background 0.15s ease, color 0.15s ease, transform 0.15s ease; }
+.app .rl-option--selected { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--sheet); }
+.app .rl-option--selected .rl-option__key { background: var(--graphite); border-color: var(--graphite); color: var(--paper); transform: scale(1.06); }
+.app .rl-option--correct { border-color: var(--mark-green); background: var(--mark-tint); box-shadow: inset 0 0 0 1px var(--mark-green); }
+.app .rl-option--correct .rl-option__key { background: var(--mark-green); border-color: var(--mark-green); color: #fff; }
+.app .rl-option--wrong { border-color: var(--pencil); background: #FBE9E4; box-shadow: inset 0 0 0 1px var(--pencil); }
+.app .rl-option--wrong .rl-option__key { background: var(--pencil); border-color: var(--pencil); color: #fff; }
+
+/* fields: written on the line */
+.app .rl-input { background: var(--sheet); border: 1.5px solid var(--rule-strong); border-bottom: 2px solid var(--ink); border-radius: var(--radius-sm); }
+.app .rl-input:focus { border-color: var(--ink); }
+.app .rl-field { font-weight: 700; color: var(--ink); }
+
+/* Today / Learn tabs: notebook divider tabs */
+.app .tabs { background: transparent; padding: 0; gap: 0; border-radius: 0; border-bottom: 2px solid var(--ink); width: 100%; max-width: 960px; }
+.app .tabs__t { border-radius: 3px 3px 0 0; min-height: 44px; padding: 0 22px; color: var(--ink-muted); font: 800 18px/1 var(--display); font-stretch: 78%;
+  border: 2px solid transparent; border-bottom: 0; margin-bottom: -2px; }
+.app .tabs__t.on { background: var(--sheet); color: var(--ink); border-color: var(--ink); box-shadow: none; }
+
+/* progress bars and the readiness line */
+.app .rl-readyline { height: 8px; border-radius: 0; background: var(--rule); }
+.app .rl-readyline__fill { background: var(--graphite); border-radius: 0; }
+.app .rl-readyline__pass { background: var(--pencil); width: 3px; }
+.app .ss-bar__track, .app .ob__bar, .app .hm-bar, .app .mk-progress { border-radius: 0; }
+
+/* study calendar: graphite pencil marks instead of blues */
+.app .sg__l1 { background: #C9D6CB; }
+.app .sg__l2 { background: #8FA596; }
+.app .sg__l3 { background: #56685C; }
+.app .sg__l4 { background: var(--graphite); }
+
+/* sign-in: the form on a sheet with a margin line, the sample question beside it */
+.app .si__form { position: relative; background: var(--sheet); border: 2px solid var(--ink); border-radius: var(--radius-lg); padding: 32px 32px 32px 64px;
+  box-shadow: 6px 6px 0 rgba(18, 64, 44, 0.12); margin-top: 24px;
+  background-image: repeating-linear-gradient(to bottom, transparent 0 31px, var(--rule) 31px 32px); background-position: 0 20px; }
+.app .si__form::before { content: ""; position: absolute; top: 0; bottom: 0; left: 38px; width: 2px; background: var(--margin-line); }
+.app .si__q { background: var(--sheet); border-radius: var(--radius-md); }
+@media (max-width: 720px) {
+  .app .si__form { padding: 24px 18px 24px 40px; }
+  .app .si__form::before { left: 22px; }
+}
+
+/* onboarding choices and the lesson's sheets */
+.app .ob__choice { border-radius: var(--radius-md); background: var(--sheet); }
+.app .ob__choice.on { border-color: var(--ink); box-shadow: inset 0 0 0 1px var(--ink); background: var(--mark-tint); }
+
+/* paper all the way down, even past a short page */
+html:has(.app), body:has(.app) { background: #EEF4EA; }
+/* the question itself is reading text: Atkinson, bold */
+.app .ss__stem { font: 700 24px/1.4 var(--text) !important; letter-spacing: 0; }
+@media (max-width: 600px) { .app .ss__stem { font-size: 20px !important; } }

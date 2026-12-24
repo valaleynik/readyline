@@ -1,7 +1,8 @@
-/* Public website: the "answer sheet" theme. Everything is scoped under .ws so the study app keeps its own look.
+/* Public website: the "answer sheet" theme. The palette and type below are shared with the study app (.app);
    Paper is pale form green, ink is deep green, filled bubbles are graphite like a #2 pencil, and pencil red is the
    one sharp accent, used sparingly. Headlines: Archivo condensed. Body: Atkinson Hyperlegible. */
-.ws {
+/* the palette and type, shared by the website (.ws) and the study app (.app) */
+.ws, .app {
   --paper: #EEF4EA;
   --sheet: #FAFCF7;
   --ink: #12402C;
@@ -38,6 +39,8 @@
   --font-display: var(--display);
   --font-sans: var(--text);
   --focus-ring: 0 0 0 3px var(--paper), 0 0 0 5px var(--pencil);
+}
+.ws {
   --ws-max: 1140px; --ws-pad: max(5vw, 22px);
   color: var(--ink); font-family: var(--text); font-size: 17px; line-height: 1.6;
   background-color: var(--paper);

@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import AuthHashRedirect from "./AuthHashRedirect";
+import { Wordmark } from "../brand";
 import Motion from "./Motion";
 import SiteNav from "./SiteNav";
 
@@ -11,20 +12,6 @@ export const NAV = [
 ];
 
 /** The site wordmark: three scanner timing marks and the name, set in the headline face. */
-export function Wordmark() {
-  return (
-    <>
-      <span className="ws-logo__marks" aria-hidden="true">
-        <i />
-        <i />
-        <i />
-      </span>
-      <span className="ws-logo__word">
-        ready<b>line</b>
-      </span>
-    </>
-  );
-}
 
 /** focus: logo only, for pages built around one task (the quiz) */
 export function SiteHeader({ focus = false }: { focus?: boolean }) {

@@ -84,11 +84,29 @@ export function SiteHeader({ children }: { children?: React.ReactNode }) {
   return (
     <header className="rl-header">
       <div className="rl-header__in">
-        <Logo height={24} />
+        <a className="ws-logo rl-logoLink" href="/" aria-label="Readyline home">
+          <Wordmark />
+        </a>
         <nav className="rl-header__nav">
           {children}
         </nav>
       </div>
     </header>
+  );
+}
+
+/** The timing-mark wordmark used across the site and the app. */
+export function Wordmark() {
+  return (
+    <>
+      <span className="ws-logo__marks" aria-hidden="true">
+        <i />
+        <i />
+        <i />
+      </span>
+      <span className="ws-logo__word">
+        ready<b>line</b>
+      </span>
+    </>
   );
 }
