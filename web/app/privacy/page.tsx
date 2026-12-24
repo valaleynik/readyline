@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Site } from "../../components/marketing/Chrome";
+import { PageHero } from "../../components/marketing/Poster";
 import { CONTACT_EMAIL, LEGAL_UPDATED } from "../../lib/site";
 
 export const metadata: Metadata = {
@@ -11,14 +12,13 @@ export const metadata: Metadata = {
 export default function Privacy() {
   return (
     <Site>
-      <section className="ws-page-head">
-        <div className="ws-wrap">
-          <h1>Privacy policy</h1>
-          <p className="ws-lede">Last updated {LEGAL_UPDATED}. The short version: we keep what you need to study, we don't sell it, and you can have it deleted.</p>
-        </div>
-      </section>
-      <section className="ws-sec">
-        <div className="ws-wrap ws-prose ws-legal">
+      <PageHero
+        micro={["Privacy policy", `Last updated ${LEGAL_UPDATED}`]}
+        lines={["Privacy", "policy."]}
+        lede="The short version: we keep what you need to study, we don't sell it, and you can have it deleted."
+      />
+      <section className="hx-sec">
+        <div className="hx-wrap hx-legal ws-legal">
           <h2>What we collect</h2>
           <ul>
             <li><strong>Your account:</strong> your email address and a password. The password is stored only as a secure hash by our authentication provider; we never see it.</li>

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Site } from "../../components/marketing/Chrome";
+import { PageHero } from "../../components/marketing/Poster";
 import PrintButton from "../../components/marketing/PrintButton";
 import { keyNumbers, studyPlan, toolkitBlueprint as bp } from "../../lib/toolkit";
 
@@ -15,15 +16,17 @@ export default function Toolkit() {
   const total = bp.sections.reduce((n, s) => n + s.items, 0);
   return (
     <Site>
-      <article className="ws-wrap ws-kit">
-        <header className="ws-kit__head">
-          <h1>NJ Life Exam Study Toolkit</h1>
-          <p className="ws-lede">
-            Everything here is taken from the same verified New Jersey law and federal rules that Readyline's lessons are built on.
-            Bookmark it or save it as a PDF.
-          </p>
+      <PageHero
+        micro={["NJ Life Exam Study Toolkit", "Free to keep"]}
+        lines={["Everything", "worth a point."]}
+        lede="The exam layout, the numbers people forget and a 14-day plan, all from the same verified New Jersey law and federal rules Readyline's lessons are built on. Bookmark it or save it as a PDF."
+      >
+        <div className="hx-cta">
           <PrintButton />
-        </header>
+        </div>
+      </PageHero>
+      <div className="hx-sec">
+      <article className="hx-wrap ws-kit hx-kit">
 
         <section aria-labelledby="k-exam">
           <h2 id="k-exam">1. How the exam is built</h2>
@@ -107,6 +110,7 @@ export default function Toolkit() {
           <a className="ws-btn ws-btn--go" href="/app?signup">Create a free account</a>
         </aside>
       </article>
+      </div>
     </Site>
   );
 }

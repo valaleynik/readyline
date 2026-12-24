@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Site } from "../../components/marketing/Chrome";
+import { PageHero } from "../../components/marketing/Poster";
 import { CONTACT_EMAIL, LEGAL_UPDATED } from "../../lib/site";
 
 export const metadata: Metadata = {
@@ -11,14 +12,13 @@ export const metadata: Metadata = {
 export default function Terms() {
   return (
     <Site>
-      <section className="ws-page-head">
-        <div className="ws-wrap">
-          <h1>Terms of use</h1>
-          <p className="ws-lede">Last updated {LEGAL_UPDATED}. By creating an account or using Readyline, you agree to these terms.</p>
-        </div>
-      </section>
-      <section className="ws-sec">
-        <div className="ws-wrap ws-prose ws-legal">
+      <PageHero
+        micro={["Terms of use", `Last updated ${LEGAL_UPDATED}`]}
+        lines={["Terms", "of use."]}
+        lede="By creating an account or using Readyline, you agree to these terms."
+      />
+      <section className="hx-sec">
+        <div className="hx-wrap hx-legal ws-legal">
           <h2>What Readyline is</h2>
           <p>
             Readyline is study software for the New Jersey Life Producer exam. It is independent and isn't affiliated with, endorsed by or

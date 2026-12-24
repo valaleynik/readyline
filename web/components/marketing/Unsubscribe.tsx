@@ -1,4 +1,5 @@
 "use client";
+import { PosterTitle } from "./Poster";
 import { useState } from "react";
 
 /** Confirms before unsubscribing, so inbox link scanners that open every link can't unsubscribe anyone. */
@@ -18,17 +19,24 @@ export default function Unsubscribe() {
       setState("error");
     }
   }
-  if (state === "done") return <h1 className="ws-quiz">You're unsubscribed. You won't get more study emails from Readyline.</h1>;
+  if (state === "done")
+    return (
+      <section className="ws-quiz">
+        <PosterTitle size="mid" lines={["Done.", "You're out."]} />
+        <p className="hx-lede">You won&apos;t get more study emails from Readyline.</p>
+      </section>
+    );
   return (
     <section className="ws-quiz">
-      <h1>Stop getting Readyline study emails?</h1>
+      <p className="hx-micro">Email preferences</p>
+      <PosterTitle size="mid" lines={["Stop the", "study emails?"]} />
       {state === "error" ? (
         <p className="ws-form-note ws-form-note--err" role="alert">
           That link didn't work. Email support@readylineprep.com with the subject "unsubscribe" and we&apos;ll remove you by hand.
         </p>
       ) : null}
       <div className="ws-ctas">
-        <button type="button" className="ws-btn ws-btn--go" disabled={state === "sending"} onClick={go}>
+        <button type="button" className="ws-btn ws-btn--go hx-cta__btn" disabled={state === "sending"} onClick={go}>
           {state === "sending" ? "Unsubscribing..." : "Unsubscribe"}
         </button>
       </div>

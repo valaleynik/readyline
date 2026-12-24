@@ -1,5 +1,6 @@
 import type { ReactNode } from "react";
 import AuthHashRedirect from "./AuthHashRedirect";
+import Motion from "./Motion";
 import SiteNav from "./SiteNav";
 
 /** One list of destinations, used by the header, the phone menu and the footer, so they never disagree. */
@@ -66,8 +67,11 @@ export function Site({ children, focus = false }: { children: ReactNode; focus?:
   return (
     <div className="ws">
       <AuthHashRedirect />
+      <Motion />
       <SiteHeader focus={focus} />
-      <main id="main">{children}</main>
+      <main id="main" className="hx">
+        {children}
+      </main>
       <SiteFooter />
     </div>
   );

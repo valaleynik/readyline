@@ -1,5 +1,6 @@
 "use client";
-import { useState, type FormEvent } from "react";
+import { PosterTitle } from "./Poster";
+import { useState, type CSSProperties, type FormEvent } from "react";
 import { supabase } from "../../lib/sync";
 import type { QuizQuestion } from "../../lib/quiz";
 import { getRef, getSource } from "./attribution";
@@ -74,13 +75,14 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
   if (stage.kind === "intro") {
     return (
       <section className="ws-quiz" aria-labelledby="quiz-title">
-        <h1 id="quiz-title">How ready are you for the NJ Life exam?</h1>
-        <p className="ws-lede">
+        <p className="hx-micro">Free readiness quiz, no account needed</p>
+        <PosterTitle id="quiz-title" size="mid" lines={["How ready", "are you?"]} />
+        <p className="hx-lede">
           {questions.length} questions drawn from every section of the exam, in the same proportions. About five minutes. No account
           needed.
         </p>
         <div className="ws-ctas">
-          <button type="button" className="ws-btn ws-btn--go" onClick={start}>
+          <button type="button" className="ws-btn ws-btn--go hx-cta__btn" onClick={start} data-magnetic>
             Start the quiz
           </button>
         </div>
@@ -151,10 +153,14 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
 
   return (
     <section className="ws-quiz" aria-labelledby="result-title">
-      <h1 id="result-title">
-        You got {score} of {questions.length}
-      </h1>
-      <p className="ws-lede">
+      <p className="hx-micro">Your result</p>
+      <PosterTitle id="result-title" size="mid" lines={[`${score} of ${questions.length}.`]} />
+      <div className="hx-dot-row" role="img" aria-label={`${score} correct out of ${questions.length}`}>
+        {questions.map((_, k) => (
+          <i key={k} className={k < score ? "on" : ""} style={{ ["--d" as string]: k } as CSSProperties} />
+        ))}
+      </div>
+      <p className="hx-lede">
         The exam's passing score is {passPercent}%. {verdict}
       </p>
       {gate.kind === "done" ? (

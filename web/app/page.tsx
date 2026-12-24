@@ -1,7 +1,6 @@
 import type { Metadata } from "next";
 import { Site } from "../components/marketing/Chrome";
 import HeroQuestion from "../components/marketing/HeroQuestion";
-import Motion from "../components/marketing/Motion";
 import { blueprint, counts, lawQuote, sampleQuestion, SITE_URL, topicNames } from "../lib/site";
 
 export const metadata: Metadata = {
@@ -51,10 +50,9 @@ export default function Home() {
 
   return (
     <Site>
-      <Motion />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <div className="hx">
+      <div>
         {/* HERO: one sentence, very large, with the answer sheet laid over its corner */}
         <section className="hx-hero" aria-labelledby="hx-title">
           <div className="hx-hero__grid">

@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { Site } from "../../components/marketing/Chrome";
+import { CloseBand, PageHero, SplitSection } from "../../components/marketing/Poster";
 import { blueprint, counts } from "../../lib/site";
 
 export const metadata: Metadata = {
@@ -20,84 +21,87 @@ export default function ExamGuide() {
     about: "New Jersey Life Producer licensing exam",
     publisher: { "@type": "Organization", name: "Readyline" },
   };
+  const maxItems = Math.max(...blueprint.sections.map((s) => s.items));
   return (
     <Site>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
-      <section className="ws-page-head">
-        <div className="ws-wrap">
-          <h1>The New Jersey Life Producer exam, section by section</h1>
-          <p className="ws-lede">
-            The exam is given by PSI for the New Jersey Department of Banking and Insurance. Here's what it covers and how
-            the questions are split, so you can plan your studying.
-          </p>
-        </div>
-      </section>
+      <PageHero
+        micro={["The New Jersey Life Producer exam", "Given by PSI for NJ DOBI"]}
+        lines={[`${blueprint.sections.length} sections.`, `${total} questions.`, `${blueprint.passPercent}% to pass.`]}
+        lede="Here's what the exam covers and how the questions are split across its sections, so you can put your study time where the points are."
+      />
 
-      <section className="ws-sec" aria-labelledby="format">
-        <div className="ws-wrap">
-          <h2 id="format">The format</h2>
-          <div className="ws-prose" style={{ marginTop: 20 }}>
-            <p>
-              Exam prep providers report {blueprint.scoredItems} scored multiple-choice questions, a passing score of{" "}
-              {blueprint.passPercent}% and a time limit of {blueprint.timeMinutes} minutes. PSI's candidate bulletin adds
-              that 5 to 19 extra questions may appear that aren't scored, and you won't know which ones they are.
-            </p>
-            <p>
-              PSI's bulletin is the official word on format, fees and scheduling. Check it before you book:{" "}
-              <a href={PSI_BULLETIN} rel="noopener">PSI New Jersey insurance exams</a>.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section className="ws-sec ws-sec--tint" aria-labelledby="sections">
-        <div className="ws-wrap">
-          <h2 id="sections">The six sections</h2>
-          <p className="ws-intro">
-            Section V, New Jersey law common to every line, is the largest: {blueprint.sections.find((s) => s.code === "V")?.items} of
-            the {total} scored questions.
-          </p>
-          <table className="ws-table">
-            <thead>
-              <tr>
-                <th scope="col">Section</th>
-                <th scope="col">What it covers</th>
-                <th scope="col">Questions</th>
-              </tr>
-            </thead>
-            <tbody>
-              {blueprint.sections.map((s) => (
-                <tr key={s.code}>
-                  <td>{s.code}</td>
-                  <td>
-                    <strong>{s.name}</strong>
-                    <p className="ws-topics">{s.topics.map((t) => t.name).join(", ")}</p>
-                  </td>
-                  <td>{s.items}</td>
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-      </section>
-
-      <section className="ws-sec" aria-labelledby="study">
-        <div className="ws-wrap ws-band">
+      <SplitSection id="format" title="The format">
+        <div className="hx-stats">
           <div>
-            <h2 id="study">Study every section with Readyline</h2>
-            <p>
-              {counts.lessons} lessons and {counts.questions} practice questions cover every topic above, each traced to
-              the New Jersey law it comes from. Free during the beta.
-            </p>
+            <b>{blueprint.scoredItems}</b>
+            <span>scored multiple-choice questions</span>
           </div>
           <div>
-            <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
-            <p className="ws-fine">
-              Or <a href="/quiz" className="ws-link">try the free quiz</a> first.
-            </p>
+            <b>{blueprint.timeMinutes / 60}h</b>
+            <span>to finish ({blueprint.timeMinutes} minutes)</span>
+          </div>
+          <div>
+            <b>{blueprint.passPercent}%</b>
+            <span>passing score</span>
           </div>
         </div>
+        <p style={{ marginTop: 28 }}>
+          Exam prep providers report these numbers. PSI&rsquo;s candidate bulletin adds that 5 to 19 extra questions may appear
+          that aren&rsquo;t scored, and you won&rsquo;t know which ones they are.
+        </p>
+        <p>
+          PSI&rsquo;s bulletin is the official word on format, fees and scheduling. Check it before you book:{" "}
+          <a href={PSI_BULLETIN} rel="noopener">PSI New Jersey insurance exams</a>.
+        </p>
+      </SplitSection>
+
+      <section className="hx-sec hx-sec--sheet" aria-labelledby="sections">
+        <div className="hx-wrap">
+          <h2 id="sections" className="hx-h2" data-reveal>
+            Where the {total} questions come from
+          </h2>
+          <p className="hx-split__intro" style={{ marginTop: 20, marginBottom: 40 }} data-reveal>
+            Section V, New Jersey law common to every line, is the largest: {blueprint.sections.find((s) => s.code === "V")?.items} of the{" "}
+            {total} scored questions.
+          </p>
+          <ol className="hx-sections">
+            {blueprint.sections.map((s) => (
+              <li key={s.code} data-reveal>
+                <span className="hx-sections__n" aria-hidden="true">
+                  {s.code}
+                </span>
+                <div>
+                  <h3>
+                    <span className="ws-sr">Section {s.code}: </span>
+                    {s.name}
+                  </h3>
+                  <p>{s.topics.map((t) => t.name).join(", ")}</p>
+                </div>
+                <div className="hx-sections__count">
+                  <b>{s.items}</b>
+                  <small>{Math.round((100 * s.items) / total)}% of the exam</small>
+                  <span className="hx-sections__bar" aria-hidden="true">
+                    <i style={{ width: `${(100 * s.items) / maxItems}%` }} />
+                  </span>
+                </div>
+              </li>
+            ))}
+          </ol>
+        </div>
       </section>
+
+      <CloseBand
+        title="Study every section."
+        text={`${counts.lessons} lessons and ${counts.questions} practice questions cover every topic above, each traced to the New Jersey law it comes from. Free during the beta.`}
+        href="/app?signup"
+        label="Start studying free"
+        extra={
+          <p className="hx-close__alt">
+            Or <a href="/quiz">try the free quiz</a> first.
+          </p>
+        }
+      />
     </Site>
   );
 }
