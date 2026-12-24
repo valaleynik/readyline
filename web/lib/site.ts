@@ -41,3 +41,13 @@ export function sampleQuestion(): SampleQuestion {
 /** Inbox for privacy, deletion and support requests. Needs inbound forwarding set up on the domain. */
 export const CONTACT_EMAIL = "support@readylineprep.com";
 export const LEGAL_UPDATED = "December 1, 2026";
+
+/** A fact's verbatim quote and citation, straight from the bank, for showing a real line of law on the site. */
+export function lawQuote(factId: string): { quote: string; citation: string } {
+  const fact = bank.facts[factId];
+  if (!fact) throw new Error(`fact ${factId} is missing from the bank`);
+  return { quote: fact.quote, citation: fact.citation };
+}
+
+/** Exam topic names in blueprint order, for the moving topic band. */
+export const topicNames: string[] = bank.blueprint.sections.flatMap((s) => s.topics.map((t) => t.name));

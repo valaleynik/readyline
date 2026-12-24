@@ -1,12 +1,12 @@
 import type { Metadata } from "next";
 import { Site } from "../components/marketing/Chrome";
 import HeroQuestion from "../components/marketing/HeroQuestion";
-import SheetStrip from "../components/marketing/SheetStrip";
-import { counts, sampleQuestion, SITE_URL } from "../lib/site";
+import Motion from "../components/marketing/Motion";
+import { blueprint, counts, lawQuote, sampleQuestion, SITE_URL, topicNames } from "../lib/site";
 
 export const metadata: Metadata = {
   title: { absolute: "Readyline: New Jersey Life Producer exam prep" },
-  description: `Study for the New Jersey Life Producer exam with ${counts.lessons} lessons and ${counts.questions} practice questions, each traced to New Jersey insurance law. Free during the beta.`,
+  description: `Don't book the NJ Life exam on a hunch. ${counts.lessons} lessons and ${counts.questions} practice questions, each traced to New Jersey insurance law, and a pass chance that only shows when it's earned. Free during the beta.`,
   alternates: { canonical: "/" },
   openGraph: { title: "Readyline: New Jersey Life Producer exam prep", url: SITE_URL, siteName: "Readyline", type: "website" },
 };
@@ -14,19 +14,30 @@ export const metadata: Metadata = {
 const FAQ: { q: string; a: string }[] = [
   { q: "Which exam does Readyline cover?",
     a: "The New Jersey Life Producer exam, given by PSI for the New Jersey Department of Banking and Insurance. Health, property and casualty aren't covered yet." },
+  { q: "Does it replace the prelicensing course?",
+    a: "No. New Jersey requires an approved prelicensing course before the exam. Readyline is exam prep you use alongside it, to learn the material and check you're ready." },
   { q: "How much does it cost?",
     a: "Nothing during the beta. Create an account and every lesson, practice question and mock exam is open to you." },
   { q: "Where do the questions come from?",
-    a: `Every question is written from a specific sentence of New Jersey law, a regulation, or an official insurance guide, and links back to it. Each one was also answered by an independent reviewer who never saw the answer key, so questions with two defensible answers were caught and fixed.` },
+    a: "Every question is written from a specific sentence of New Jersey law, a regulation, or an official insurance guide, and links back to it. Each one was also answered by an independent reviewer who never saw the answer key, so questions with two defensible answers were caught and fixed." },
   { q: "How long does it take?",
     a: `The ${counts.lessons} lessons take about 7 hours in all. After that, most of the work is a short daily review that brings back what you're about to forget, plus full mock exams.` },
-  { q: "Will it tell me if I'm ready?",
-    a: "Yes, but only once it has enough of your answers to say so honestly. Until then it shows what it still needs, such as more questions in a section you haven't practiced." },
   { q: "Does it work on my phone?",
     a: "Yes. Readyline runs in your browser on a phone, tablet or computer, and your progress follows your account." },
 ];
 
+const STEPS = [
+  { title: "Learn it through a client's problem.",
+    body: `Each of the ${counts.lessons} lessons opens with a client in a real situation, then gives you the rule, the traps the exam sets around it, and harder cases. Rules stick when they're attached to a person.` },
+  { title: "Review it right before you'd forget it.",
+    body: "Your daily set mixes new questions with the ones you're about to lose, timed from your own answers. Miss one and it comes back sooner. Get it right and it waits longer." },
+  { title: "Book the exam when the numbers say so.",
+    body: `Mock exams follow the real ${blueprint.scoredItems}-question mix. Your pass chance stays locked until there's enough evidence behind it, so when it shows up, it means something.` },
+];
+
 export default function Home() {
+  const law = lawQuote("II2-06");
+  const sections = blueprint.sections.length;
   const jsonLd = [
     { "@context": "https://schema.org", "@type": "Organization", name: "Readyline", url: SITE_URL, logo: `${SITE_URL}/brand/readyline-logo.svg` },
     { "@context": "https://schema.org", "@type": "Course", name: "New Jersey Life Producer exam prep", url: SITE_URL,
@@ -40,111 +51,181 @@ export default function Home() {
 
   return (
     <Site>
+      <Motion />
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
 
-      <section className="ws-hero">
-        <div className="ws-wrap">
-          <div>
-            <h1>Pass the New Jersey Life exam knowing you were ready.</h1>
-            <p className="ws-lede">
-              Short lessons, a daily review that brings back what you're about to forget, and a pass prediction you can
-              trust. Every question is traced to New Jersey insurance law.
-            </p>
-            <div className="ws-ctas">
-              <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
+      <div className="hx">
+        {/* HERO: one sentence, very large, with the answer sheet laid over its corner */}
+        <section className="hx-hero" aria-labelledby="hx-title">
+          <div className="hx-hero__grid">
+            <p className="hx-micro hx-micro--a">New Jersey Life Producer exam prep</p>
+            <p className="hx-micro hx-micro--b">Free during the beta</p>
+            <h1 id="hx-title" className="hx-title">
+              <span className="hx-line"><span>Don&rsquo;t book</span></span>
+              <span className="hx-line"><span>the exam</span></span>
+              <span className="hx-line"><span>on a hunch.</span></span>
+            </h1>
+            <div className="hx-hero__copy">
+              <p className="hx-lede">
+                Readyline teaches every rule on the NJ Life exam, drills the ones you&rsquo;re about to forget, and tells you
+                when you&rsquo;re ready, only once your answers prove it.
+              </p>
+              <div className="hx-cta">
+                <a href="/app?signup" className="ws-btn ws-btn--go hx-cta__btn" data-magnetic>
+                  Start studying free
+                </a>
+                <a href="/quiz" className="hx-textlink">Or take the 10-question quiz</a>
+              </div>
             </div>
-            <p className="ws-fine">
-              Free during the beta. No card needed. Not sure yet? <a href="/quiz" className="ws-link">Try the free quiz</a>.
-            </p>
+            <div className="hx-hero__sheet">
+              <HeroQuestion q={sampleQuestion()} />
+            </div>
           </div>
-          <HeroQuestion q={sampleQuestion()} />
-        </div>
-      </section>
+        </section>
 
-      <SheetStrip />
-
-      <section className="ws-sec" aria-labelledby="how">
-        <div className="ws-wrap">
-          <h2 id="how">How studying works</h2>
-          <ol className="ws-steps">
-            <li>
-              <h3>Learn it through a story</h3>
-              <p>
-                Each lesson follows a client with a real problem, then gives you the rule, the traps the exam sets, and
-                harder cases. {counts.lessons} lessons cover every topic on the exam outline.
-              </p>
-            </li>
-            <li>
-              <h3>Review before you forget</h3>
-              <p>
-                Your daily set mixes new questions with ones you're about to forget, timed from your own answers. Miss
-                one and it comes back sooner.
-              </p>
-            </li>
-            <li>
-              <h3>Know when you're ready</h3>
-              <p>
-                Full mock exams follow the real exam's section mix. Your pass chance stays hidden until there's enough
-                evidence, so the number means something.
-              </p>
-            </li>
-          </ol>
-        </div>
-      </section>
-
-      <section className="ws-sec ws-sec--tint" aria-labelledby="built">
-        <div className="ws-wrap ws-split">
-          <div>
-            <h2 id="built">Built from the law, checked by a second reviewer</h2>
-            <p className="ws-intro">
-              Prep books paraphrase other prep books. Readyline starts from the statute or regulation itself, quotes
-              the exact sentence each answer rests on, and shows it to you after every question.
-            </p>
-          </div>
-          <ul className="ws-facts">
-            <li><b>{counts.questions}</b><span>practice questions, each linked to the sentence of law it tests</span></li>
-            <li><b>{counts.facts}</b><span>rules from New Jersey and federal law, regulations and official insurance guides</span></li>
-            <li><b>{counts.lessons}</b><span>lessons, one for every part of the exam outline</span></li>
-          </ul>
-        </div>
-      </section>
-
-      <section className="ws-sec" aria-labelledby="agencies">
-        <div className="ws-wrap ws-band">
-          <div>
-            <h2 id="agencies">Licensing a team of new agents?</h2>
-            <p>
-              Give your hires one join code. You'll see who's on track, who's falling behind, their mock exam scores and
-              their pass chance, without reading anyone's answers.
-            </p>
-          </div>
-          <a href="/for-agencies" className="ws-btn ws-btn--plain">Readyline for agencies</a>
-        </div>
-      </section>
-
-      <section className="ws-sec" aria-labelledby="faq">
-        <div className="ws-wrap">
-          <h2 id="faq">Questions people ask first</h2>
-          <div className="ws-faq">
-            {FAQ.map((f) => (
-              <details key={f.q}>
-                <summary>{f.q}</summary>
-                <p>{f.a}</p>
-              </details>
+        {/* TOPIC BAND: every topic on the exam outline, moving past */}
+        <div className="hx-band" aria-label={`Covers all ${topicNames.length} topics on the exam outline`}>
+          <div className="hx-band__track" aria-hidden="true">
+            {[0, 1].map((copy) => (
+              <span className="hx-band__set" key={copy}>
+                {topicNames.map((t) => (
+                  <span className="hx-band__item" key={`${copy}-${t}`}>
+                    {t}
+                  </span>
+                ))}
+              </span>
             ))}
           </div>
         </div>
-      </section>
 
-      <section className="ws-sec ws-sec--ink" aria-labelledby="start">
-        <div className="ws-wrap ws-band">
-          <div>
-            <h2 id="start">Start with one lesson tonight</h2>
-            <p>It takes about five minutes, and your first review is ready tomorrow.</p>
+        {/* HOW IT WORKS: a sticky bubble fills as you scroll through the three steps */}
+        <section className="hx-steps" aria-labelledby="hx-how">
+          <div className="hx-steps__grid">
+            <div className="hx-steps__pin">
+              <h2 id="hx-how" className="hx-h2">Three habits that get people through.</h2>
+              <div className="hx-dial" data-steps data-active="1" aria-hidden="true">
+                <span className="hx-dial__n hx-dial__n--1">1</span>
+                <span className="hx-dial__n hx-dial__n--2">2</span>
+                <span className="hx-dial__n hx-dial__n--3">3</span>
+              </div>
+            </div>
+            <ol className="hx-steps__list">
+              {STEPS.map((s, i) => (
+                <li key={s.title} className={`hx-step${i === 0 ? " is-active" : ""}`} data-step={i + 1}>
+                  <p className="hx-micro">Step {i + 1} of 3</p>
+                  <h3>{s.title}</h3>
+                  <p>{s.body}</p>
+                </li>
+              ))}
+            </ol>
           </div>
-          <a href="/app?signup" className="ws-btn ws-btn--go">Start studying free</a>
-        </div>
-      </section>
+        </section>
+
+        {/* PROOF: a bento of what's inside, at different sizes */}
+        <section className="hx-proof" aria-labelledby="hx-proof">
+          <div className="hx-wrap">
+            <h2 id="hx-proof" className="hx-h2" data-reveal>
+              Written from the law. Not from other prep books.
+            </h2>
+            <div className="hx-bento">
+              <article className="hx-tile hx-tile--law" data-reveal>
+                <p className="hx-micro">Every answer shows its source</p>
+                <blockquote className="hx-quote">
+                  <p>&ldquo;{law.quote}&rdquo;</p>
+                  <footer>{law.citation}</footer>
+                </blockquote>
+                <p className="hx-tile__foot">
+                  After each question you see the exact sentence of law it tests. {counts.questions} questions, every one
+                  traced.
+                </p>
+              </article>
+              <article className="hx-tile hx-tile--num" data-reveal>
+                <b className="hx-big">{counts.lessons}</b>
+                <p>lessons, one for every topic on the exam outline. About 7 hours in all.</p>
+              </article>
+              <article className="hx-tile hx-tile--lock" data-reveal>
+                <div className="hx-meter" aria-hidden="true">
+                  <span />
+                </div>
+                <h3>Your pass chance stays locked until it&rsquo;s honest.</h3>
+                <p>It appears only after you&rsquo;ve covered the exam and its predictions match your real answers.</p>
+              </article>
+              <article className="hx-tile hx-tile--num2" data-reveal>
+                <b className="hx-big">{counts.facts}</b>
+                <p>rules from New Jersey and federal law, regulations and official insurance guides.</p>
+              </article>
+              <article className="hx-tile hx-tile--review" data-reveal>
+                <h3>Checked by a reviewer who never saw the answers.</h3>
+                <p>
+                  Each question was answered blind. Any question with two defensible answers was caught and rewritten.
+                </p>
+              </article>
+              <article className="hx-tile hx-tile--mix" data-reveal>
+                <p className="hx-micro">Same mix as the real exam</p>
+                <div className="hx-mix" role="img" aria-label={`${blueprint.scoredItems} scored questions across ${sections} sections`}>
+                  {blueprint.sections.map((s) => (
+                    <span key={s.code} style={{ flexGrow: s.items }} title={`${s.name}: ${s.items} questions`}>
+                      <i>{s.code}</i>
+                      <em>{s.items}</em>
+                    </span>
+                  ))}
+                </div>
+                <p>
+                  {blueprint.scoredItems} scored questions, {blueprint.timeMinutes / 60} hours, {blueprint.passPercent}% to pass.
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        {/* AGENCIES: offset band */}
+        <section className="hx-agency" aria-labelledby="hx-agency">
+          <div className="hx-wrap hx-agency__grid" data-reveal>
+            <h2 id="hx-agency" className="hx-h2">
+              Training a class of new agents?
+            </h2>
+            <div>
+              <p>
+                One join code for your hires. One dashboard that tells you who&rsquo;s stalled, who&rsquo;s behind, and
+                who&rsquo;s ready to book, with an email ready to send. You never see anyone&rsquo;s answers.
+              </p>
+              <a href="/for-agencies/sample" className="ws-btn ws-btn--plain">
+                Try the sample dashboard
+              </a>
+            </div>
+          </div>
+        </section>
+
+        {/* FAQ: the heading stays put while the answers scroll */}
+        <section className="hx-faq" aria-labelledby="hx-faq">
+          <div className="hx-wrap hx-faq__grid">
+            <h2 id="hx-faq" className="hx-h2 hx-faq__head">Before you start</h2>
+            <div className="ws-faq hx-faq__list">
+              {FAQ.map((f) => (
+                <details key={f.q}>
+                  <summary>{f.q}</summary>
+                  <p>{f.a}</p>
+                </details>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* CLOSE */}
+        <section className="hx-close" aria-labelledby="hx-close">
+          <div className="hx-wrap">
+            <h2 id="hx-close" className="hx-close__title" data-reveal>
+              Start tonight.
+            </h2>
+            <div className="hx-close__row" data-reveal>
+              <p>The first lesson takes about five minutes. Your first review is waiting tomorrow.</p>
+              <a href="/app?signup" className="ws-btn ws-btn--go hx-cta__btn" data-magnetic>
+                Start studying free
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
     </Site>
   );
 }
