@@ -4,8 +4,8 @@ import { readFileSync, writeFileSync } from "node:fs";
 const src = process.argv[2] ?? "/home/claude/ads/project";
 const brand = new URL("../web/public/brand/", import.meta.url).pathname;
 const blobs = {
-  "/_blob/ab65978ebc17f8421c0235a6dcacdfcb": `file://${brand}readyline-logo.svg`,
-  "/_blob/3b93d1d476e05fadb160f6ef53fa3bbe": `file://${brand}readyline-logo-dark.svg`,
+  "/_blob/630b9788ac72bf7098c687dd3cae87c7": `file://${brand}readyline-logo.svg`,
+  "/_blob/1ede35959d0ba6d962096d3995b9b062": `file://${brand}readyline-logo-dark.svg`,
 };
 const nm = new URL("../node_modules/", import.meta.url).pathname;
 const fonts = `@font-face{font-family:Archivo;src:url(file://${nm}@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}

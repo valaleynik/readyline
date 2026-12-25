@@ -49,8 +49,8 @@ const pages = [
     <div style="position:absolute;left:300px;right:60px;top:0;bottom:0;display:flex;flex-direction:column;justify-content:center">
       <div class="h" style="--hs:52px">Don’t book the exam on a hunch.</div>
       <div style="margin-top:8px;font-size:18px;color:#CFE3D5">NJ Life Producer exam prep &nbsp;|&nbsp; readylineprep.com</div></div>`],
-  [`${out}/logos/readyline-logo-2000.png`, 2000, 400, "paper", `<div class="logo" style="width:1700px;margin:60px 150px">${logo}</div>`],
-  [`${out}/logos/readyline-logo-dark-2000.png`, 2000, 400, "ink", `<div class="logo" style="width:1700px;margin:60px 150px">${logoDark}</div>`],
+  [`${out}/logos/readyline-logo-2000.png`, 2000, 620, "paper", `<div class="logo" style="width:1700px;margin:100px 150px">${logo}</div>`],
+  [`${out}/logos/readyline-logo-dark-2000.png`, 2000, 620, "ink", `<div class="logo" style="width:1700px;margin:100px 150px">${logoDark}</div>`],
 ];
 const b = await puppeteer.launch({ executablePath: "/usr/bin/google-chrome", args: ["--no-sandbox", "--allow-file-access-from-files"], headless: "new" });
 const p = await b.newPage();

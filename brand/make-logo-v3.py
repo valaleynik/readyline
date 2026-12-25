@@ -11,6 +11,7 @@ SRC = "node_modules/@fontsource-variable/archivo/files/archivo-latin-wdth-normal
 font = instantiateVariableFont(TTFont(SRC), {"wdth": 70, "wght": 800})
 gs = font.getGlyphSet(); cmap = font.getBestCmap(); upm = font["head"].unitsPerEm; hm = font["hmtx"]
 CAP = font["OS/2"].sCapHeight / upm; ASC = font["hhea"].ascent / upm
+DESC = -min(gs[cmap[ord(c)]].__class__ and font["glyf"][cmap[ord(c)]].yMin if hasattr(font["glyf"][cmap[ord(c)]], "yMin") else 0 for c in "readyline") / upm
 
 def word(text, fill, x0, base, size, track=-0.01):
     s = size / upm; x = x0; parts = []
@@ -31,7 +32,7 @@ def logo(ready, line, mark):
     m, mx = marks(0, base - h, h, mark, w=h/3.2, gap=h/6.4)
     a, x1 = word("ready", ready, mx + 18, base, size)
     b, x2 = word("line", line, x1 + 1, base, size)
-    return svg(x2 + 2, 112, m + a + b)
+    return svg(x2 + 2, base + DESC * size + 6, m + a + b)
 
 def mark_svg(fg, bg=None, size=64, r=14):
     h = size * 0.44; w = h / 3.2; gap = h / 6.4; tot = 3*w + 2*gap
