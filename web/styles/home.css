@@ -273,3 +273,4 @@
 .ws-sample-bar .ws-btn--go { background: var(--paper); color: var(--ink); box-shadow: 4px 4px 0 var(--pencil); }
 
 main.hx { min-height: calc(100vh - 220px); }
+.hx-disclaimer { margin-top: 20px; padding: 14px 16px; border-left: 3px solid var(--pencil); background: var(--sheet); font-size: 15px; line-height: 1.6; color: var(--ink-2); }

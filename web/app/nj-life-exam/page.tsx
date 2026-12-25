@@ -54,6 +54,10 @@ export default function ExamGuide() {
           PSI&rsquo;s bulletin is the official word on format, fees and scheduling. Check it before you book:{" "}
           <a href={PSI_BULLETIN} rel="noopener">PSI New Jersey insurance exams</a>.
         </p>
+        <p className="hx-disclaimer">
+          Readyline is exam prep only. It doesn&rsquo;t replace the prelicensing course New Jersey requires before the exam, and it
+          isn&rsquo;t affiliated with PSI or the New Jersey Department of Banking and Insurance.
+        </p>
       </SplitSection>
 
       <section className="hx-sec hx-sec--sheet" aria-labelledby="sections">

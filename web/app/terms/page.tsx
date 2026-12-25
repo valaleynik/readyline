@@ -24,6 +24,10 @@ export default function Terms() {
             Readyline is study software for the New Jersey Life Producer exam. It is independent and isn't affiliated with, endorsed by or
             approved by PSI, the New Jersey Department of Banking and Insurance, or any insurer.
           </p>
+          <p>
+            Readyline is exam prep only. It is not a prelicensing education course and doesn&rsquo;t replace the prelicensing course New
+            Jersey requires before you can take the exam. Completing Readyline doesn&rsquo;t count toward that requirement.
+          </p>
 
           <h2>The beta</h2>
           <p>
