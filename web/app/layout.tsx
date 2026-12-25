@@ -24,7 +24,7 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   // Light only for now (decided 2026-11-27); dark tokens are kept in the design system for later.
-  themeColor: "#FFFFFF",
+  themeColor: "#F5F8F3",
 };
 
 export default function RootLayout({ children }: { children: ReactNode }) {

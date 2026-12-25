@@ -90,21 +90,21 @@ var lineText = (l) => typeof l === "string" ? l : "link" in l ? `${l.label}: ${l
 function lineHtml(l) {
   if (typeof l === "string") return `<p style="margin:0 0 16px">${esc(l)}</p>`;
   if ("link" in l)
-    return `<p style="margin:0 0 20px"><a href="${esc(l.link)}" style="display:inline-block;background:#1F4FD8;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:600">${esc(l.label)}</a></p>`;
+    return `<p style="margin:0 0 20px"><a href="${esc(l.link)}" style="display:inline-block;background:#12402C;color:#ffffff;text-decoration:none;padding:12px 20px;border-radius:8px;font-weight:700">${esc(l.label)}</a></p>`;
   if ("heading" in l) return `<h2 style="margin:32px 0 12px;font-size:19px;line-height:1.3">${esc(l.heading)}</h2>`;
   if ("list" in l)
     return `<ul style="margin:0 0 20px;padding:0 0 0 20px">${l.list.map((x) => `<li style="margin:0 0 6px">${esc(x)}</li>`).join("")}</ul>`;
   if ("callout" in l)
-    return `<div style="margin:0 0 20px;padding:18px 20px;background:#F3F5FA;border-radius:12px"><p style="margin:0;font-size:26px;line-height:1.2;font-weight:700">${esc(l.callout)}</p><p style="margin:6px 0 0;color:#5B6680">${esc(l.sub)}</p></div>`;
+    return `<div style="margin:0 0 20px;padding:18px 20px;background:#EEF4EE;border-radius:12px"><p style="margin:0;font-size:26px;line-height:1.2;font-weight:700">${esc(l.callout)}</p><p style="margin:6px 0 0;color:#48624F">${esc(l.sub)}</p></div>`;
   const r = l.review;
-  const verdict = r.right ? `<span style="color:#0B7457;font-weight:600">You got it:</span> ${esc(r.correct)}` : `<span style="color:#C4314B;font-weight:600">You chose:</span> ${esc(r.chose ?? "no answer")}<br><span style="font-weight:600">Correct answer:</span> ${esc(r.correct)}`;
-  return `<div style="margin:0 0 18px;padding:14px 16px;border:1px solid #E3E8F2;border-radius:10px"><p style="margin:0 0 8px;font-weight:600">${r.n}. ${esc(r.stem)}</p><p style="margin:0 0 8px">${verdict}</p><p style="margin:0 0 6px">${esc(r.explanation)}</p><p style="margin:0;font-size:13px;color:#5B6680">${esc(r.citation)}</p></div>`;
+  const verdict = r.right ? `<span style="color:#1E7A4C;font-weight:700">You got it:</span> ${esc(r.correct)}` : `<span style="color:#A8321C;font-weight:700">You chose:</span> ${esc(r.chose ?? "no answer")}<br><span style="font-weight:600">Correct answer:</span> ${esc(r.correct)}`;
+  return `<div style="margin:0 0 18px;padding:14px 16px;border:1px solid #DFE8DF;border-radius:10px"><p style="margin:0 0 8px;font-weight:600">${r.n}. ${esc(r.stem)}</p><p style="margin:0 0 8px">${verdict}</p><p style="margin:0 0 6px">${esc(r.explanation)}</p><p style="margin:0;font-size:13px;color:#48624F">${esc(r.citation)}</p></div>`;
 }
 function render(e, unsubscribeUrl, address) {
   const notice = "You're getting this because you took the Readyline practice quiz and asked for study emails.";
   const footer = `Readyline, ${address}. ${notice} Unsubscribe: ${unsubscribeUrl}`;
   const text = [...e.lines.map(lineText), "Val at Readyline", "", footer].join("\n\n");
-  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#0E1A33"><div style="max-width:560px;margin:0 auto"><p style="margin:0 0 28px;font-size:20px;font-weight:700;letter-spacing:-0.01em">ready<span style="background:#1F4FD8;color:#ffffff;border-radius:5px;padding:0 5px;margin-left:2px">line</span><span style="color:#0FA77E">.</span></p>${e.lines.map(lineHtml).join("")}<p style="margin:8px 0 32px">Val at Readyline</p><p style="font-size:13px;color:#5B6680;border-top:1px solid #E3E8F2;padding-top:16px">Readyline, ${esc(address)}. ${esc(notice)} <a href="${esc(unsubscribeUrl)}" style="color:#5B6680">Unsubscribe</a>.</p></div></body></html>`;
+  const html = `<!doctype html><html><body style="margin:0;padding:24px;background:#ffffff;font:16px/1.55 -apple-system,Segoe UI,Arial,sans-serif;color:#12402C"><div style="max-width:560px;margin:0 auto"><p style="margin:0 0 28px;font-size:22px;font-weight:800;letter-spacing:-0.02em;line-height:1"><span style="display:inline-block;width:4px;height:15px;background:#262B28;margin-right:2px"></span><span style="display:inline-block;width:4px;height:15px;background:#262B28;margin-right:2px"></span><span style="display:inline-block;width:4px;height:15px;background:#262B28;margin-right:7px"></span><span style="color:#12402C">ready</span><span style="color:#1E7A4C">line</span></p>${e.lines.map(lineHtml).join("")}<p style="margin:8px 0 32px">Val at Readyline</p><p style="font-size:13px;color:#48624F;border-top:1px solid #DFE8DF;padding-top:16px">Readyline, ${esc(address)}. ${esc(notice)} <a href="${esc(unsubscribeUrl)}" style="color:#48624F">Unsubscribe</a>.</p></div></body></html>`;
   return { html, text };
 }
 

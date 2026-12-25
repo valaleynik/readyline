@@ -4,9 +4,13 @@ import { readFileSync, writeFileSync } from "node:fs";
 const src = process.argv[2] ?? "/home/claude/ads/project";
 const brand = new URL("../web/public/brand/", import.meta.url).pathname;
 const blobs = {
-  "/_blob/6db4d037e6c8279803e1ab890a83343f": `file://${brand}readyline-logo.svg`,
-  "/_blob/cfd59edcd4100b5b0827dc94ea4947de": `file://${brand}readyline-logo-dark.svg`,
+  "/_blob/ab65978ebc17f8421c0235a6dcacdfcb": `file://${brand}readyline-logo.svg`,
+  "/_blob/3b93d1d476e05fadb160f6ef53fa3bbe": `file://${brand}readyline-logo-dark.svg`,
 };
+const nm = new URL("../node_modules/", import.meta.url).pathname;
+const fonts = `@font-face{font-family:Archivo;src:url(file://${nm}@fontsource-variable/archivo/files/archivo-latin-wdth-normal.woff2) format("woff2");font-weight:100 900;font-stretch:62% 125%}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(file://${nm}@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-400-normal.woff2) format("woff2");font-weight:400}
+@font-face{font-family:"Atkinson Hyperlegible";src:url(file://${nm}@fontsource/atkinson-hyperlegible/files/atkinson-hyperlegible-latin-700-normal.woff2) format("woff2");font-weight:700}`;
 const boards = {
   "Main.dc.html": "question-feed", "Ready-feed.dc.html": "ready-feed", "Law-feed.dc.html": "law-feed", "Agency-feed.dc.html": "agency-feed",
   "Question-story.dc.html": "question-story", "Ready-story.dc.html": "ready-story", "Law-story.dc.html": "law-story", "Agency-story.dc.html": "agency-story",
@@ -16,7 +20,7 @@ const p = await b.newPage();
 for (const [file, name] of Object.entries(boards)) {
   let s = readFileSync(`${src}/${file}`, "utf8");
   const body = s.slice(s.indexOf("<x-dc>") + 6, s.indexOf("</x-dc>")).replace(/<helmet>[\s\S]*?<\/helmet>/, "");
-  let html = `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}</style></head><body>${body}</body></html>`;
+  let html = `<!doctype html><html><head><meta charset="utf-8"><style>body{margin:0}${fonts}</style></head><body>${body}</body></html>`;
   for (const [k, v] of Object.entries(blobs)) html = html.split(k).join(v);
   writeFileSync(`/tmp/ad-${name}.html`, html);
   const h = name.endsWith("story") ? 1920 : 1350;
