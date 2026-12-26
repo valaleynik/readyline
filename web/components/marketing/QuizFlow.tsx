@@ -63,8 +63,17 @@ export default function QuizFlow({ questions, passPercent, scoredItems }: { ques
       quiz: questions.map((q) => q.id),
       answers: answers.map((a) => a ?? -1),
     });
-    // 23505: this email already signed up; its emails were already scheduled.
-    if (error && error.code !== "23505") {
+    // 23505: this email already signed up. Keep the new answers and send a fresh answer review instead.
+    if (error?.code === "23505") {
+      await db.rpc("retake_quiz", {
+        p_email: email,
+        p_score: score,
+        p_total: questions.length,
+        p_weak: weak.map((s) => s.code),
+        p_quiz: questions.map((q) => q.id),
+        p_answers: answers.map((a) => a ?? -1),
+      });
+    } else if (error) {
       setGate({ kind: "error", message: "That didn't go through. Check the email address and try again." });
       return;
     }

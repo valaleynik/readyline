@@ -6,6 +6,7 @@ declare const QUIZ: { id: string; stem: string; options: string[]; answer: numbe
 const SITE = "https://www.readylineprep.com";
 
 export interface Lead {
+  review_requested_at?: string | null;
   id: number; email: string; score: number | null; total: number | null; weak: string[]; token: string; step: number;
   quiz?: string[]; answers?: number[];
 }
@@ -44,16 +45,17 @@ const sectionName = (code: string) => EXAM.sections.find((s) => s.code === code)
 const biggest = () => [...EXAM.sections].sort((a, b) => b.items - a.items)[0]!;
 
 /** The four follow-up emails. Plain, short, and every number comes from the exam blueprint. */
-export function compose(lead: Lead, step: number): Email {
+/** step 0 is the answer review; `retake` is the same review after someone takes the quiz again. */
+export function compose(lead: Lead, step: number, retake = false): Email {
   const weak = lead.weak.slice(0, 3).map(sectionName);
-  if (step === 0) {
+  if (step === 0 || retake) {
     const score = lead.score !== null && lead.total ? `${lead.score} of ${lead.total}` : "your score";
     const items = review(lead);
     return {
-      subject: "Your answer review and NJ Life Study Toolkit",
+      subject: retake ? "Your new answer review" : "Your answer review and NJ Life Study Toolkit",
       lines: [
         "Hi,",
-        "Thanks for taking the Readyline practice quiz. Here's how you did.",
+        retake ? "Thanks for taking the Readyline practice quiz again. Here's how you did this time." : "Thanks for taking the Readyline practice quiz. Here's how you did.",
         { callout: `You got ${score}`, sub: `The exam's passing score is ${EXAM.passPercent}%.` },
         ...(weak.length
           ? ["Work on these sections first:", { list: weak } as Line]
@@ -65,7 +67,7 @@ export function compose(lead: Lead, step: number): Email {
         { heading: "Ready for the whole exam?" },
         "The full course has a short lesson for every topic, adaptive practice that focuses on what you miss, and a pass prediction once it has enough of your answers to be sure. It's free during the beta.",
         { link: link("/app?signup", 0), label: "Create your free account" },
-        "Over the next two weeks I'll send three more short emails on how the exam works and how to study for it.",
+        ...(retake ? [] : ["Over the next two weeks I'll send three more short emails on how the exam works and how to study for it."]),
       ],
     };
   }

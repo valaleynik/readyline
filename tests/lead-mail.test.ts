@@ -62,6 +62,16 @@ describe("quiz follow-up emails", () => {
     expect(html).toContain("Your answer review");
   });
 
+  it("a retake gets the answer review again, without promising the follow-up series", async () => {
+    const { compose, render } = await import("../supabase/functions/lead-mail/emails");
+    const e = compose({ ...lead, step: 4 }, 0, true);
+    expect(e.subject).toBe("Your new answer review");
+    const { text } = render(e, "https://x/unsub", "1 Main St");
+    expect(text).toContain("again");
+    expect(text).toContain(quiz[0].stem);
+    expect(text).not.toContain("three more short emails");
+  });
+
   it("skips the review for questions no longer in the quiz", async () => {
     const { review } = await import("../supabase/functions/lead-mail/emails");
     expect(review({ ...lead, quiz: ["gone-1", quiz[2]!.id], answers: [0, quiz[2]!.answer] })).toHaveLength(1);

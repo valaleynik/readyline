@@ -24,16 +24,16 @@ function review(lead) {
 var link = (path, step) => `${SITE}${path}${path.includes("?") ? "&" : "?"}utm_source=email&utm_medium=email&utm_campaign=quiz_followup&utm_content=step${step}`;
 var sectionName = (code) => define_EXAM_default.sections.find((s) => s.code === code)?.name ?? code;
 var biggest = () => [...define_EXAM_default.sections].sort((a, b) => b.items - a.items)[0];
-function compose(lead, step) {
+function compose(lead, step, retake = false) {
   const weak = lead.weak.slice(0, 3).map(sectionName);
-  if (step === 0) {
+  if (step === 0 || retake) {
     const score = lead.score !== null && lead.total ? `${lead.score} of ${lead.total}` : "your score";
     const items = review(lead);
     return {
-      subject: "Your answer review and NJ Life Study Toolkit",
+      subject: retake ? "Your new answer review" : "Your answer review and NJ Life Study Toolkit",
       lines: [
         "Hi,",
-        "Thanks for taking the Readyline practice quiz. Here's how you did.",
+        retake ? "Thanks for taking the Readyline practice quiz again. Here's how you did this time." : "Thanks for taking the Readyline practice quiz. Here's how you did.",
         { callout: `You got ${score}`, sub: `The exam's passing score is ${define_EXAM_default.passPercent}%.` },
         ...weak.length ? ["Work on these sections first:", { list: weak }] : ["You didn't miss a section on this sample, which is a good sign. Ten questions is a small sample, so the next step is confirming it across every topic."],
         { heading: "Your free study toolkit" },
@@ -43,7 +43,7 @@ function compose(lead, step) {
         { heading: "Ready for the whole exam?" },
         "The full course has a short lesson for every topic, adaptive practice that focuses on what you miss, and a pass prediction once it has enough of your answers to be sure. It's free during the beta.",
         { link: link("/app?signup", 0), label: "Create your free account" },
-        "Over the next two weeks I'll send three more short emails on how the exam works and how to study for it."
+        ...retake ? [] : ["Over the next two weeks I'll send three more short emails on how the exam works and how to study for it."]
       ]
     };
   }
@@ -162,6 +162,32 @@ async function sendDue() {
         method: "PATCH",
         body: JSON.stringify({ last_error: err, next_at: new Date(Date.now() + 36e5).toISOString() })
       });
+      failed++;
+    }
+  }
+  const retakes = await rest(
+    `leads?select=id,email,score,total,weak,token,step,quiz,answers,review_requested_at&unsubscribed_at=is.null&review_requested_at=not.is.null&limit=50`
+  );
+  for (const lead of retakes) {
+    const e = compose(lead, 0, true);
+    const { html, text } = render(e, `${SITE2}/unsubscribe?u=${lead.token}`, ADDRESS);
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${RESEND}`, "Content-Type": "application/json", "Idempotency-Key": `lead-${lead.id}-retake-${lead.review_requested_at}` },
+      body: JSON.stringify({
+        from: FROM,
+        to: [lead.email],
+        subject: e.subject,
+        html,
+        text,
+        headers: { "List-Unsubscribe": `<${SELF}?u=${lead.token}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" }
+      })
+    });
+    if (res.ok) {
+      await rest(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ review_requested_at: null, review_sent_at: (/* @__PURE__ */ new Date()).toISOString(), last_error: null }) });
+      sent++;
+    } else {
+      await rest(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ last_error: `retake ${res.status} ${(await res.text()).slice(0, 300)}` }) });
       failed++;
     }
   }

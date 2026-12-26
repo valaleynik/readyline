@@ -66,6 +66,33 @@ async function sendDue(): Promise<{ sent: number; failed: number }> {
       failed++;
     }
   }
+  // Fresh answer reviews for people who took the quiz again (see retake_quiz).
+  const retakes: Lead[] = await rest(
+    `leads?select=id,email,score,total,weak,token,step,quiz,answers,review_requested_at&unsubscribed_at=is.null&review_requested_at=not.is.null&limit=50`,
+  );
+  for (const lead of retakes) {
+    const e = compose(lead, 0, true);
+    const { html, text } = render(e, `${SITE}/unsubscribe?u=${lead.token}`, ADDRESS);
+    const res = await fetch("https://api.resend.com/emails", {
+      method: "POST",
+      headers: { Authorization: `Bearer ${RESEND}`, "Content-Type": "application/json", "Idempotency-Key": `lead-${lead.id}-retake-${lead.review_requested_at}` },
+      body: JSON.stringify({
+        from: FROM,
+        to: [lead.email],
+        subject: e.subject,
+        html,
+        text,
+        headers: { "List-Unsubscribe": `<${SELF}?u=${lead.token}>`, "List-Unsubscribe-Post": "List-Unsubscribe=One-Click" },
+      }),
+    });
+    if (res.ok) {
+      await rest(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ review_requested_at: null, review_sent_at: new Date().toISOString(), last_error: null }) });
+      sent++;
+    } else {
+      await rest(`leads?id=eq.${lead.id}`, { method: "PATCH", body: JSON.stringify({ last_error: `retake ${res.status} ${(await res.text()).slice(0, 300)}` }) });
+      failed++;
+    }
+  }
   return { sent, failed };
 }
 
